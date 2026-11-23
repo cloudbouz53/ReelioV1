@@ -149,23 +149,8 @@ fun ProcessingScreen(
                 .padding(bottom = 34.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Header Graphic & Title
+            // Header Title
             Spacer(modifier = Modifier.height(21.dp))
-            Box(
-                modifier = Modifier
-                    .size(72.dp)
-                    .clip(RoundedCornerShape(20.dp))
-                    .background(ReelioTheme.colors.secondary)
-                    .border(1.dp, ReelioTheme.colors.border, RoundedCornerShape(20.dp)),
-                contentAlignment = Alignment.Center
-            ) {
-                ReelioIcon(
-                    imageVector = ReelioIcons.Sparkles,
-                    contentDescription = null,
-                    size = 30.dp,
-                    tint = ReelioTheme.colors.secondaryForeground
-                )
-            }
 
             Text(
                 text = stringResource(R.string.processing_parity_heading),
@@ -173,7 +158,6 @@ fun ProcessingScreen(
                 fontWeight = FontWeight.SemiBold,
                 letterSpacing = (-0.4).sp,
                 color = ReelioTheme.colors.foreground,
-                modifier = Modifier.padding(top = 16.dp),
                 textAlign = TextAlign.Center
             )
 
