@@ -1,0 +1,4 @@
+<resources>
+    <string name="details_copy">Copy</string>
+    <string name="details_long_press_to_copy">Show copy action</string>
+</resources>

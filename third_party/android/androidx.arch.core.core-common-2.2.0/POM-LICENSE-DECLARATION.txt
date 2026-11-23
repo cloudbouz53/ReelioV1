@@ -1,0 +1,6 @@
+Coordinate: androidx.arch.core:core-common:2.2.0
+Artifact SHA-256: 65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41
+POM SHA-256: 1e17d4af8d6425be2a69f8af4d654a87e0456259a9eef1542869bcb023547e28
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

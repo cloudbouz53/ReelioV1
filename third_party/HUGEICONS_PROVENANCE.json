@@ -1,0 +1,858 @@
+{
+  "package": "@hugeicons/core-free-icons",
+  "version": "4.4.0",
+  "source": "https://registry.npmjs.org/@hugeicons/core-free-icons/-/core-free-icons-4.4.0.tgz",
+  "license": "MIT",
+  "icons": [
+    {
+      "icon": "Add01",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "728f0452a5c1169b3b310838b74af4431ced56e8e25e0ed535097b9977ae7af9",
+      "upstream_module": "dist/esm/Add01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "AddCircle",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "d87cbca6f0f5c9322d3bd013c29d9adc300e191cd92f812728bc1084bd7c7aea",
+      "upstream_module": "dist/esm/AddCircleIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Alert02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "1f452cbcb214b512cb1b6f80c0aa05f38fbe12d5e798a887c7c7b7f9b0dc762b",
+      "upstream_module": "dist/esm/Alert02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "AlertCircle",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "ae9ba6fdd8f7d4519c2e39c45b3ff77e497d827490da81cdb4500124cf91ce68",
+      "upstream_module": "dist/esm/AlertCircleIcon.js",
+      "upstream_node_types": [
+        "circle",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "AllBookmark",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "67fea448eaa4cc0825c620591ea6f65d198a5854bdf25f8fd76d2a015d60e220",
+      "upstream_module": "dist/esm/AllBookmarkIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowDown01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "3e880ddfd6491df41ca3e7261b7862c4224d99a10aaa52a832156d3b0f50fcb8",
+      "upstream_module": "dist/esm/ArrowDown01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowLeft01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "7fe0f420f68e9d8b94753a3a917f5cc4286281fe5f2ae7d7fc1b9c3bb7e9206e",
+      "upstream_module": "dist/esm/ArrowLeft01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowLeft01AutoMirrored",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "7fe0f420f68e9d8b94753a3a917f5cc4286281fe5f2ae7d7fc1b9c3bb7e9206e",
+      "upstream_module": "dist/esm/ArrowLeft01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowRight01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "8929116230c031a6a4e756486528d31f8b8b495ae5b94e885fa3434d6a2709e8",
+      "upstream_module": "dist/esm/ArrowRight01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowRight01AutoMirrored",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "8929116230c031a6a4e756486528d31f8b8b495ae5b94e885fa3434d6a2709e8",
+      "upstream_module": "dist/esm/ArrowRight01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowUpDown",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "203f4dc332a38b8a0d6a896657494c1e325da7ff345f2469026b7e851ab1c6dd",
+      "upstream_module": "dist/esm/ArrowUpDownIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ArrowUpRight01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "932cdce79221e43dac6a3a0c66facb2bc73fd2701426d786413001ea7ae258fb",
+      "upstream_module": "dist/esm/ArrowUpRight01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "AudioWave01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "c7d63b1ebc48844fb953bfac6f38065c23dd087d9f29a2f2977e26d08a44ba8e",
+      "upstream_module": "dist/esm/AudioWave01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "BookOpen01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "fb0db84f17132847646be1f242e80d24d79aa1f95919c6da3d80f9b3e760087b",
+      "upstream_module": "dist/esm/BookOpen01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "BookmarkCheck01",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "b5ec4af50594913c61441f0817d35824cf1ecb4b63d24542724a5d20c9b522b6",
+      "upstream_module": "dist/esm/BookmarkCheck01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Brain02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "5e801b790fa5eddc0ea83e9dd60e60289fc05ccf119a8aba34b114baa311b537",
+      "upstream_module": "dist/esm/Brain02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Bulb",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "eeb7a62acf86502c99017abbe3deeec988c10b8e2e13dd677b2c11903467b2fa",
+      "upstream_module": "dist/esm/BulbIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Cancel01",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "4ea2c19598818fec81df9716b942968f4f93a2a54823983a984f57067b55aa69",
+      "upstream_module": "dist/esm/Cancel01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "CancelCircle",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "f351522e6cc220ce969d7c2d06d244e8a4b701dc42103d7e52392e5624561381",
+      "upstream_module": "dist/esm/CancelCircleIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ChartIncrease",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "7e3a1a9efca33d53192dd625ee1ddc827666ac24a884e5d82fde368650bd2bfe",
+      "upstream_module": "dist/esm/ChartIncreaseIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ChartLineData01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "dfb9109486b9e5cb12b4d19e4c330f28dc544c8f8bfdc21421ac27a00f82533f",
+      "upstream_module": "dist/esm/ChartLineData01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "CheckList",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "1fced1c87144977f065c4aea176a820ccd32c5e04ecc440d95f274edca5e0388",
+      "upstream_module": "dist/esm/CheckListIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Checkmark01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "75b4d8026c01e389547ccf7d2006475a0615d68ca220c984bfbe406690e9bf94",
+      "upstream_module": "dist/esm/Tick01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "CheckmarkCircle02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "596376acecdf28ee8e24a1932226baf9fa9e8315cba213a366c0318a485d5ccb",
+      "upstream_module": "dist/esm/CheckmarkCircle02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Clipboard",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "40ecd03489878c92258d0f039fcd101e255f11e28de1e16288cee8ca9c4bffda",
+      "upstream_module": "dist/esm/ClipboardIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Clock04",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "3c092a90e7b3fad7c77a3f327735a88e13466461f86e5a513f9dab4a4be19560",
+      "upstream_module": "dist/esm/Clock04Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ComputerSettings",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "794b800ad3ca009ea459691479b5a39496d554a4f88d0d15a6a7b535f2d5f2a8",
+      "upstream_module": "dist/esm/ComputerSettingsIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Copy01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "ed11600ee909df5c275465ce6c80236843f3ad8c3287c2017bf4b849386d375a",
+      "upstream_module": "dist/esm/Copy01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Database",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "71811850a98f1c715b0bbd24720724968ca7ee68eecc93fa023fd33b53e038ff",
+      "upstream_module": "dist/esm/DatabaseIcon.js",
+      "upstream_node_types": [
+        "ellipse",
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Delete02",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "bf389c4db2410503e5d165f2e42af5e54384d8ff8d6a1d79613d3c62fc481ae6",
+      "upstream_module": "dist/esm/Delete02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Download04",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "04649011ecfb723d797cc411e412b958fb9e073afc969f3924c9b272ee932582",
+      "upstream_module": "dist/esm/Download04Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Edit02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "687fe657c501475018224e26ba16872228b90217ef51c0c08dec07c35e07f1e8",
+      "upstream_module": "dist/esm/Edit02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Eye",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "f5d4363830603553f874fd35620da5cc67ec2645b26a618af8a6ca9db68fc323",
+      "upstream_module": "dist/esm/EyeIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "EyeOff",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "3e2372a308c828edb4741982f6a9f1eca8bd4e146d592aaea7c0dfb8b3ea893a",
+      "upstream_module": "dist/esm/EyeOffIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Folder01",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "16c02b7952adc8a5be653237296b144aef5e0ba574cc167de0c7eb064eefe255",
+      "upstream_module": "dist/esm/Folder01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "FolderAdd",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "a804eb08950af03d86fa69124a2cc2b8d74aa69532a30d96a8f6e722c74e44a8",
+      "upstream_module": "dist/esm/FolderAddIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "FolderClock",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "a7af779a3f1ab6b98ad097eb455f409f371c52365f3224e13ad0da8631018b66",
+      "upstream_module": "dist/esm/FolderClockIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "FolderDetails",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "7efd06323cb91b531e6a3739dacd5ccf754f2bd1239906add89dfbf53e0f6e85",
+      "upstream_module": "dist/esm/FolderDetailsIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "HardDrive",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "31407cd140bff2ffff763a81c44806f6cbf6ff8bf0a860fd25b34d7b1233ab36",
+      "upstream_module": "dist/esm/HardDriveIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "HeartCheck",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "580f7a2012366d6f9eb7e94dc2dc990530c21f0191fbe983829c27a03ad38190",
+      "upstream_module": "dist/esm/HeartCheckIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "HelpCircle",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "02f31598b224f4b1e1455d723535049cdeb517e3d050f38b420aa5dca5dd9868",
+      "upstream_module": "dist/esm/HelpCircleIcon.js",
+      "upstream_node_types": [
+        "circle",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Home01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "73026515b2b8976f274e55e18f7e8f30dbae62199dc33d6e09e9a1251478fba4",
+      "upstream_module": "dist/esm/Home01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "InformationCircle",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "ab81062652c6eb2d50d51c6e1cbf61cca736ed835f587e45c1be16d91b1e51f8",
+      "upstream_module": "dist/esm/InformationCircleIcon.js",
+      "upstream_node_types": [
+        "circle",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Key01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "922e5ced82a783161088f96bef9456f915e2ca10650c06b67449cedf56db3b82",
+      "upstream_module": "dist/esm/Key01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "LanguageCircle",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "fb770a5134138efdcd4fbe18216af7c1b9ff91ae3baa4c8a2a71b0a3072b3811",
+      "upstream_module": "dist/esm/LanguageCircleIcon.js",
+      "upstream_node_types": [
+        "circle",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Layers01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "c01ab335820befd2eba53e296ecc0026c353d08125abce14f40bbc4b47a0aec8",
+      "upstream_module": "dist/esm/Layers01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Link01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "f0996a03772626a8ce1dfa412772c392b437c910b2b98c327dc981cf76928b96",
+      "upstream_module": "dist/esm/Link01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Link02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "c1664065d4b0e0e63950d05381fc28f52b020bd7c79cb707aa24706c38539a12",
+      "upstream_module": "dist/esm/Link02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Loading03",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "c15c7f78d53ee23e3d9e5e57c0d36959d031536eb545a9d6479c8cb44c2d1bc4",
+      "upstream_module": "dist/esm/Loading03Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path",
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "LockKey",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "3202069a0e2cff557ecee0b46f6074122df72403fe0f5341a041443fad240bb5",
+      "upstream_module": "dist/esm/LockKeyIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Moon02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "4668e1c4c1066c198ae809e31996cf693dc5ddd8785c411bcb45c4857ab31ec6",
+      "upstream_module": "dist/esm/Moon02Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "MoreVertical",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "e8930fde450f3754aed891d1a0bcb11b29f3e61c1116f9c3b44695e2b7029941",
+      "upstream_module": "dist/esm/MoreVerticalIcon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Move01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "9d97a21f267ef8e4c177ee8f6f8de619f08728211fdc7b229ad65df15ac1149f",
+      "upstream_module": "dist/esm/Move01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Play",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "f5a956b388a80205e3dbd1a11dc7f1ba2d06dfbe66cbe024d7350b989396ab02",
+      "upstream_module": "dist/esm/PlayIcon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Plug01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "f55132f6d48d65515d79c3b8120e4c75ba02ebec2b1c215cfacc86f37ebbac70",
+      "upstream_module": "dist/esm/Plug01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Safe",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "d1d27bb88851d5df976ac065cf737b3681f4452fa772fd25a9b0bcf812d9d7e5",
+      "upstream_module": "dist/esm/SafeIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Search01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "5eb73819dbcc1b824c71da70ecfe45620ead6a442a265b41195960bb4e0748f8",
+      "upstream_module": "dist/esm/Search01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Search02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "22d453edfd9dc9c468d5156ebd96ecfca89ff9046dd11f8f23fcea324ece485d",
+      "upstream_module": "dist/esm/Search02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Settings02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "32160d207b811511af648f0cb8db1c598db7c148e1e679bcc1477ef62e61feec",
+      "upstream_module": "dist/esm/Settings02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Share01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "754d51f6d9aaad352829877595a78ef1b44dc554ed124deddb1487b77572904a",
+      "upstream_module": "dist/esm/Share01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Shield01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "cbb325448b75bf9e6490412d03a3684379645548fbd69fdaa842b62af07552bf",
+      "upstream_module": "dist/esm/Shield01Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Shield02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "51ea86e8569eb3d3d65875cb83e97fd6414188dd28ccf69f6101a0336ae739f9",
+      "upstream_module": "dist/esm/Shield02Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Sparkles",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "0b08fb0697a72ca06c721ab2a98a63ea5858b1ed0544977e9d133bfde34ff3ee",
+      "upstream_module": "dist/esm/SparklesIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Stethoscope",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "873d0b3602703319c348119c0b60f67c436d55b01e13bbca5af685b8207175d0",
+      "upstream_module": "dist/esm/StethoscopeIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Sun03",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "55da814690d01d88ea8dddc1bccb42a4b09a43cd3cb10af44916830dfee7bbce",
+      "upstream_module": "dist/esm/Sun03Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Tag01",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "b95531f7eea2aba05ca8c7f8eae39677a3b38c33920c030289a6f7e93f0f1326",
+      "upstream_module": "dist/esm/Tag01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Task01",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "3f620c4cbdb0f9cfdc6551960251db86645979cbcf5a1c464255e4daaf83e744",
+      "upstream_module": "dist/esm/Task01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "TextAlignLeft",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "a1f2d6cf867af772231a76d298daedfd61c05e71f6e4d8c5ba90f769b3ede2fc",
+      "upstream_module": "dist/esm/TextAlignLeftIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Tick02",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "400664e4740d9d87a586b697ed4ce48c1198a2f3c6f226f538cf898b2e1e2235",
+      "upstream_module": "dist/esm/Tick02Icon.js",
+      "upstream_node_types": [
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "UserCircle",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "c1b07634904008c42512fb8d01b9b3701b24c6323926ca1bffe1ebf4b7047e17",
+      "upstream_module": "dist/esm/UserCircleIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "View",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "00aa894ae247bc4f84a21aa32c28daba4f85d4be20196230b5438e8b3f94a454",
+      "upstream_module": "dist/esm/ViewIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "ViewOff",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "a37e36f7af911e56ee07a420bf970de2b4f627a609aeadbe5f9f4d47f74a4098",
+      "upstream_module": "dist/esm/ViewOffIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Wallet01",
+      "status": "replaced with same-name free stroke-rounded icon",
+      "upstream_sha256": "b87a63fa4118a0d94e68d6adae4fde59717dc196caa1b32a2f8f5efe02beb813",
+      "upstream_module": "dist/esm/Wallet01Icon.js",
+      "upstream_node_types": [
+        "path",
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    },
+    {
+      "icon": "Youtube",
+      "status": "exact path sequence retained",
+      "upstream_sha256": "ef742838136cc56a847043f900a9d1bb28449f159cd26eb499ba181eaf0b6f71",
+      "upstream_module": "dist/esm/YoutubeIcon.js",
+      "upstream_node_types": [
+        "path",
+        "path"
+      ],
+      "conversion": "SVG paths retained; circle/ellipse converted to exact paired arcs; existing rounded stroke styling preserved"
+    }
+  ],
+  "tarball_integrity": "sha512-7Mz8bmGoY6tZ6l3C2TXwNMLVSr0I8HPwjjFIERAuJFj3rWwLxdF2ZLkDqdrVuEE1dx5b/VXyIsP4WoSU6Q40KQ=="
+}

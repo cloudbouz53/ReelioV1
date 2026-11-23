@@ -1,0 +1,29 @@
+{
+  "playabilityStatus": {
+    "status": "OK"
+  },
+  "videoDetails": {
+    "videoId": "jNQXAC9IVRw",
+    "title": "SYNTHETIC parser example",
+    "author": "Fixture Author",
+    "lengthSeconds": "19"
+  },
+  "streamingData": {
+    "formats": [
+      {
+        "itag": 18,
+        "mimeType": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"",
+        "width": 640,
+        "height": 360,
+        "fps": 30,
+        "bitrate": 400000,
+        "qualityLabel": "360p",
+        "contentLength": "1000000",
+        "signatureCipher": "url=https%3A%2F%2Frr1---sn-placeholder.googlevideo.com%2Fvideoplayback%3Fexpire%3D2000000000%26itag%3D18&s=synthetic-signature&sp=sig"
+      }
+    ]
+  },
+  "assets": {
+    "js": "/s/player/synthetic123/player_ias.vflset/en_US/base.js"
+  }
+}

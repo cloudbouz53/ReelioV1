@@ -1,0 +1,7 @@
+Coordinate: androidx.graphics:graphics-path:1.0.1
+Artifact SHA-256: 8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03
+POM SHA-256: 866fb357c7146f5f7678ad44e4bc6c2823d568defce1ed2805bb6c899606b228
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+POM organization: The Android Open Source Project
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

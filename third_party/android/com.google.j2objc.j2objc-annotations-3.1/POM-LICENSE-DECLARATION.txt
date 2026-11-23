@@ -1,0 +1,6 @@
+Coordinate: com.google.j2objc:j2objc-annotations:3.1
+Artifact SHA-256: 84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b
+POM SHA-256: 14570838500034fc1b47c8205ce1c9d6b255c1ccdd2d1afdcdcbf75e89b24a33
+Declared license(s):
+  - Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

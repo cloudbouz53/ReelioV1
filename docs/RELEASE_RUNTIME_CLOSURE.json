@@ -1,0 +1,2976 @@
+{
+  "generated": "2026-11-22",
+  "change": "prepare-public-release",
+  "method": "Resolved :app releaseRuntimeClasspath via init-script resolvedArtifacts (exact artifact files, no constraint/metadata nodes). Each artifact SHA-256 verified; embedded license/notice members extracted verbatim into third_party/android/<group.name-version>/<member-path>; POM-declared licenses recorded for POM-only coordinates.",
+  "supersedes": [
+    "runtime-notice-inventory.json (188 historical)",
+    "release-runtime-license-decisions.json (131)"
+  ],
+  "artifact_count": 142,
+  "counts": {
+    "EMBEDDED_NOTICE_VERIFIED": 85,
+    "POM_DECLARED_APACHE_2_0": 55,
+    "POM_DECLARED_BSD_3_CLAUSE_UPSTREAM_VERIFIED": 1,
+    "POM_DECLARED_MIT_UPSTREAM_VERIFIED": 1
+  },
+  "records": [
+    {
+      "coordinate": "androidx.navigation:navigation-common:2.8.8",
+      "type": "aar",
+      "coordinate_directory": "androidx.navigation.navigation-common-2.8.8",
+      "artifact_sha256": "c7a9851d33f2c71728220b14b0f03825720ead4ca7973fb87f6569e336b89204",
+      "artifact_file": "navigation-common-2.8.8.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "7025ff53cc25aa0cbfaafa0737ed38a68efa2f9b917abf6177e1fd656ca6919d",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/navigation/navigation-common/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.navigation.navigation-common-2.8.8/META-INF/androidx/navigation/navigation-common/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.navigation:navigation-runtime:2.8.8",
+      "type": "aar",
+      "coordinate_directory": "androidx.navigation.navigation-runtime-2.8.8",
+      "artifact_sha256": "a0da9bad3eac93890fd7fd77238f137ae27f34b9372487d8edcd1d8cfabad9ea",
+      "artifact_file": "navigation-runtime-2.8.8.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "765f8dabcfc767ab6fbebed15603e9bf8f7431acc6d39c55388d1ee701cebdf5",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/navigation/navigation-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.navigation.navigation-runtime-2.8.8/META-INF/androidx/navigation/navigation-runtime/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.navigation:navigation-common-ktx:2.8.8",
+      "type": "aar",
+      "coordinate_directory": "androidx.navigation.navigation-common-ktx-2.8.8",
+      "artifact_sha256": "526207fa71b2ec9d40635b3bac79868184d998ea4a77ed86726d935d098a2f12",
+      "artifact_file": "navigation-common-ktx-2.8.8.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ec82b68030da89ea76a3afde8001807d18f253f1cd677539b328cc86924ee4bb",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/navigation/navigation-common-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.navigation.navigation-common-ktx-2.8.8/META-INF/androidx/navigation/navigation-common-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.navigation:navigation-runtime-ktx:2.8.8",
+      "type": "aar",
+      "coordinate_directory": "androidx.navigation.navigation-runtime-ktx-2.8.8",
+      "artifact_sha256": "cbed4ff0153b63a08053c94652e0aa793fbd9bb617b9b60d84681eef8c7c05ca",
+      "artifact_file": "navigation-runtime-ktx-2.8.8.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "a5ea0db6d161cebc1e36fa9fb9f56bf997afb6aaf526b5e2b465a76fba667579",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/navigation/navigation-runtime-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.navigation.navigation-runtime-ktx-2.8.8/META-INF/androidx/navigation/navigation-runtime-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.navigation:navigation-compose:2.8.8",
+      "type": "aar",
+      "coordinate_directory": "androidx.navigation.navigation-compose-2.8.8",
+      "artifact_sha256": "b4f5774748acac050c3ad9eff3d38215bff5d284b2fc8853e18f87743aed0593",
+      "artifact_file": "navigation-compose-2.8.8.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "c2e7b4f077786537a334bd952c89889e4069244586205d68b36dd2afeb08d298",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/navigation/navigation-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.navigation.navigation-compose-2.8.8/META-INF/androidx/navigation/navigation-compose/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.room:room-common-jvm:2.8.5",
+      "type": "jar",
+      "coordinate_directory": "androidx.room.room-common-jvm-2.8.5",
+      "artifact_sha256": "dc7b4e1a75a790f29c97afd5516b8bf8002d9b6e83e295bc569b33566f3b1ec0",
+      "artifact_file": "room-common-jvm-2.8.5.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ade6667dad5e05dc5b3aca95a6ba417f4ad10cabf657b1d5065ba8e4d515b0b0",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/room/room-common/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.room.room-common-jvm-2.8.5/META-INF/androidx/room/room-common/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.room:room-runtime-android:2.8.5",
+      "type": "aar",
+      "coordinate_directory": "androidx.room.room-runtime-android-2.8.5",
+      "artifact_sha256": "ab6f951f6e7b63ed419eaf740b34dbe51560532f78289fd9c5dadabf46401dba",
+      "artifact_file": "room-runtime.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "da0d9ea1349dbf668496b7afff90ae8078155e5a884ea1583dbcfa156f2a0595",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/room/room-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.room.room-runtime-android-2.8.5/META-INF/androidx/room/room-runtime/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.room:room-ktx:2.8.5",
+      "type": "aar",
+      "coordinate_directory": "androidx.room.room-ktx-2.8.5",
+      "artifact_sha256": "9eddc00f8a23a169b7fbbcec72600f3580e15c92fc4fcdbf48fae6ee69247033",
+      "artifact_file": "room-ktx-2.8.5.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "c5288abf46069a2268ad61f193fbdfba0377a116fe1df8c298bcf9aa22326f77",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/room/room-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.room.room-ktx-2.8.5/META-INF/androidx/room/room-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-auth:24.0.1",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-auth-24.0.1",
+      "artifact_sha256": "202275af40090ac04bb694ad8eb303990af91e53809803e9564d160b906fb4ee",
+      "artifact_file": "firebase-auth-24.0.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "0819edcb6971f7e2eb638659a88f0690897f20cd694562bddcda85a12c3e2ba0",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "5c34ff8a82226e8187e546b4c944315fc0d78917504b76e7c18b20d053354a64",
+          "copied_to": "com.google.firebase.firebase-auth-24.0.1/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.credentials:credentials-play-services-auth:1.2.0-rc01",
+      "type": "aar",
+      "coordinate_directory": "androidx.credentials.credentials-play-services-auth-1.2.0-rc01",
+      "artifact_sha256": "5830a641384e9796415b30f34dc250782d7808101cf692363460d93939a020c9",
+      "artifact_file": "credentials-play-services-auth-1.2.0-rc01.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "edc6c18c891ed604bd4bc93783d3e547d4bf97c1625b9adb083ac7f085238219",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0",
+      "alternate_artifacts": [
+        {
+          "file": "credentials-play-services-auth-1.2.0-rc01.aar",
+          "sha256": "5830a641384e9796415b30f34dc250782d7808101cf692363460d93939a020c9"
+        }
+      ]
+    },
+    {
+      "coordinate": "com.google.android.libraries.identity.googleid:googleid:1.1.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.libraries.identity.googleid.googleid-1.1.0",
+      "artifact_sha256": "194ac1fc1986dd1f62046fae37ddf77e63770fdc1f3d34baaa397cfbf4d191a2",
+      "artifact_file": "googleid-1.1.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "a8475b43e61aedc85ad9f66c47278dd4aed0c8ff426961035b72c8b8395b1921",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "d8f46d8ed0bedc7b46ff0f5dd695fa3f979782bf838df34d7433da91ffb569ef",
+          "copied_to": "com.google.android.libraries.identity.googleid.googleid-1.1.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.credentials:credentials:1.2.0-rc01",
+      "type": "aar",
+      "coordinate_directory": "androidx.credentials.credentials-1.2.0-rc01",
+      "artifact_sha256": "498f651b4f9166bf770f6ca97aeba8e921eec101b3dff8d9f0c51ac8f6e402a4",
+      "artifact_file": "credentials-1.2.0-rc01.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "b20797172506be3c7b99fac8e10cd21a65cbfd25c8c0a4874ee2df068f2d0eb6",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0",
+      "alternate_artifacts": [
+        {
+          "file": "credentials-1.2.0-rc01.aar",
+          "sha256": "498f651b4f9166bf770f6ca97aeba8e921eec101b3dff8d9f0c51ac8f6e402a4"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.compose.material3:material3-android:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.material3.material3-android-1.4.0",
+      "artifact_sha256": "3a37e8b36df3822fe1e6059f0f9fafda8800388860477624ac1b9422c418a36e",
+      "artifact_file": "material3.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "cc0362653240708a010de50fee8caf884a610fbb10b6013e86694d77c43febc7",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/material3/material3/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.material3.material3-android-1.4.0/META-INF/androidx/compose/material3/material3/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-auth:20.7.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-auth-20.7.0",
+      "artifact_sha256": "150494d7a052abaaac9bb829a28c8ad26ac3ca59c576c16967bdbe28aaaa4e16",
+      "artifact_file": "play-services-auth-20.7.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "ee85c1294da9874c70403b9f63986b9c4af356ddc88de46ef89518acefdb8089",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "4f3b426a0027019bcfbcaea0ab198abcdd79c65d0625d0f6c2e18f9358010b95",
+          "copied_to": "com.google.android.gms.play-services-auth-20.7.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-firestore:26.0.2",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-firestore-26.0.2",
+      "artifact_sha256": "7159dbe3d1aa8df8917a7b3748da8096dc82e229636f8a3c50b0ed6720e52b74",
+      "artifact_file": "firebase-firestore-26.0.2.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "b250e96a7537a593189d6afbebbe6b908a046ca4cd62970e727a56aac313abd9",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "copied_to": "com.google.firebase.firebase-firestore-26.0.2/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-fido:20.1.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-fido-20.1.0",
+      "artifact_sha256": "92723a38e40d3aca1f9e35115952999021a92fac249f3161ed3293913472a9b8",
+      "artifact_file": "play-services-fido-20.1.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "ee9c61be9e97c68ce59f199b2268fc79a9c3d200092aea00ecfed539febd384a",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "ff3c50a68532065aa7f8cea301f1b79c91eb70076feaaa1c5cd71ab7ecb56e80",
+          "copied_to": "com.google.android.gms.play-services-fido-20.1.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-auth-api-phone:18.0.2",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-auth-api-phone-18.0.2",
+      "artifact_sha256": "bfdf380e7400a9d950cba4dedc152b1bce614a87353009e851087428927cc240",
+      "artifact_file": "play-services-auth-api-phone-18.0.2.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "9e0b47a568a8deb9cb0b82f3c176d69c14d603bca78bb367bb37010b4a64b184",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "653d2e7a2bb02c79b897e826df9c3b2d8e8b1a3b2cef5e29585124fa455ddaf5",
+          "copied_to": "com.google.android.gms.play-services-auth-api-phone-18.0.2/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.recaptcha:recaptcha:18.6.1",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.recaptcha.recaptcha-18.6.1",
+      "artifact_sha256": "5d0d5ce869da6304bd34e217bbf765601c51c61ec5c57f2f219b9a8814d1f81e",
+      "artifact_file": "recaptcha-18.6.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "f8e4140e7543374af890227292072fabeba058b1449b06107329f515550baf6a",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "cb9a47e0b1a8b3a61e7251e6f247f4b0254ddbfbcae6c4f897d46195c5318437",
+          "copied_to": "com.google.android.recaptcha.recaptcha-18.6.1/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.play:integrity:1.3.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.play.integrity-1.3.0",
+      "artifact_sha256": "36abfc439750b825eddb3f5707e7ef021c4b38ece1dc72826685aebbd7004c33",
+      "artifact_file": "integrity-1.3.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Play Integrity API Terms of Service",
+          "url": "https://developer.android.com/google/play/integrity/overview#tos"
+        }
+      ],
+      "pom_sha256": "420225cdc2c3702da763a5d80fdf87bc23ca2d119c8b9ae56cacf7ea23effab7",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "LICENSE",
+          "sha256": "de99dfafdd1f133400c8d18b57850636f1065c6f0e5051c9dbe6bea2cc317aa4",
+          "copied_to": "com.google.android.play.integrity-1.3.0/LICENSE"
+        },
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "de99dfafdd1f133400c8d18b57850636f1065c6f0e5051c9dbe6bea2cc317aa4",
+          "copied_to": "com.google.android.play.integrity-1.3.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-appcheck-interop:17.0.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-appcheck-interop-17.0.0",
+      "artifact_sha256": "fd79dce02ec51b931fc7b5c72c371288d246085fd4175dbae06cf8e776727c6b",
+      "artifact_file": "firebase-appcheck-interop-17.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "e49c399bf2fd8295898a6dda268a505b3623047d529676ff29f797e30919515c",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "copied_to": "com.google.firebase.firebase-appcheck-interop-17.0.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-auth-interop:20.0.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-auth-interop-20.0.0",
+      "artifact_sha256": "c09fdadfa05749cd7f5d685ff79f3c24f8bbd52ba1c81b8e6bbf4d0098c1ca49",
+      "artifact_file": "firebase-auth-interop-20.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "08824d917115f9d86aead9189237e53653eb25d1e7be4f830dc215e9158f8abf",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "aae38bb659caba3bb99cdb5fbbceecf433806ebe5053a441dcd4135aadf564dc",
+          "copied_to": "com.google.firebase.firebase-auth-interop-20.0.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-common:22.0.1",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-common-22.0.1",
+      "artifact_sha256": "33c4cbac4692f61c49ec5dde9111ae0a295e6c0e7f0c3d722498edd67947995c",
+      "artifact_file": "firebase-common-22.0.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "e09a84c53ab95d6c729a0d21486cf39bdbcf080a54cabb19c8a3fca9833a27b0",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "copied_to": "com.google.firebase.firebase-common-22.0.1/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-database-collection:18.0.1",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-database-collection-18.0.1",
+      "artifact_sha256": "fb92604df35bf819e706432ff6e3ca9d4794cc85348d94c887622ba93b5450e0",
+      "artifact_file": "firebase-database-collection-18.0.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "fe96873df8d3b841bd57b59d3856a894e30e772c917b6954caccf227a540e870",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "copied_to": "com.google.firebase.firebase-database-collection-18.0.1/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-auth-base:18.0.4",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-auth-base-18.0.4",
+      "artifact_sha256": "ab524b18725d90a3060da75c41d431d337b6d90f5e9539efeedf215a75deb63f",
+      "artifact_file": "play-services-auth-base-18.0.4.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "54f0140924ae1e88787fc9a15d1932a5f397f94bd68f0b8be444bf1c812902bb",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "ecfde1bee08b308adde84bc6e487b9a0ca370747694eb876a8133cf199976a8c",
+          "copied_to": "com.google.android.gms.play-services-auth-base-18.0.4/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-base:18.1.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-base-18.1.0",
+      "artifact_sha256": "4eca56ceecd4325a376cd843af56377e2376ce284d0c6f05a5d0a82f4c1bf8cd",
+      "artifact_file": "play-services-base-18.1.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "30df78ba3ead133c2b36784b425a9eeee7f02531907e8aaee4e8922354f732a7",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "fbde608429b624bd4d82a93b8bd90b3d3139d3042df41b6816373fb8a885e458",
+          "copied_to": "com.google.android.gms.play-services-base-18.1.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-preferences-external-protobuf:1.2.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.datastore.datastore-preferences-external-protobuf-1.2.0",
+      "artifact_sha256": "4f09ba7fca2a073a5c5527a9b637582b93e262c2b6a89977c584d28cea838ebc",
+      "artifact_file": "datastore-preferences-external-protobuf-1.2.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "BSD-3-Clause",
+          "url": "https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ],
+      "pom_sha256": "3f03b5bba011c55af36420b4e615f4cc04332a17c808d52053876cf20f0f2f07",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore-preferences-external-protobuf/LICENSE.txt",
+          "sha256": "a01b712fbb30f80b86851468b6fa58e80eab68f69f325e88bbc7ddf47cf1b063",
+          "copied_to": "androidx.datastore.datastore-preferences-external-protobuf-1.2.0/META-INF/androidx/datastore/datastore-preferences-external-protobuf/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-core-okio-jvm:1.2.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.datastore.datastore-core-okio-jvm-1.2.0",
+      "artifact_sha256": "7ade6239a67674834f5724428e772c4176229ed30be253ac7e52082a2907ee05",
+      "artifact_file": "datastore-core-okio-jvm-1.2.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "6c83de9dc788d2bf06af92c1dc1441b963027fddb2d0d40bbcc1a08de8082e0b",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore-core-okio/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.datastore.datastore-core-okio-jvm-1.2.0/META-INF/androidx/datastore/datastore-core-okio/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-core-android:1.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.datastore.datastore-core-android-1.2.0",
+      "artifact_sha256": "f30eba14b55a924db7ced577b9c38eb4b6701081002a495388005efda07c36d5",
+      "artifact_file": "datastore-core.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "55f3d9fe03d055f4bf2112025cd074fdb6e3d9b3d480e2e1d00fdd218872d682",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.datastore.datastore-core-android-1.2.0/META-INF/androidx/datastore/datastore-core/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-preferences-proto:1.2.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.datastore.datastore-preferences-proto-1.2.0",
+      "artifact_sha256": "d9bbd94f78e9a6c93308eed26b8a7ed46b1f128a19c282fe36f96804e9d7c184",
+      "artifact_file": "datastore-preferences-proto-1.2.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "361fefae38a98929d3bcacde5419cd374af2a0aeb4ef31281951f192f27fc73f",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore-preferences-proto/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.datastore.datastore-preferences-proto-1.2.0/META-INF/androidx/datastore/datastore-preferences-proto/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-preferences-core-android:1.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.datastore.datastore-preferences-core-android-1.2.0",
+      "artifact_sha256": "54500fc9988846535f6daa33d10631465ea9cdc59ad70f5d68958f992146d5bf",
+      "artifact_file": "datastore-preferences-core.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "99d922fac90769ce8084ab61f742c858ddec2773447a4f12720a8c13188091f1",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore-preferences-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.datastore.datastore-preferences-core-android-1.2.0/META-INF/androidx/datastore/datastore-preferences-core/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-android:1.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.datastore.datastore-android-1.2.0",
+      "artifact_sha256": "db3e04ca1ee9abd7748000116d460ca60ad6ed2e4d2cd5bae6821e7d9b269b9b",
+      "artifact_file": "datastore.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "a012ea64e5cc24acdd5dfb292676c45557c30078fb22970bd77f24f865adcb78",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.datastore.datastore-android-1.2.0/META-INF/androidx/datastore/datastore/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.datastore:datastore-preferences-android:1.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.datastore.datastore-preferences-android-1.2.0",
+      "artifact_sha256": "b4599b60fb392a60a4b89d16551445dc002c834fa568ae573567f8ab3bf97564",
+      "artifact_file": "datastore-preferences.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "2f8ef3c9cb999732c8684667ced2be610b7c624a23865187d41b42747eefebc1",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/datastore/datastore-preferences/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.datastore.datastore-preferences-android-1.2.0/META-INF/androidx/datastore/datastore-preferences/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.activity:activity:1.8.2",
+      "type": "aar",
+      "coordinate_directory": "androidx.activity.activity-1.8.2",
+      "artifact_sha256": "ecc119262530a6e2f9f373207e472d476306bed3d4b216fe61b1ea42e3bef688",
+      "artifact_file": "activity-1.8.2.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "db0c1670a2f1768e10fb9ba66c841007217678abbc66bfbb1ef1c20a53249c08",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0",
+      "alternate_artifacts": [
+        {
+          "file": "activity-1.8.2.aar",
+          "sha256": "ecc119262530a6e2f9f373207e472d476306bed3d4b216fe61b1ea42e3bef688"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.activity:activity-ktx:1.8.2",
+      "type": "aar",
+      "coordinate_directory": "androidx.activity.activity-ktx-1.8.2",
+      "artifact_sha256": "5c78283d1956b14b22cf6ad70c712a73aa084116b7535526176c3b85e6a9205a",
+      "artifact_file": "activity-ktx-1.8.2.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "3fd39fb96d84ce50b17a61c8a1584974851cd383357545567326c94a7171cedc",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.activity:activity-compose:1.8.2",
+      "type": "aar",
+      "coordinate_directory": "androidx.activity.activity-compose-1.8.2",
+      "artifact_sha256": "5a67e984f14ed2afc585aa3a23edff1c1791c80caa2bf68a0f799c1b11a39038",
+      "artifact_file": "activity-compose-1.8.2.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "26b69d9149961c0e6eb4f7c649d617b35d75ba41e13eaad02e375d030613bb79",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-retain-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.runtime.runtime-retain-android-1.11.0",
+      "artifact_sha256": "2ad7decff6e10ca43d46d465442fb37b061634af61a749559e1f9415ecdab06a",
+      "artifact_file": "runtime-retain.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "2a66434f328b3b6c1e09a4cf256f92733e0142792563876d5a76711731cf98ed",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.runtime.runtime-retain-android-1.11.0/META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-annotation-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.runtime.runtime-annotation-android-1.11.0",
+      "artifact_sha256": "6b22eab92c57305facaf62cc44f22aaa27442502cce41b7687b0d6617286b3a5",
+      "artifact_file": "runtime-annotation.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "4e4a1ef3aeeb18da79463b57a57733ab136d3edc1d270c6523edca6a01ebf01c",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.runtime.runtime-annotation-android-1.11.0/META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.material:material-ripple-android:1.10.4",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.material.material-ripple-android-1.10.4",
+      "artifact_sha256": "35d721595659b108a10d773e62ef409074ae2b08cfe62a73f30576b5abc2ed68",
+      "artifact_file": "material-ripple.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ecf59b35c96a2f7a86c480c6ec2df395e089598456043ef80293acc3712c0669",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/material/material-ripple/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.material.material-ripple-android-1.10.4/META-INF/androidx/compose/material/material-ripple/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-tooling-preview-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-tooling-preview-android-1.11.0",
+      "artifact_sha256": "3835061e770ade81b578d03d863c9f551791e9dbeb911cc5a55afc230d6cc03e",
+      "artifact_file": "ui-tooling-preview.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "20ee2101a5a19046a475f957c9a88a87b2d7ffbe1a477fc306aab74bfd77142e",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-tooling-preview-android-1.11.0/META-INF/androidx/compose/ui/ui-tooling-preview/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-util-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-util-android-1.11.0",
+      "artifact_sha256": "bde77a7009b7e38ddf4cd9212581474b76f29f1190e912441b86efa1a39cd7c1",
+      "artifact_file": "ui-util.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "f64760feb683ee1cfb3ce9d4f6316578685561b72e056e4c9dd6eae2082fb36b",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui-util/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-util-android-1.11.0/META-INF/androidx/compose/ui/ui-util/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-unit-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-unit-android-1.11.0",
+      "artifact_sha256": "ec47f6599111178fb81d3959503142d583ff735e3313496e845db3794393879a",
+      "artifact_file": "ui-unit.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "5ceffa0db766c9719b21fb489e6dfa2bd099d5dd39a0f201a00ab68a6957a7b3",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui-unit/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-unit-android-1.11.0/META-INF/androidx/compose/ui/ui-unit/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-graphics-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-graphics-android-1.11.0",
+      "artifact_sha256": "4a932cbb69c9603b9d132671a349bbf0486fbcf75652a3b2b09c40fb97ce31ce",
+      "artifact_file": "ui-graphics.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "20ef542f705c540c9d8d43c76373072d6dee7f028d9b5a3e4ac750cee494852f",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-graphics-android-1.11.0/META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-geometry-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-geometry-android-1.11.0",
+      "artifact_sha256": "36f739faff8aee7830198954ff9bd84c2ae993ebb38aaf0c600c8263131606b9",
+      "artifact_file": "ui-geometry.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "568bef1364107004c869964c000fc78767792e353b7444843d1811d2356e8527",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-geometry-android-1.11.0/META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-text-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-text-android-1.11.0",
+      "artifact_sha256": "6671af385db1056789d2594fe5b959bcfc0807ad77872685a4ff56d0955dd762",
+      "artifact_file": "ui-text.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "57168796565fad85b3efae4866ef425d3b20c2bd3720c4c4022ffe2f41d3f535",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui-text/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-text-android-1.11.0/META-INF/androidx/compose/ui/ui-text/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-saveable-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.runtime.runtime-saveable-android-1.11.0",
+      "artifact_sha256": "4d2fb4f7fa483c6154a305eb04706b6b7a36e638db644ada6977fb58b287751a",
+      "artifact_file": "runtime-saveable.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "26ab50f142694fe960d4b4c84de898712b1528a1d3752bb89500ea1d74f9d3c1",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.runtime.runtime-saveable-android-1.11.0/META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.transition:transition:1.6.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.transition.transition-1.6.0",
+      "artifact_sha256": "248c45e1254d31181d2047b0b01394f09a2e539a5d9e89b773d53c62c96860f6",
+      "artifact_file": "transition-1.6.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "070d7795010071edefbef94b8c9d5a2cac5cb5f3b1a2c5e558546438177c8ef8",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/transition/transition/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.transition.transition-1.6.0/META-INF/androidx/transition/transition/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.dynamicanimation:dynamicanimation:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.dynamicanimation.dynamicanimation-1.0.0",
+      "artifact_sha256": "ce005162c229bf308d2d5b12fb6cad0874069cbbeaccee63a8193bd08d40de04",
+      "artifact_file": "dynamicanimation-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "44ce22ee620d28f17301bcc60ad49b69b7d0596c2a87b054ad1e3feac7b4a898",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.legacy:legacy-support-core-utils:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.legacy.legacy-support-core-utils-1.0.0",
+      "artifact_sha256": "a7edcf01d5b52b3034073027bc4775b78a4764bb6202bb91d61c829add8dd1c7",
+      "artifact_file": "legacy-support-core-utils-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "8fd093008b3ee7c06e52c78da2af980a7b47b69b967fa91dad7af466f7a00a38",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.loader:loader:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.loader.loader-1.0.0",
+      "artifact_sha256": "11f735cb3b55c458d470bed9e25254375b518b4b1bad6926783a7026db0f5025",
+      "artifact_file": "loader-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "c978d550808b47434aa49a63164110a50b55b0bcc6160a93a2e37d5110df8c5e",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.emoji2:emoji2:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.emoji2.emoji2-1.4.0",
+      "artifact_sha256": "433febd3434a45667176c76a64f3f205ca6335a6b544c5b5d57f25a38a375242",
+      "artifact_file": "emoji2-1.4.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "1f67221484f7d1260eb6e2b490cd4e7046bf5cb536276d79f972ad3f198b474d",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-process:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-process-2.11.0",
+      "artifact_sha256": "9743f0c7baf27d34497b7e9a1cd497d8260251b03124507963abfaad66c3f552",
+      "artifact_file": "lifecycle-process-2.11.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "63f3303cb0f0ece424fedaba55cd3984e44422e7dd5071debca4a4423216c420",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-process-2.11.0/META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-livedata-core-ktx-2.11.0",
+      "artifact_sha256": "408fac99b61a7ca9d0620f4f24891f85c14ee007cfd027abc3df759a31b0086a",
+      "artifact_file": "lifecycle-livedata-core-ktx-2.11.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "cf5d8651182e43675968e4bff5b018a7b5d9ad75d777ded594ffc7c2d8c0948a",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-livedata-core-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-livedata-core-ktx-2.11.0/META-INF/androidx/lifecycle/lifecycle-livedata-core-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-livedata-2.11.0",
+      "artifact_sha256": "1bc28e40e06ff5e0478b9276ca6287ce6993415b70910745ac916b14dec9b72f",
+      "artifact_file": "lifecycle-livedata-2.11.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ec47faea1d2f68625ac49ad260f5f5233d9b40da922253b57aa153d49b5f5ca8",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-livedata/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-livedata-2.11.0/META-INF/androidx/lifecycle/lifecycle-livedata/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-livedata-core:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-livedata-core-2.11.0",
+      "artifact_sha256": "39b26ef1e081fc88d7054ff1a63d0a5d71876373c33a711ab789c8228d025ad1",
+      "artifact_file": "lifecycle-livedata-core-2.11.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "bedbe8c2230f207c7b27c15a67fa85aff7df681b145a45fd4fd9d6ccedafb2d4",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-livedata-core-2.11.0/META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-viewmodel-ktx-2.11.0",
+      "artifact_sha256": "230af6c866076d320d92c22c7c44bb52afca97f6892ddf987e2906ef2919998f",
+      "artifact_file": "lifecycle-viewmodel-ktx-2.11.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "98cee40062344063eef3f71f9d66032d69e6304ba0858561fc823d73c61b63b4",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-viewmodel-ktx-2.11.0/META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-viewmodel-savedstate-android-2.11.0",
+      "artifact_sha256": "1761707c1ddee002bd97e1a0889a5016f7cd6bd8e0b6b069bcba8b2523d63723",
+      "artifact_file": "lifecycle-viewmodel-savedstate.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "658d326b66a0768ccd35df85c7487494569c63951e090c3a1b019b97bb8a0110",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-viewmodel-savedstate-android-2.11.0/META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-compose-android:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.savedstate.savedstate-compose-android-1.4.0",
+      "artifact_sha256": "0f0ae3032d6c6eea834ee22179c8976160d09d841d30e47f53f56b1b3438774b",
+      "artifact_file": "savedstate-compose.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "de19831dabb84a4d0e120e86dceb08cf62c08606b5d99e91a8f8e6b4a4658883",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.savedstate.savedstate-compose-android-1.4.0/META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-ktx:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.savedstate.savedstate-ktx-1.4.0",
+      "artifact_sha256": "23593939446bc5a154a1e35fddd87b82f19e2adf072207f115bf29a8b431c1d3",
+      "artifact_file": "savedstate-ktx-1.4.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "b085af7cc4bb297ed0f25ca85d3629613ab253c0b532684c6cf77c2aee7471c5",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.savedstate.savedstate-ktx-1.4.0/META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.savedstate:savedstate-android:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.savedstate.savedstate-android-1.4.0",
+      "artifact_sha256": "1656ce62cd233d488bdbbd42e533b80b22435b7a690acae6dbe7302392512c14",
+      "artifact_file": "savedstate.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "b44b215b4cce24ca64b5faa58ff463f4b91abc02af95ba405ade488828f4f779",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/savedstate/savedstate/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.savedstate.savedstate-android-1.4.0/META-INF/androidx/savedstate/savedstate/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-common-jvm:2.11.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-common-jvm-2.11.0",
+      "artifact_sha256": "e6a66e67b9f63a0fb6344f165c1d872376e5fe6d235bffb138af45122cf452a9",
+      "artifact_file": "lifecycle-common-jvm-2.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "421918e01dd8508b0c376207a9e98159ef77fed11eb1d9098294344ed67750c7",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-common-jvm-2.11.0/META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-runtime-compose-android-2.11.0",
+      "artifact_sha256": "7b31489e6e162143c481f14e1ae5a4dc089f8ec58e65976a0502b910c641987f",
+      "artifact_file": "lifecycle-runtime-compose.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "006872b13e979a262c15b40e1422eaebce90bab240b1a08ac9fd7f6020fcca8e",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-runtime-compose-android-2.11.0/META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.ui:ui-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.ui.ui-android-1.11.0",
+      "artifact_sha256": "d98b1e5a0260b58d5ad39286dd928b8c50d56ed2fef2ce573120f4e7c91ec3e2",
+      "artifact_file": "ui.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "1fcfe7167d770b6778e0edf20ffc528f8110bcae4e330c7e3b1b235ed7418066",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/ui/ui/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.ui.ui-android-1.11.0/META-INF/androidx/compose/ui/ui/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.foundation:foundation-android:1.10.4",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.foundation.foundation-android-1.10.4",
+      "artifact_sha256": "184c45ff50559af0b00abfd5b5c0224fd0cf25b55c6098a8874bf4b1fb5f9c33",
+      "artifact_file": "foundation.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "3d721c00baa27094147a2e03a99afdf5fc01af30b59e508961d58c8a07251695",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/foundation/foundation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.foundation.foundation-android-1.10.4/META-INF/androidx/compose/foundation/foundation/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.foundation:foundation-layout-android:1.10.4",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.foundation.foundation-layout-android-1.10.4",
+      "artifact_sha256": "dbd371f7d041bfd89c55ce5a5dd6d7c60da9641009d2b3e794dd9b5e4f772881",
+      "artifact_file": "foundation-layout.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "356bfc8a50accd1b7ea014ff506b9b749271cd5effe916b6f74793cf85946787",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.foundation.foundation-layout-android-1.10.4/META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.animation:animation-core-android:1.10.4",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.animation.animation-core-android-1.10.4",
+      "artifact_sha256": "05ee8844cca8c8e77fe6a3809472326270a1247b48a4ced590635c928cf80a83",
+      "artifact_file": "animation-core.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "e492fe93242d060e9be27662d061adc69fd333db43a88267756a10f9025b9e50",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/animation/animation-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.animation.animation-core-android-1.10.4/META-INF/androidx/compose/animation/animation-core/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.animation:animation-android:1.10.4",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.animation.animation-android-1.10.4",
+      "artifact_sha256": "215da14c3e1ada35d4c71177dc6af1a2d50cc473ca4f126f152deae6cb0fc5b6",
+      "artifact_file": "animation.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "2bb4467760798f40c914076806471fead760e85bd3281e90f450e36faa6f68fd",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/animation/animation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.animation.animation-android-1.10.4/META-INF/androidx/compose/animation/animation/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.compose.runtime:runtime-android:1.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.compose.runtime.runtime-android-1.11.0",
+      "artifact_sha256": "65a9e3c6b496e255bb54268ff4e44d3a6a316434d7e9310bdd940f41c2e0b6e7",
+      "artifact_file": "runtime.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ccf1c98d5c4177bea952c4e2a3c6027edea8e92623ece2ab83b70370e37f7fb2",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/compose/runtime/runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.compose.runtime.runtime-android-1.11.0/META-INF/androidx/compose/runtime/runtime/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.window:window-core-android:1.5.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.window.window-core-android-1.5.0",
+      "artifact_sha256": "d0d50db0756194a6d49a66ad8dafd17b24b4c5fbd8379375056e2eb9bdfeaf22",
+      "artifact_file": "window-core.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "463c50b22a969c6274ebdb7b5f56ba1ea1dde352e9679f0a0ba90f3971dbcd57",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/window/window-core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.window.window-core-android-1.5.0/META-INF/androidx/window/window-core/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.window:window:1.5.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.window.window-1.5.0",
+      "artifact_sha256": "5de2d48aa578402f46deb5294a955cee62f0c7d8c1840ef626fc7afb8abe22f9",
+      "artifact_file": "window-1.5.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "d4f22b991a69600e2ffc36b42ac199626fd96d5f1648c3beeccd35de06fcc351",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/window/window/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.window.window-1.5.0/META-INF/androidx/window/window/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlinx.kotlinx-coroutines-android-1.11.0",
+      "artifact_sha256": "c2cb206d27017c7d1bf5ff179787397543d13748dbabb0d7237e1585e0b29044",
+      "artifact_file": "kotlinx-coroutines-android-1.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "224567420d3e0ed5fef40f789fded45dfd51b162319e28d77d3c9a8dec4821b8",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlinx.kotlinx-coroutines-core-jvm-1.11.0",
+      "artifact_sha256": "d1d75aa01dffbb4d1c520e67e4c4e7f5f6174718e7cb4632412503f2f0e604fa",
+      "artifact_file": "kotlinx-coroutines-core-jvm-1.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "dd54b97aa3fab91fc24f5df2916c22be9429a339d2f45b7ff092332f6c19dc39",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.11.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlinx.kotlinx-coroutines-play-services-1.11.0",
+      "artifact_sha256": "f441579409a9befc7391ae5620de773590dd6536b979d4a5a2a6e05b5f81e4d4",
+      "artifact_file": "kotlinx-coroutines-play-services-1.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "24b135555039f77ced1353a46ce38a5a270496dbb0872a150e00a9536f1bb598",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-tasks:18.2.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-tasks-18.2.0",
+      "artifact_sha256": "7f2aaa8f502068eaf54356ca92aec04271d6e7c416c52c45c0d23440fcbd1654",
+      "artifact_file": "play-services-tasks-18.2.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "6b99c48a895d155e58abcee66cc22146db83abd5d84caf6c8f7a2aea9b1bcd21",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "653d2e7a2bb02c79b897e826df9c3b2d8e8b1a3b2cef5e29585124fa455ddaf5",
+          "copied_to": "com.google.android.gms.play-services-tasks-18.2.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.android.gms:play-services-basement:18.8.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.gms.play-services-basement-18.8.0",
+      "artifact_sha256": "deb9aea6c5a1874442baa5341117c0c71ce05a729c26fff555cb11f4be0e46e6",
+      "artifact_file": "play-services-basement-18.8.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Android Software Development Kit License",
+          "url": "https://developer.android.com/studio/terms.html"
+        }
+      ],
+      "pom_sha256": "78e7ff73fc7d7ce9130f070b45be9d30b5e7551bc2f2ca75c9abe0b1b7f70ca2",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "ce8b3284215b312d3aaeb2ca73228b1b52557ca5151bd8725b47e11a707ccf77",
+          "copied_to": "com.google.android.gms.play-services-basement-18.8.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.fragment:fragment:1.1.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.fragment.fragment-1.1.0",
+      "artifact_sha256": "a14c8b8f2153f128e800fbd266a6beab1c283982a29ec570d2cc05d307d81496",
+      "artifact_file": "fragment-1.1.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ef78eb27ac02ddf3545d5f8a3857c73a2837a01853f8d5fcf77251011db52544",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-viewmodel-2.11.0",
+      "artifact_sha256": "4b809cf9eb7323d200504e95921feb777ff080215cadb8237742d5ed0ba5b792",
+      "artifact_file": "lifecycle-viewmodel-2.11.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "e22ea0fca36eed3f649120fdadcf1d96f7f9a47d58472059d234b0cc62c9f570",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-viewmodel-2.11.0/META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-android:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-viewmodel-android-2.11.0",
+      "artifact_sha256": "509aa5c0711e61a1571024b4f8431dc9aa20960d23cbadb01f21a33fd864352a",
+      "artifact_file": "lifecycle-viewmodel.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "c6d78741c43ccf10d5da5f0e040dedfffda20b9748caa038dc58be25d35c90a3",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-viewmodel-android-2.11.0/META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.browser:browser:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.browser.browser-1.4.0",
+      "artifact_sha256": "e1906f84512f1ea5e4c926dbb915789ad8f7494fa4ee9ad245163f76185cecda",
+      "artifact_file": "browser-1.4.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "9fc2cbef7b4573d171582a18f0e6fd1b91083b270256af66c3d72477d97cd0e8",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.viewpager:viewpager:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.viewpager.viewpager-1.0.0",
+      "artifact_sha256": "147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682",
+      "artifact_file": "viewpager-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "1f72f836339d03c6eb013f65075e76ca87075a577578eb4f95f74a3a5d253128",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.autofill:autofill:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.autofill.autofill-1.0.0",
+      "artifact_sha256": "c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd",
+      "artifact_file": "autofill-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "3677abead5d4e06cf76cbacb954151e051779c2274494451fb424e375aa9e450",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.customview:customview-poolingcontainer:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.customview.customview-poolingcontainer-1.0.0",
+      "artifact_sha256": "3584102fc49bf399c56e3b7be4bfe12000c46112320cd8cf85cc0a8f93f3e752",
+      "artifact_file": "customview-poolingcontainer-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "9fa62196c4c4e79b6a58dbb38a8c022bef8db21989d7dae2da0f6f5b66289a9c",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.core:core-ktx:1.16.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.core.core-ktx-1.16.0",
+      "artifact_sha256": "1766dbd82f64a12dcd359ecb6f15f3cf35db4d66d22961a7c51b2ffc6468314c",
+      "artifact_file": "core-ktx-1.16.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "4660cfb606ed89828ba3e10f79b29809ffb677ee5d2346fe9bcb03dfc4b9b645",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/core/core-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.core.core-ktx-1.16.0/META-INF/androidx/core/core-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.customview:customview:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.customview.customview-1.0.0",
+      "artifact_sha256": "20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2",
+      "artifact_file": "customview-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "ce9e47b87184f5bd5e139e9becd5b26476d42d78c31bf2fdedc37acb41b9ad49",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.graphics:graphics-path:1.0.1",
+      "type": "aar",
+      "coordinate_directory": "androidx.graphics.graphics-path-1.0.1",
+      "artifact_sha256": "8ca4032b6d79b351f0b59ad4b580eddbb9423e1652f7c958830687f1eee2ec03",
+      "artifact_file": "graphics-path-1.0.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "866fb357c7146f5f7678ad44e4bc6c2823d568defce1ed2805bb6c899606b228",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.core:core:1.16.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.core.core-1.16.0",
+      "artifact_sha256": "6bf03d39dbe3744acce227d3b697374c3625aae1025fbec8ad9fd7bd58bce431",
+      "artifact_file": "core-1.16.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "074974a1550221af7aa85ded6903c3d84c9bdedf9e6b4ff3b0cb471329b5ac77",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/core/core/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.core.core-1.16.0/META-INF/androidx/core/core/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED",
+      "alternate_artifacts": [
+        {
+          "file": "core-1.16.0.aar",
+          "sha256": "6bf03d39dbe3744acce227d3b697374c3625aae1025fbec8ad9fd7bd58bce431"
+        }
+      ]
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-android:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-runtime-android-2.11.0",
+      "artifact_sha256": "8711865f8d3603bc05decc03bb42aab2faa8d8bc55b3b12a0a8e516b562b60ca",
+      "artifact_file": "lifecycle-runtime.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "1dfd1f739d71957166a0511a6fb2cbfc8da766c1840d5664063898ed6dac8aa6",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-runtime-android-2.11.0/META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-common-java8:2.11.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-common-java8-2.11.0",
+      "artifact_sha256": "895e71679cd319db8140664d650af6695b0530f5896be9b8ecccd24cc4f6674f",
+      "artifact_file": "lifecycle-common-java8-2.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "3d02f40af88dba161d4be407ed07723d7131ac464193ffe05c96bc9cb72e9034",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-common-java8-2.11.0/META-INF/androidx/lifecycle/lifecycle-common-java8/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-viewmodel-compose-android-2.11.0",
+      "artifact_sha256": "2bafd402807bd4af05c06cf58c48cbdad09521e2145273faae90908b7712f689",
+      "artifact_file": "lifecycle-viewmodel-compose.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "350daf4884944f4f0c82edd3e66ea195342bcffd4945689057a5fada9cd79f4c",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-viewmodel-compose/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-viewmodel-compose-android-2.11.0/META-INF/androidx/lifecycle/lifecycle-viewmodel-compose/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.lifecycle.lifecycle-runtime-ktx-android-2.11.0",
+      "artifact_sha256": "1fead96607f8b4ebd2bc5840c6fcf08b09fc47ceb1665e4b381dce80b19f32a0",
+      "artifact_file": "lifecycle-runtime-ktx.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "a5e598838f5ce314cff3b7b5cd4ed53119ae7a307a51a9a519fef9f1fe95d57f",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.lifecycle.lifecycle-runtime-ktx-android-2.11.0/META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.11.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlinx.kotlinx-serialization-core-jvm-1.11.0",
+      "artifact_sha256": "f4a801c647d4351327cd9e1ac4113e2be9ea37a64ab0abae269c25a52e28f35d",
+      "artifact_file": "kotlinx-serialization-core-jvm-1.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "83039385976fdc494241f4572558a136e7b21116d7279b26daf335478bfacb57",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.11.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlinx.kotlinx-serialization-json-jvm-1.11.0",
+      "artifact_sha256": "563a25b4eb5c9128ae9c2479f3d1a5c44dcd176112b91cf03682e906eba5c935",
+      "artifact_file": "kotlinx-serialization-json-jvm-1.11.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "dc6ffce390f328d9bca740a63b91092afd09f4473a1f2a80d77d64b3c5b505d3",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.squareup.okhttp3:okhttp-android:5.5.0",
+      "type": "aar",
+      "coordinate_directory": "com.squareup.okhttp3.okhttp-android-5.5.0",
+      "artifact_sha256": "6c7fd12f092e64ca2eae0b8a8023900c0d7ffec57888cf8abc8085c6f42e1dcc",
+      "artifact_file": "okhttp.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "9e707dd79d04b92a6da7f3fdd135ac6f55ff97e462e0c4daed29c6e894c965b4",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlin.kotlin-stdlib-jdk8-1.8.0",
+      "artifact_sha256": "05b62804441b0c9a1920b6b7d5cf7329a4e24b6258478e32b1f046ca01900946",
+      "artifact_file": "kotlin-stdlib-jdk8-1.8.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "2bb6c7551b97c7ba029f9866582e7aa19d63abfd4cd53da3fc0c462f3ab5fc26",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-experimental:1.5.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.annotation.annotation-experimental-1.5.0",
+      "artifact_sha256": "02b0a4256618f85386c92e5cec166dc7f300820888a290227a3c0c65b82cbb36",
+      "artifact_file": "annotation-experimental-1.5.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "7a94595399931c25a49f9af93daa4e977dc2d375458e4e74bb8d35ebcb51848d",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/annotation/annotation-experimental/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.annotation.annotation-experimental-1.5.0/META-INF/androidx/annotation/annotation-experimental/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlin.kotlin-stdlib-jdk7-1.8.0",
+      "artifact_sha256": "4c889d1d9803f5f2eb6c1592a6b7e62369ac7660c9eee15aba16fec059163666",
+      "artifact_file": "kotlin-stdlib-jdk7-1.8.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "dfa9644a6ae5b898ee475bb1f57e830ba1f770aee6c9c15f8112aa381180184a",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.security:security-crypto:1.1.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.security.security-crypto-1.1.0",
+      "artifact_sha256": "2831ec1b455e8cc2ff861e8384d7893b42b3307c00f3be843feb02af8ac04b56",
+      "artifact_file": "security-crypto-1.1.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "70cdebe55ea7f84ff63ba7fdb6dc7186476da7a0806531cb8f859b94866f15ef",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/security/security-crypto/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.security.security-crypto-1.1.0/META-INF/androidx/security/security-crypto/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.profileinstaller:profileinstaller:1.4.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.profileinstaller.profileinstaller-1.4.0",
+      "artifact_sha256": "d502141fcce902430f62b674c32aecd0f75262e7ee2cd15c74adb617cd13130a",
+      "artifact_file": "profileinstaller-1.4.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "d5fe39981a3b4b7c39585130da0bfc93835054c834a438d3e63e065e5f78be55",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.profileinstaller.profileinstaller-1.4.0/META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.startup:startup-runtime:1.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.startup.startup-runtime-1.2.0",
+      "artifact_sha256": "f51d361d17b30b09cfb9e2aebf301d113f99437cbf462a066092795fb60eddd2",
+      "artifact_file": "startup-runtime-1.2.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "69594163d8bb148df97a9fbb5aa8a92486bb8961db5f73871b8a84122616593b",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/startup/startup-runtime/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.startup.startup-runtime-1.2.0/META-INF/androidx/startup/startup-runtime/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.arch.core:core-runtime:2.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.arch.core.core-runtime-2.2.0",
+      "artifact_sha256": "a1be5e0caa2b07623862af6ae21b3ab0718123245184d0e30dea81b53f990a47",
+      "artifact_file": "core-runtime-2.2.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "0f953706598140d9d8735cdd5aeb1fa35933f4e2f31c0bf3eb81a053a4c8c1a5",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.localbroadcastmanager:localbroadcastmanager:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.localbroadcastmanager.localbroadcastmanager-1.0.0",
+      "artifact_sha256": "e71c328ceef5c4a7d76f2d86df1b65d65fe2acf868b1a4efd84a3f34336186d8",
+      "artifact_file": "localbroadcastmanager-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "a000041f5a1f79283c5175e1bb60cf3683780f401c6a9d34fbe9751253fa6ff9",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-components:19.0.0",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.firebase-components-19.0.0",
+      "artifact_sha256": "5d79597f7774b2f68ad57e91c2592e89ecef4d09a5f1c5c03c75f573f00cb3e4",
+      "artifact_file": "firebase-components-19.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "45fd1e8fd3e8d43a868948ee31771b78d2e5fc281b77254d90a995e14e299691",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "copied_to": "com.google.firebase.firebase-components-19.0.0/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.versionedparcelable:versionedparcelable:1.1.1",
+      "type": "aar",
+      "coordinate_directory": "androidx.versionedparcelable.versionedparcelable-1.1.1",
+      "artifact_sha256": "57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4",
+      "artifact_file": "versionedparcelable-1.1.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "5f51e65873ca612de3838fa90d2ee95b8d040efd31b9c390a19bf94d615cdb2f",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.collection:collection-ktx:1.5.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.collection.collection-ktx-1.5.0",
+      "artifact_sha256": "939b4a8697640e77d83e4e8b4c4a9d18f8130198c5961194af8dd9db9dc7c353",
+      "artifact_file": "collection-ktx-1.5.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "983f8d0630d072d5bfcd166a498ac7213f3a44a98c09051004ce96429d867cea",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/collection/collection-ktx/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.collection.collection-ktx-1.5.0/META-INF/androidx/collection/collection-ktx/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.collection:collection-jvm:1.5.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.collection.collection-jvm-1.5.0",
+      "artifact_sha256": "70b35924e4babcdffa37d0e575ee039c56a2d97123342624c48b603233704341",
+      "artifact_file": "collection-jvm-1.5.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "11c415864d3402f61d426e67210158dce1b04680412526a994f1823ecd3cb388",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/collection/collection/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.collection.collection-jvm-1.5.0/META-INF/androidx/collection/collection/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.arch.core:core-common:2.2.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.arch.core.core-common-2.2.0",
+      "artifact_sha256": "65308a06b1c00ee186cb9e19321383f043b993813f1522c47f4a3e3303bdba41",
+      "artifact_file": "core-common-2.2.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "1e17d4af8d6425be2a69f8af4d654a87e0456259a9eef1542869bcb023547e28",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.sqlite:sqlite-framework-android:2.6.2",
+      "type": "aar",
+      "coordinate_directory": "androidx.sqlite.sqlite-framework-android-2.6.2",
+      "artifact_sha256": "b19125c7fff34222e0f380361fc179ab214e4d82e1a50b0c068ca26c851a6231",
+      "artifact_file": "sqlite-framework.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "2618a352ec57009a207575830c11bd6013cd5548df472a0dba678c64821c0446",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/sqlite/sqlite-framework/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.sqlite.sqlite-framework-android-2.6.2/META-INF/androidx/sqlite/sqlite-framework/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.sqlite:sqlite-android:2.6.2",
+      "type": "aar",
+      "coordinate_directory": "androidx.sqlite.sqlite-android-2.6.2",
+      "artifact_sha256": "514f8de4f7bdba2fa8d748d2b22fdcdfb623bd3770a667bf0adc0ad259f03ed2",
+      "artifact_file": "sqlite.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "1407cf53cb40a813434903fee252420f32c109f88560ac8adc771858260d7a3c",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/sqlite/sqlite/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.sqlite.sqlite-android-2.6.2/META-INF/androidx/sqlite/sqlite/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "androidx.interpolator:interpolator:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.interpolator.interpolator-1.0.0",
+      "artifact_sha256": "33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a",
+      "artifact_file": "interpolator-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "0ddc07cc39699f48ecd9ec894b5830c0f09e22e82959294edf37217224c88b7b",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.concurrent:concurrent-futures:1.1.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.concurrent.concurrent-futures-1.1.0",
+      "artifact_sha256": "0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e",
+      "artifact_file": "concurrent-futures-1.1.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "748a34eb5d13d19d187adecaea82667fded5f1b0b98a655e13ed2e4a8b3d8ae6",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.tracing:tracing:1.2.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.tracing.tracing-1.2.0",
+      "artifact_sha256": "6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2",
+      "artifact_file": "tracing-1.2.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "f34bec4eb58871d31002901377108aaa1ebfe77fa6d882b8b86200b158e26ea1",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.documentfile:documentfile:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.documentfile.documentfile-1.0.0",
+      "artifact_sha256": "865a061ef2fad16522f8433536b8d47208c46ff7c7745197dfa1eeb481869487",
+      "artifact_file": "documentfile-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "013288a9317a552706ce625fb24493e8223288529223ec578cf855a5ae9c16e5",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.print:print:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.print.print-1.0.0",
+      "artifact_sha256": "1d5c7f3135a1bba661fc373fd72e11eb0a4adbb3396787826dd8e4190d5d9edd",
+      "artifact_file": "print-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "62482c0594841bee24bb996abb6cb7b320a6a3b77dca9f0a0ba4fe3be5530aa7",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.annotation:annotation-jvm:1.10.0",
+      "type": "jar",
+      "coordinate_directory": "androidx.annotation.annotation-jvm-1.10.0",
+      "artifact_sha256": "ddd072ddbb553178e205517ce777b2f05aa9e412982d9ecb4eedc74f1212f697",
+      "artifact_file": "annotation-jvm-1.10.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "5eece0903b4810aa1da85414dc4c2746046d878a543aa12dd4f1fe74171f7506",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/annotation/annotation/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.annotation.annotation-jvm-1.10.0/META-INF/androidx/annotation/annotation/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "io.grpc:grpc-okhttp:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-okhttp-1.62.2",
+      "artifact_sha256": "9e903ffd2b30d2fb7b54ca4d72915b1ab35b0d22bc9098565b0e8f4228d59afe",
+      "artifact_file": "grpc-okhttp-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "235ea9a3d323071114bda607b8dfb652b9ad9680035f0c184617cf49afad6abe",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.squareup.okio:okio-jvm:3.18.1",
+      "type": "jar",
+      "coordinate_directory": "com.squareup.okio.okio-jvm-3.18.1",
+      "artifact_sha256": "b97b640557a650d15411f2be29aef558c4e422a83653cb18ba494311dbed18be",
+      "artifact_file": "okio-jvm-3.18.1.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "6457712bf7dfdfa0d1b25a303600288c34a1ff8613d55c24c8c99bcc63301dd0",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "androidx.core:core-viewtree:1.0.0",
+      "type": "aar",
+      "coordinate_directory": "androidx.core.core-viewtree-1.0.0",
+      "artifact_sha256": "dc1b678d58ebcf2bfa1587be68ff826694ce3d221251b9ef30d4d4b36297e6de",
+      "artifact_file": "core-viewtree-1.0.0.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "d4f2ed1176fa8c5612b80f74c952a8799142a9ed36022a1a238fde5b140580d9",
+      "pom_organization": "The Android Open Source Project",
+      "embedded_license_members": [
+        {
+          "member": "META-INF/androidx/core/core-viewtree/LICENSE.txt",
+          "sha256": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
+          "copied_to": "androidx.core.core-viewtree-1.0.0/META-INF/androidx/core/core-viewtree/LICENSE.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "org.jetbrains.kotlin:kotlin-stdlib:2.4.20-Beta1",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.kotlin.kotlin-stdlib-2.4.20-Beta1",
+      "artifact_sha256": "1974250bd4d97b8e283bec142a8f0dd631c3afcfe44ca4109eaf50a9869922c3",
+      "artifact_file": "kotlin-stdlib-2.4.20-Beta1.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "485cc73e4ddda4c53c732ac759b297911ef5f6f494f0c776f8830a7c24ba0d49",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-android:1.62.2",
+      "type": "aar",
+      "coordinate_directory": "io.grpc.grpc-android-1.62.2",
+      "artifact_sha256": "2544920ea5f46720dcf75e8200a374d0d376fdc8f294287bb57975bab382a639",
+      "artifact_file": "grpc-android-1.62.2.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "d82d7c681679478eba0e1e13e41fcf9e503970822114eea22a24c256ded0f4a7",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-protobuf-lite:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-protobuf-lite-1.62.2",
+      "artifact_sha256": "79997989a8c2b5bf4dd18182a2df2e2f668703d68ba7c317e7a07809d33f91f4",
+      "artifact_file": "grpc-protobuf-lite-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "132ae280e040b9572291a96ad0b145512ea7e772eb980a2795c5c8e15b4bc6fc",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-stub:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-stub-1.62.2",
+      "artifact_sha256": "fb4ca679a4214143406c65ac4167b2b5e2ee2cab1fc101566bb1c4695d105e36",
+      "artifact_file": "grpc-stub-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "15c8f1eae999d33c423421060d2bd4016e009ac37afab920221f1f46a6bbf45a",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-util:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-util-1.62.2",
+      "artifact_sha256": "3c7103e6f3738571e3aeda420fe2a6ac68e354534d8b66f41897b6755b48b735",
+      "artifact_file": "grpc-util-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "df190a37517a6b8b191b76056443bb0fa9fe17185101afda489ebc5da0e00342",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-core:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-core-1.62.2",
+      "artifact_sha256": "18439902c473a2c1511e517d13b8ae796378850a8eda43787c6ba778fa90fcc5",
+      "artifact_file": "grpc-core-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "51170cef337d5ab1c1a9fb940188ee59a43fb19c94c9ce546053e50c4ff38123",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-context:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-context-1.62.2",
+      "artifact_sha256": "9959747df6a753119e1c1a3dff01aa766d2455f5e4860acaa305359e1d533a05",
+      "artifact_file": "grpc-context-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "ff8013aca18b798fa8699b6a57f69e14f4db00a69098b1e61de5a0cb54238c97",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "io.grpc:grpc-api:1.62.2",
+      "type": "jar",
+      "coordinate_directory": "io.grpc.grpc-api-1.62.2",
+      "artifact_sha256": "2e896944cf513e0e5cfd32bcd72c89601a27c6ca56916f84b20f3a13bacf1b1f",
+      "artifact_file": "grpc-api-1.62.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "2df2c873107baa36fa3852644a8888b9f77428270501977a540ccf4dba040b49",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.guava:guava:33.7.2-android",
+      "type": "jar",
+      "coordinate_directory": "com.google.guava.guava-33.7.2-android",
+      "artifact_sha256": "b949fe975a32421c1a2633c07a4f1578b462f2f467668aa0a4023c5ff7c4a808",
+      "artifact_file": "guava-33.7.2-android.jar",
+      "pom_declared_licenses": [],
+      "pom_sha256": "f7f6481d044bb0c3fd94f8be74a703c61dce54bc5d6c84bdcec9c1d9bfa27f1d",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "META-INF/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "copied_to": "com.google.guava.guava-33.7.2-android/META-INF/LICENSE"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "org.jetbrains:annotations:23.0.0",
+      "type": "jar",
+      "coordinate_directory": "org.jetbrains.annotations-23.0.0",
+      "artifact_sha256": "7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05",
+      "artifact_file": "annotations-23.0.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "c9490f655132328df2cfbcfdf743f53fc3916d6c1d10437175a6ca6e3a67771c",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.crypto.tink:tink-android:1.8.0",
+      "type": "jar",
+      "coordinate_directory": "com.google.crypto.tink.tink-android-1.8.0",
+      "artifact_sha256": "5efe8f1cb6e75814ae06793d5ff8d9b01e6f88ef97ecc062d14ebc27027dbf78",
+      "artifact_file": "tink-android-1.8.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "83e3b5cdd1fee04f3fad72c4ce584a54d0a637b93d2bb2bd85da4ae67a673e3e",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "org.jspecify:jspecify:1.0.1",
+      "type": "jar",
+      "coordinate_directory": "org.jspecify.jspecify-1.0.1",
+      "artifact_sha256": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
+      "artifact_file": "jspecify-1.0.1.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "55b38bf1a7b1d8ea518cf2f4f3ae9aaa236e61bbf0b6bd31ffb49753a059dd5e",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.code.gson:gson:2.10.1",
+      "type": "jar",
+      "coordinate_directory": "com.google.code.gson.gson-2.10.1",
+      "artifact_sha256": "4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593",
+      "artifact_file": "gson-2.10.1.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache-2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.firebase:firebase-annotations:17.0.0",
+      "type": "jar",
+      "coordinate_directory": "com.google.firebase.firebase-annotations-17.0.0",
+      "artifact_sha256": "f80305e6f7b5d111278d4df9504f51f7230e06c6457a0fa7c16e236c7613cc71",
+      "artifact_file": "firebase-annotations-17.0.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "7ac92dfc3fbbdf6d68c8068edfc47505e8c737fee58946788cf14148c17f76d2",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.firebase:protolite-well-known-types:18.0.1",
+      "type": "aar",
+      "coordinate_directory": "com.google.firebase.protolite-well-known-types-18.0.1",
+      "artifact_sha256": "edd7868244e3f67896efb0c4c6bc9b4e8ab2570b308f45cafe47ea887895e671",
+      "artifact_file": "protolite-well-known-types-18.0.1.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "46bb8759a4afaf2c1c967bceeb42fa6106f2e08ee7baf95de376edddfc142f72",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "copied_to": "com.google.firebase.protolite-well-known-types-18.0.1/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
+      "type": "jar",
+      "coordinate_directory": "com.google.guava.listenablefuture-9999.0-empty-to-avoid-conflict-with-guava",
+      "artifact_sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+      "artifact_file": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "18d4b1db26153d4e55079ce1f76bb1fe05cdb862ef9954a88cbcc4ff38b8679b",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.android.play:core-common:2.0.3",
+      "type": "aar",
+      "coordinate_directory": "com.google.android.play.core-common-2.0.3",
+      "artifact_sha256": "4303255f152c59b954919bb471d14ee5fed2df783565dea8528b08083ba7342b",
+      "artifact_file": "core-common-2.0.3.aar",
+      "pom_declared_licenses": [
+        {
+          "name": "Play Core Software Development Kit Terms of Service",
+          "url": "https://developer.android.com/guide/playcore/license"
+        }
+      ],
+      "pom_sha256": "c159a57e4e59a072864f4efd6bb2fafda7239f427f5f00e166104f14943f7aa9",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "LICENSE",
+          "sha256": "dad11d2da19198161f392a355c870025157763b1942fc30f789308f678269883",
+          "copied_to": "com.google.android.play.core-common-2.0.3/LICENSE"
+        },
+        {
+          "member": "third_party_licenses.txt",
+          "sha256": "dad11d2da19198161f392a355c870025157763b1942fc30f789308f678269883",
+          "copied_to": "com.google.android.play.core-common-2.0.3/third_party_licenses.txt"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "javax.inject:javax.inject:1",
+      "type": "jar",
+      "coordinate_directory": "javax.inject.javax.inject-1",
+      "artifact_sha256": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff",
+      "artifact_file": "javax.inject-1.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "943e12b100627804638fa285805a0ab788a680266531e650921ebfe4621a8bfa",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.errorprone:error_prone_annotations:2.50.0",
+      "type": "jar",
+      "coordinate_directory": "com.google.errorprone.error_prone_annotations-2.50.0",
+      "artifact_sha256": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a",
+      "artifact_file": "error_prone_annotations-2.50.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "71a0680d277324bab46bec4b00f6f111c1b794a931d0d8cda79bcb9246982f92",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.protobuf:protobuf-javalite:3.25.5",
+      "type": "jar",
+      "coordinate_directory": "com.google.protobuf.protobuf-javalite-3.25.5",
+      "artifact_sha256": "79a3ff51ac2a8b1be7fffa228483d64974f17f3effffd966b054d87179e45634",
+      "artifact_file": "protobuf-javalite-3.25.5.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "BSD-3-Clause",
+          "url": "https://opensource.org/licenses/BSD-3-Clause"
+        }
+      ],
+      "pom_sha256": "63409d85877b2d63c81634f1b2274250fe56ee3d3ef3e8a3f65c1cb4707266f2",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_BSD_3_CLAUSE_UPSTREAM_VERIFIED",
+      "upstream_license": {
+        "file": "LICENSE.BSD-3-Clause.txt",
+        "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+        "source": "protocolbuffers/protobuf v3.25.5 LICENSE"
+      }
+    },
+    {
+      "coordinate": "io.perfmark:perfmark-api:0.26.0",
+      "type": "jar",
+      "coordinate_directory": "io.perfmark.perfmark-api-0.26.0",
+      "artifact_sha256": "b7d23e93a34537ce332708269a0d1404788a5b5e1949e82f5535fce51b3ea95b",
+      "artifact_file": "perfmark-api-0.26.0.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "https://opensource.org/licenses/Apache-2.0"
+        }
+      ],
+      "pom_sha256": "7edee48616e17b61297eae3a82eb483a85e56d2567929378aa46f30a950322da",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+      "type": "jar",
+      "coordinate_directory": "com.google.code.findbugs.jsr305-3.0.2",
+      "artifact_sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "artifact_file": "jsr305-3.0.2.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The Apache Software License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "19889dbdf1b254b2601a5ee645b8147a974644882297684c798afe5d63d78dfe",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "com.google.android:annotations:4.1.1.4",
+      "type": "jar",
+      "coordinate_directory": "com.google.android.annotations-4.1.1.4",
+      "artifact_sha256": "ba734e1e84c09d615af6a09d33034b4f0442f8772dec120efb376d86a565ae15",
+      "artifact_file": "annotations-4.1.1.4.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0"
+        }
+      ],
+      "pom_sha256": "e4bb54753c36a27a0e5d70154a5034fedd8feac4282295034bfd483d6c7aae78",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    },
+    {
+      "coordinate": "org.codehaus.mojo:animal-sniffer-annotations:1.23",
+      "type": "jar",
+      "coordinate_directory": "org.codehaus.mojo.animal-sniffer-annotations-1.23",
+      "artifact_sha256": "9ffe526bf43a6348e9d8b33b9cd6f580a7f5eed0cf055913007eda263de974d0",
+      "artifact_file": "animal-sniffer-annotations-1.23.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "The MIT License",
+          "url": "https://opensource.org/licenses/MIT"
+        }
+      ],
+      "pom_sha256": "5610db06b733641acbc7a0c48a80c40069db627bad043f8c7c8d7afb4f6a3d27",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_MIT_UPSTREAM_VERIFIED",
+      "upstream_license": {
+        "file": "LICENSE.MIT.txt",
+        "sha256": "39153a49dbb7cb74bcbcaa8120e1c16844f26e0582353416bb098571969fc8bb",
+        "source": "animal-sniffer-annotations-1.23.pom license header"
+      }
+    },
+    {
+      "coordinate": "com.google.guava:failureaccess:1.0.3",
+      "type": "jar",
+      "coordinate_directory": "com.google.guava.failureaccess-1.0.3",
+      "artifact_sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+      "artifact_file": "failureaccess-1.0.3.jar",
+      "pom_declared_licenses": [],
+      "pom_sha256": "c54beff37f6d42d43e14722d54a522c9ad51ef97fc5b79277e62a3ebf882f3bb",
+      "pom_organization": null,
+      "embedded_license_members": [
+        {
+          "member": "META-INF/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "copied_to": "com.google.guava.failureaccess-1.0.3/META-INF/LICENSE"
+        }
+      ],
+      "disposition": "EMBEDDED_NOTICE_VERIFIED"
+    },
+    {
+      "coordinate": "com.google.j2objc:j2objc-annotations:3.1",
+      "type": "jar",
+      "coordinate_directory": "com.google.j2objc.j2objc-annotations-3.1",
+      "artifact_sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b",
+      "artifact_file": "j2objc-annotations-3.1.jar",
+      "pom_declared_licenses": [
+        {
+          "name": "Apache License, Version 2.0",
+          "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+        }
+      ],
+      "pom_sha256": "14570838500034fc1b47c8205ce1c9d6b255c1ccdd2d1afdcdcbf75e89b24a33",
+      "pom_organization": null,
+      "embedded_license_members": [],
+      "disposition": "POM_DECLARED_APACHE_2_0"
+    }
+  ]
+}

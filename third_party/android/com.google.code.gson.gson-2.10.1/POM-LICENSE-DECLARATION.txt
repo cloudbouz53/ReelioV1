@@ -1,0 +1,6 @@
+Coordinate: com.google.code.gson:gson:2.10.1
+Artifact SHA-256: 4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593
+POM SHA-256: d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7
+Declared license(s):
+  - Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

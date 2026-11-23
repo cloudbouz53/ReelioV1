@@ -1,0 +1,6 @@
+Coordinate: androidx.autofill:autofill:1.0.0
+Artifact SHA-256: c9468f56e05006ea151a426c54957cd0799b8b83a579d2846dd22061f33e5ecd
+POM SHA-256: 3677abead5d4e06cf76cbacb954151e051779c2274494451fb424e375aa9e450
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

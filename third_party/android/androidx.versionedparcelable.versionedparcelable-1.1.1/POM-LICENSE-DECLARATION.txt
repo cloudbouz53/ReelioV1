@@ -1,0 +1,6 @@
+Coordinate: androidx.versionedparcelable:versionedparcelable:1.1.1
+Artifact SHA-256: 57e8d93260d18d5b9007c9eed3c64ad159de90c8609ebfc74a347cbd514535a4
+POM SHA-256: 5f51e65873ca612de3838fa90d2ee95b8d040efd31b9c390a19bf94d615cdb2f
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

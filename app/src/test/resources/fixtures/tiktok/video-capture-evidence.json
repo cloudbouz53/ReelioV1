@@ -1,0 +1,23 @@
+{
+  "captureDate": "2026-10-18",
+  "transport": "curl",
+  "steps": [
+    {
+      "status": 200,
+      "httpMs": 991,
+      "bytes": 398580
+    }
+  ],
+  "challengePresentAfter": false,
+  "videoDetailPresent": true,
+  "statusCode": 10204,
+  "itemIdMatches": false,
+  "cookieNames": [
+    "msToken",
+    "tt_chain_token",
+    "tt_csrf_token",
+    "ttwid"
+  ],
+  "outcome": "no-matching-item",
+  "releaseReview": "Historical measurements only; source identities, response-header dumps and response excerpts omitted in 2026-11-04 redistribution pass. Not synthetic or fresh validation."
+}

@@ -1,0 +1,15 @@
+Reelio
+Copyright 2026 Reelio contributors
+
+Original Reelio contributions are selected by the owner to be licensed under the Apache
+License, Version 2.0, to the extent their contributors have authority to license them;
+the owner's rights confirmation is pending and this is not yet an authorized grant.
+Third-party components retain their own copyright and license terms.
+Preserve third_party/licenses/ and third_party/android/.
+Current artifact-verified release-runtime closure: docs/RELEASE_RUNTIME_CLOSURE.json
+(142 coordinates); historical Android versions and hashes: docs/ANDROID_REDISTRIBUTION.json;
+icon provenance: third_party/HUGEICONS_PROVENANCE.json.
+See third_party/README.md for source obligations
+and the unresolved PlatformDetector owner rights grant (the uncertain artwork was
+replaced with independently generated placeholders). This notice grants no
+rights to works whose ownership or redistribution license is unresolved.

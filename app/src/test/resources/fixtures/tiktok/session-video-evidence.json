@@ -1,0 +1,33 @@
+{
+  "captureDate": "2026-10-18",
+  "profileStatus": 200,
+  "challengePresent": true,
+  "secondStatus": 200,
+  "powIterations": 51,
+  "secondChallenge": false,
+  "profileScopeKeys": [
+    "webapp.app-context",
+    "webapp.biz-context",
+    "webapp.i18n-translation",
+    "seo.abtest",
+    "webapp.user-detail",
+    "webapp.a-b"
+  ],
+  "publicVideoPaths": [],
+  "publicPostIds": [],
+  "videoStatus": 200,
+  "videoChallengePresent": false,
+  "videoDetailPresent": true,
+  "statusCode": 10204,
+  "itemIdMatches": false,
+  "cookieNames": [
+    "_wafchallengeid",
+    "_waftokenid",
+    "msToken",
+    "tt_chain_token",
+    "tt_csrf_token",
+    "ttwid"
+  ],
+  "outcome": "no-matching-item",
+  "releaseReview": "Historical measurements only; source identities, response-header dumps and response excerpts omitted in 2026-11-04 redistribution pass. Not synthetic or fresh validation."
+}

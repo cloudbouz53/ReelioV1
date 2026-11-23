@@ -1,0 +1,6 @@
+Coordinate: com.google.firebase:firebase-annotations:17.0.0
+Artifact SHA-256: f80305e6f7b5d111278d4df9504f51f7230e06c6457a0fa7c16e236c7613cc71
+POM SHA-256: 7ac92dfc3fbbdf6d68c8068edfc47505e8c737fee58946788cf14148c17f76d2
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

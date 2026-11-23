@@ -1,0 +1,6 @@
+Coordinate: androidx.browser:browser:1.4.0
+Artifact SHA-256: e1906f84512f1ea5e4c926dbb915789ad8f7494fa4ee9ad245163f76185cecda
+POM SHA-256: 9fc2cbef7b4573d171582a18f0e6fd1b91083b270256af66c3d72477d97cd0e8
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

@@ -1,0 +1,6 @@
+Coordinate: com.squareup.okhttp3:okhttp-android:5.5.0
+Artifact SHA-256: 6c7fd12f092e64ca2eae0b8a8023900c0d7ffec57888cf8abc8085c6f42e1dcc
+POM SHA-256: 9e707dd79d04b92a6da7f3fdd135ac6f55ff97e462e0c4daed29c6e894c965b4
+Declared license(s):
+  - The Apache Software License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

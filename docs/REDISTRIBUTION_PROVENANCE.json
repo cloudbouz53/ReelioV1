@@ -1,0 +1,1731 @@
+{
+ "date": "2026-11-04",
+ "owner_declarations": {
+  "recorded_at": "2026-11-04",
+  "status": "owner declarations; not independent verification of every third-party component",
+  "artwork": "The Reelio logo was generated using AI at the owner's direction.",
+  "platform_detector": "PlatformDetector is owned, developed and controlled by the project owner; the owner intends to release Reelio under Apache-2.0.",
+  "scope": "Applies to the 18 logo PNGs/four resource XML files and the owner-developed PlatformDetector code/tests inventoried in this file.",
+  "remaining_artwork_evidence": "Generating service, applicable terms at creation, known editing/export history and confirmation that the recorded hashes are the approved variants.",
+  "remaining_code_evidence": "Identify any non-owner contributors, copied upstream expression or third-party reference revisions, including the yt-dlp reference in YoutubeClients.kt; preserve applicable notices. Owner authorship alone does not clear separately licensed imports."
+ },
+ "artwork": [
+  {
+   "path": "app/src/main/res/drawable/ic_reelio_logo.xml",
+   "sha256": "bd676acad08e05fed14ea75430650849ed9aaeee1d4fe7e26424e80bd95777ed",
+   "bytes": 481,
+   "classification": "resource wiring/background; artwork rights not established"
+  },
+  {
+   "path": "app/src/main/res/drawable-hdpi/ic_launcher_foreground.png",
+   "sha256": "a4d409e04a309424e84beef4256c62f491bb6559dd8c7033b090b1318d9e1ad6",
+   "bytes": 4624,
+   "classification": "uncertain provenance",
+   "width": 162,
+   "height": 162
+  },
+  {
+   "path": "app/src/main/res/drawable-mdpi/ic_launcher_foreground.png",
+   "sha256": "d3a1f49a18581a31bbe658c516f15c08fae55b0e71fbda67244cc5373dc79f2b",
+   "bytes": 2767,
+   "classification": "uncertain provenance",
+   "width": 108,
+   "height": 108
+  },
+  {
+   "path": "app/src/main/res/drawable-nodpi/ic_reelio_logo.png",
+   "sha256": "5867d41e90c235b22c07cddb84b3efd4c233d10811231d564e4692f6060d4db6",
+   "bytes": 14370,
+   "classification": "uncertain provenance",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "path": "app/src/main/res/drawable-nodpi/ic_reelio_logo_dark.png",
+   "sha256": "8a4abe936dc4ee95951665e6637308d0c4319f0935b74033cd48246675ea6646",
+   "bytes": 158179,
+   "classification": "uncertain provenance",
+   "width": 1254,
+   "height": 1254
+  },
+  {
+   "path": "app/src/main/res/drawable-nodpi/ic_reelio_logo_light.png",
+   "sha256": "b6e1bf6132530ab34a723131355a353f492b66be5f375a8261de1708ab4e33fd",
+   "bytes": 136455,
+   "classification": "uncertain provenance",
+   "width": 1254,
+   "height": 1254
+  },
+  {
+   "path": "app/src/main/res/drawable-xhdpi/ic_launcher_foreground.png",
+   "sha256": "f0a2aac5b158e86fbccd374df5522c63eb0a0fccc0a2c7e44d567fd51560fad2",
+   "bytes": 6808,
+   "classification": "uncertain provenance",
+   "width": 216,
+   "height": 216
+  },
+  {
+   "path": "app/src/main/res/drawable-xxhdpi/ic_launcher_foreground.png",
+   "sha256": "7ddb13188889730667af081712237e17b76b6f45d4dfffd6d2bdfdea29af2881",
+   "bytes": 11687,
+   "classification": "uncertain provenance",
+   "width": 324,
+   "height": 324
+  },
+  {
+   "path": "app/src/main/res/drawable-xxxhdpi/ic_launcher_foreground.png",
+   "sha256": "b8231c5e299cbd249e06aec6433cfab398a235bbaf86bb01a78bece663dd638f",
+   "bytes": 18286,
+   "classification": "uncertain provenance",
+   "width": 432,
+   "height": 432
+  },
+  {
+   "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+   "sha256": "678da6560d837e905ba0c82a15a11918714729de283138721e85ccc1eb1ee9ff",
+   "bytes": 341,
+   "classification": "resource wiring/background; artwork rights not established"
+  },
+  {
+   "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+   "sha256": "678da6560d837e905ba0c82a15a11918714729de283138721e85ccc1eb1ee9ff",
+   "bytes": 341,
+   "classification": "resource wiring/background; artwork rights not established"
+  },
+  {
+   "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+   "sha256": "a74d31dd2f9546c4de925721329bfe831b5481bc2f2d0811e27fb94b7928819d",
+   "bytes": 3378,
+   "classification": "uncertain provenance",
+   "width": 72,
+   "height": 72
+  },
+  {
+   "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+   "sha256": "6acf9f3f35621afe0bfcf902b9c44a524b4c6941f811cb27125dac0facec93d9",
+   "bytes": 4319,
+   "classification": "uncertain provenance",
+   "width": 72,
+   "height": 72
+  },
+  {
+   "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+   "sha256": "238c46231c52db6151c535ea1b17b75e4d22da45d6320a3c52833f2e32463e25",
+   "bytes": 2061,
+   "classification": "uncertain provenance",
+   "width": 48,
+   "height": 48
+  },
+  {
+   "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+   "sha256": "6e2058282d2d25504122f6717fce15db46c31e64f127e4f9064da98eafbde966",
+   "bytes": 2671,
+   "classification": "uncertain provenance",
+   "width": 48,
+   "height": 48
+  },
+  {
+   "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+   "sha256": "de0d8ccc9287b8fc733d9fe1daf03e149ce2ebf6c6625a36760b481ed2b099c9",
+   "bytes": 4664,
+   "classification": "uncertain provenance",
+   "width": 96,
+   "height": 96
+  },
+  {
+   "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+   "sha256": "b8221138c4fb864b044636e78cc54d566d2309ad3aaf013eb5ebad83c3ddb5f9",
+   "bytes": 6111,
+   "classification": "uncertain provenance",
+   "width": 96,
+   "height": 96
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+   "sha256": "7079e1e8b0686a3611a7bbc75e8e1add174c5c8cf8804436ba0d5b875b401e30",
+   "bytes": 7427,
+   "classification": "uncertain provenance",
+   "width": 144,
+   "height": 144
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+   "sha256": "a165066e965e139e44a3bbb0fbca387a12c6ee3631312d87583a5b816f22dd17",
+   "bytes": 10227,
+   "classification": "uncertain provenance",
+   "width": 144,
+   "height": 144
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+   "sha256": "b2ceeccacb9301bfdc6aaac24e8d94c1d026b439a45feef68be3cf007d264d48",
+   "bytes": 10677,
+   "classification": "uncertain provenance",
+   "width": 192,
+   "height": 192
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+   "sha256": "806ea77a8765f6fdea36792abb8c1991d12260c8c2182dc9ec574c66895952ac",
+   "bytes": 14578,
+   "classification": "uncertain provenance",
+   "width": 192,
+   "height": 192
+  },
+  {
+   "path": "app/src/main/res/values/ic_launcher_background.xml",
+   "sha256": "0617089b13bab7d7ab2ac2356692dd768010e4e13ee1c85b26d14f8145304af4",
+   "bytes": 123,
+   "classification": "resource wiring/background; artwork rights not established"
+  }
+ ],
+ "artwork_evidence": "No source/design file, artist assignment, invoice/license or AI generation record supplied. PNG/XML hashes do not establish original/third-party/adapted/AI authorship. Owner must bind evidence and redistribution grant to these variants.",
+ "git": {
+  "metadata_in_workspace": [],
+  "enclosing_metadata": [],
+  "rev_parse_exit": 128,
+  "history_available": false,
+  "scope": "current workspace and ancestors; external backups/hosting unknown",
+  "initialized": false
+ },
+ "platformdetector": {
+  "head": "d373db84787f0d60cb023d9afdbe647143d0d243",
+  "tracked_license_notice_files": [],
+  "comparison": [
+   {
+    "path": "app/src/main/AndroidManifest.xml",
+    "sibling_path": "app/src/main/AndroidManifest.xml",
+    "sha256": "32d52e05870b8d9495d5bf938ca290200597d533d3e4162ec048dd4e69a3a39e",
+    "sibling_sha256": "bb0e7434d66668edb8484ed215a8dce547ee4cfa56670f98e135da1e2d4a2a7f",
+    "comparison": "modified",
+    "line_similarity": 0.8,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/AndroidMediaMuxer.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/AndroidMediaMuxer.kt",
+    "sha256": "2facc298b50978f464790330b67588c7b0d8a56af21a0344c78677d93e4fbed3",
+    "sibling_sha256": "4dbbe704f160d0f97057a3939a766455dcb4474d18d2e824d2cd4c9130d2c4c3",
+    "comparison": "modified",
+    "line_similarity": 0.7174,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/DashDownloadPlan.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/DashDownloadPlan.kt",
+    "sha256": "fa3484296fe0678219310e26411273e18f7d25cfad7e8dbf19c6d1cd81306c58",
+    "sibling_sha256": "fa3484296fe0678219310e26411273e18f7d25cfad7e8dbf19c6d1cd81306c58",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/DownloadSelection.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/DownloadSelection.kt",
+    "sha256": "07bc17c6f2dc1eab392556169a590b988ffb9216172a4a62a2e178178a6f8828",
+    "sibling_sha256": "07bc17c6f2dc1eab392556169a590b988ffb9216172a4a62a2e178178a6f8828",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/DownloadTransport.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/DownloadTransport.kt",
+    "sha256": "e0b8e85e1b0f30ca298b105bed693fe44a2c61229a64e2a013b9453b85669906",
+    "sibling_sha256": "4fcde3c56a341584dd5dce3bf5e94222b9636d1220f2fff5ceebcdd18cea92fa",
+    "comparison": "modified",
+    "line_similarity": 0.9773,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/HlsDownloadPlan.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/HlsDownloadPlan.kt",
+    "sha256": "534e0e94de5961b73a807c843207ae3cd1e45ffa0a1441d33dee180c11874783",
+    "sibling_sha256": "534e0e94de5961b73a807c843207ae3cd1e45ffa0a1441d33dee180c11874783",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/OptionalManifests.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/OptionalManifests.kt",
+    "sha256": "567e47eefe45737e78fccb52ce63e3fa112cb819063385260d0eb79e5b4d00d2",
+    "sibling_sha256": "567e47eefe45737e78fccb52ce63e3fa112cb819063385260d0eb79e5b4d00d2",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/DashManifest.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/DashManifest.kt",
+    "sha256": "792f7d8ee9ece7544d24a5ca645ee5d7fefe421b8d0d9c64687fd0369077c82b",
+    "sibling_sha256": "792f7d8ee9ece7544d24a5ca645ee5d7fefe421b8d0d9c64687fd0369077c82b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Diagnostics.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Diagnostics.kt",
+    "sha256": "2eb4ba517f4acbd9934f2472985d7fe57200dc28a165fe09c5f620ad4a1eea2f",
+    "sibling_sha256": "2eb4ba517f4acbd9934f2472985d7fe57200dc28a165fe09c5f620ad4a1eea2f",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Errors.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Errors.kt",
+    "sha256": "d137de528f65566f85a303ff8cb938c7732dce515fcc74b0452648d900d2371a",
+    "sibling_sha256": "d137de528f65566f85a303ff8cb938c7732dce515fcc74b0452648d900d2371a",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionEngine.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionEngine.kt",
+    "sha256": "ed6d5f2e2777aa2fcde5a916d6522eb289047859153ce76bff8969ce31e547d9",
+    "sibling_sha256": "ed6d5f2e2777aa2fcde5a916d6522eb289047859153ce76bff8969ce31e547d9",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionModule.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionModule.kt",
+    "sha256": "bac803a94b5104feadeda42c7bb31177a8b58ba7f4d284a5feb7e1b26b69339e",
+    "sibling_sha256": "bac803a94b5104feadeda42c7bb31177a8b58ba7f4d284a5feb7e1b26b69339e",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/HlsManifest.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/HlsManifest.kt",
+    "sha256": "114dfbc21c561af95eddee4aaaf8bf783575618dcd883537974bf31f2c22dab5",
+    "sibling_sha256": "114dfbc21c561af95eddee4aaaf8bf783575618dcd883537974bf31f2c22dab5",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Http.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Http.kt",
+    "sha256": "a1d5e3f8decdf575095465f85c36bf2f48b15f85862c26943ac7957573418eb2",
+    "sibling_sha256": "81f06530bbf44eca29ec9e3b16858c23ba7b6d659eef769eade26fcc2bfb82ef",
+    "comparison": "modified",
+    "line_similarity": 0.9361,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/MediaValidator.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/MediaValidator.kt",
+    "sha256": "2b6a20b29fcbac85fc11c322dd25329a4081261c47b0974e5a7d0a662e23314f",
+    "sibling_sha256": "a6ca1f6c75080be6f118aae6cc00db93d29595fd4fa5a206bd96df52b6a3b0b6",
+    "comparison": "modified",
+    "line_similarity": 0.9938,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Models.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Models.kt",
+    "sha256": "81030ea7675ca1f2c99142b33724c20ec2febcf41f4040143452a3f30c3c87d8",
+    "sibling_sha256": "efcf99f95a49ccbc022631458e863f923c14bc6e34f01e66df51d03c367a7a00",
+    "comparison": "modified",
+    "line_similarity": 0.9852,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/PlatformDetector.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/PlatformDetector.kt",
+    "sha256": "ef3a5edc60ba577183c3bd9ad196f954dbe76a1c4fc6c214672fb1c527c99b66",
+    "sibling_sha256": "ef3a5edc60ba577183c3bd9ad196f954dbe76a1c4fc6c214672fb1c527c99b66",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/StreamSelector.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/StreamSelector.kt",
+    "sha256": "c3d42df31c17bacc5a28f430385aee6f4b9a6287b79df3852bfdfeaf94626ee1",
+    "sibling_sha256": "c3d42df31c17bacc5a28f430385aee6f4b9a6287b79df3852bfdfeaf94626ee1",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookDash.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookDash.kt",
+    "sha256": "e87ef8f2bcef5d934d32b58a1e554e6a00431048fe0fbbabf10a1658096d6709",
+    "sibling_sha256": "e87ef8f2bcef5d934d32b58a1e554e6a00431048fe0fbbabf10a1658096d6709",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookExtractor.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookExtractor.kt",
+    "sha256": "4eafca6cb58882db7693b8d40a11dc487981f0f4ebd79c1f21ff6708344dccd8",
+    "sibling_sha256": "282b1820b0cd384e9f256b38b83ff2457d14c5de226bd7a6952e45f955277716",
+    "comparison": "modified",
+    "line_similarity": 0.8,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookPayload.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookPayload.kt",
+    "sha256": "365099925163a685e3e2bbd66e660cf92f8f7268a1794fd32f139cc8772d1575",
+    "sibling_sha256": "ff99ed2ebb871ea0183e4d71de5c6a2e3c0a4624a25019c2a63cb2bb782f9e3c",
+    "comparison": "modified",
+    "line_similarity": 0.9954,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookReelQuery.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookReelQuery.kt",
+    "sha256": "cbc32f56e42bcedd6a837a66b1a5bab24da09105dc2d4f20083ba7984fbdf63d",
+    "sibling_sha256": "cbc32f56e42bcedd6a837a66b1a5bab24da09105dc2d4f20083ba7984fbdf63d",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookUrls.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookUrls.kt",
+    "sha256": "de63d43df78c4a2d8d52b5920ad897e63dceea77ab2b21b9165f2304d95bc83b",
+    "sibling_sha256": "de63d43df78c4a2d8d52b5920ad897e63dceea77ab2b21b9165f2304d95bc83b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostCandidate.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostCandidate.kt",
+    "sha256": "01d0530ef47d8031a4da85cdbcea5eb560b942b3f2ee448de37302eeb02b4527",
+    "sibling_sha256": "01d0530ef47d8031a4da85cdbcea5eb560b942b3f2ee448de37302eeb02b4527",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostExtractor.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostExtractor.kt",
+    "sha256": "02ed94970f8050cfac60bae90ec3dcd7b3ecb207fb83552a1634ee0d46f0d49d",
+    "sibling_sha256": "02ed94970f8050cfac60bae90ec3dcd7b3ecb207fb83552a1634ee0d46f0d49d",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostStrategies.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostStrategies.kt",
+    "sha256": "71c12522fdbc15c460436ccca330edd8244c28cc30b0d18651421607ac178f4b",
+    "sibling_sha256": "71c12522fdbc15c460436ccca330edd8244c28cc30b0d18651421607ac178f4b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostUrls.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostUrls.kt",
+    "sha256": "8933f6b4ee97efe7bff0ddf91073824ae24f4081e2dd458dba0dfb1644986ac5",
+    "sibling_sha256": "8933f6b4ee97efe7bff0ddf91073824ae24f4081e2dd458dba0dfb1644986ac5",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookSjsReader.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookSjsReader.kt",
+    "sha256": "9bd4e121a9c2bdf0b00e211a5430c0e8d57d90a1bb43427f4acf09cf9b56a894",
+    "sibling_sha256": "9bd4e121a9c2bdf0b00e211a5430c0e8d57d90a1bb43427f4acf09cf9b56a894",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramDash.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramDash.kt",
+    "sha256": "e444cb77bfe5b24b33aecc26173c25f813e3517e8affcfef3b1ec83b8df65735",
+    "sibling_sha256": "e444cb77bfe5b24b33aecc26173c25f813e3517e8affcfef3b1ec83b8df65735",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramExtractor.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramExtractor.kt",
+    "sha256": "e0c41f015c23f76f6a00dd2a6f6f4cbe77096c33b1fa3d80a3dee2ed579f2bfa",
+    "sibling_sha256": "e0c41f015c23f76f6a00dd2a6f6f4cbe77096c33b1fa3d80a3dee2ed579f2bfa",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramPayload.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramPayload.kt",
+    "sha256": "3c3f10c47beb6e0459b0b9cdac8201cfbdff629d2cd1ba99cc2dfda1cdf3587e",
+    "sibling_sha256": "3c3f10c47beb6e0459b0b9cdac8201cfbdff629d2cd1ba99cc2dfda1cdf3587e",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramUrl.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramUrl.kt",
+    "sha256": "aad0f4e5944c82cb84c081331ec4ff4130f64c40a88fbb88fe7f1732d0a7ebef",
+    "sibling_sha256": "aad0f4e5944c82cb84c081331ec4ff4130f64c40a88fbb88fe7f1732d0a7ebef",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokChallenge.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokChallenge.kt",
+    "sha256": "38c641f0cf1d2716d24428158ddb3f389e87a8d71f01110f4fbaff7242257b61",
+    "sibling_sha256": "27332835866f3c4ef56cccc7c06b04cbfafee67ed3f1098011c873ba63377123",
+    "comparison": "modified",
+    "line_similarity": 0.9921,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokExtractor.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokExtractor.kt",
+    "sha256": "919331de5775a47f2019ffd13564d3093b913059277c0a9ce4098303fe8e156c",
+    "sibling_sha256": "38892664be9a0130dc0da62f7527923037211822f01349c3b36c1e94eef65b15",
+    "comparison": "modified",
+    "line_similarity": 0.9737,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokParser.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokParser.kt",
+    "sha256": "e335b45808987a7839c78639833b980d82aaec8ab661d886c3dc4f11339ed3a8",
+    "sibling_sha256": "e335b45808987a7839c78639833b980d82aaec8ab661d886c3dc4f11339ed3a8",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokUrl.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokUrl.kt",
+    "sha256": "1cd21fbdf200805d35ace245d7ab9c3c5d957856dea081cc4232c8494433e735",
+    "sibling_sha256": "1cd21fbdf200805d35ace245d7ab9c3c5d957856dea081cc4232c8494433e735",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/JsChallengeSolver.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/JsChallengeSolver.kt",
+    "sha256": "aa15a4ab8ee179c69069757cdf60c3445f34ff4aad97521d209e70534d7f9b11",
+    "sibling_sha256": "aa15a4ab8ee179c69069757cdf60c3445f34ff4aad97521d209e70534d7f9b11",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/VisitorDataCache.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/VisitorDataCache.kt",
+    "sha256": "4b5dabca87950f3f401c79ddbad21157550c7d22e0b36c5deeedec9934eccd9c",
+    "sibling_sha256": "4b5dabca87950f3f401c79ddbad21157550c7d22e0b36c5deeedec9934eccd9c",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeClients.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeClients.kt",
+    "sha256": "6d32ce07164829d69d561da088b5bd0e9c5b97aba17213761ac2ec6cf4856567",
+    "sibling_sha256": "6d32ce07164829d69d561da088b5bd0e9c5b97aba17213761ac2ec6cf4856567",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeExtractor.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeExtractor.kt",
+    "sha256": "72d701c30c836efa80d541eb6a047bbc85a0e74584efe33d4b23b7b00a00a585",
+    "sibling_sha256": "72d701c30c836efa80d541eb6a047bbc85a0e74584efe33d4b23b7b00a00a585",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubePlayerParser.kt",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubePlayerParser.kt",
+    "sha256": "9c693176136192f895c09dd814d7b724262b5bc30dcc8fbde881f55c004d744a",
+    "sibling_sha256": "9c693176136192f895c09dd814d7b724262b5bc30dcc8fbde881f55c004d744a",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+    "sibling_path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+    "sha256": "678da6560d837e905ba0c82a15a11918714729de283138721e85ccc1eb1ee9ff",
+    "sibling_sha256": "88f7653499ef524126ea5018a99baf9cc3269e7e584d6205dfdd76db39f39cc0",
+    "comparison": "modified",
+    "line_similarity": 0.8333,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+    "sibling_path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+    "sha256": "678da6560d837e905ba0c82a15a11918714729de283138721e85ccc1eb1ee9ff",
+    "sibling_sha256": "88f7653499ef524126ea5018a99baf9cc3269e7e584d6205dfdd76db39f39cc0",
+    "comparison": "modified",
+    "line_similarity": 0.8333,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/values/colors.xml",
+    "sibling_path": "app/src/main/res/values/colors.xml",
+    "sha256": "b5626527d503417f0d8e5b1e08f338de7b31173bf0e122815f03e64932adbd88",
+    "sibling_sha256": "b5626527d503417f0d8e5b1e08f338de7b31173bf0e122815f03e64932adbd88",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/values/strings.xml",
+    "sibling_path": "app/src/main/res/values/strings.xml",
+    "sha256": "f900e1678c3838f61f775962295ecc1270793a9e2c4ade530f87d446be887d42",
+    "sibling_sha256": "28c33a19b60728c40efb76e6540b6515107e89aea2923a16133161ea8699a8b9",
+    "comparison": "modified",
+    "line_similarity": 0.0206,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/values/themes.xml",
+    "sibling_path": "app/src/main/res/values/themes.xml",
+    "sha256": "07d5f76d330d5f9ee6595487943705bfe3804c37678157d454722dfaed27773f",
+    "sibling_sha256": "9aa42a79df6a33174e6161bb1b418a840f3d75c6357485ad16e471d1ed4af411",
+    "comparison": "modified",
+    "line_similarity": 0.8,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/xml/backup_rules.xml",
+    "sibling_path": "app/src/main/res/xml/backup_rules.xml",
+    "sha256": "bc970b37a01ba2ebe06854e0f62fcd5e6e6534e822242b5a1f7c75e82c00d246",
+    "sibling_sha256": "6cf1a27e6807b1d24e41d3fbe7ddc1bfe1f42226027964f6eaf477d71b43b283",
+    "comparison": "modified",
+    "line_similarity": 0.1818,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/main/res/xml/data_extraction_rules.xml",
+    "sibling_path": "app/src/main/res/xml/data_extraction_rules.xml",
+    "sha256": "0895a007fe966018a08d15cd28b39506af889dd0b500a4532a8d661e0a02f8b6",
+    "sibling_sha256": "cb1fc47ab4a984530ed60e0e6ee638929c3038290e7e7e0b4b03a3a30fbe7381",
+    "comparison": "modified",
+    "line_similarity": 0.3158,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/download/DownloadSelectionTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/download/DownloadSelectionTest.kt",
+    "sha256": "9803cf87ba99eab86962b6b54fe80b049f9b7fbcb207201e9e9ccc6eb513d885",
+    "sibling_sha256": "9803cf87ba99eab86962b6b54fe80b049f9b7fbcb207201e9e9ccc6eb513d885",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/download/DownloadTransportTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/download/DownloadTransportTest.kt",
+    "sha256": "3c116a9583b74a9bc5fa2131b479e61bc8bea9b3345c795f2855ca7ca1ead8c9",
+    "sibling_sha256": "0a2f8f8913566ae9b74f3a9e74b6937d93c24b4a7f05f371fac8b435b3dea9b1",
+    "comparison": "modified",
+    "line_similarity": 0.9899,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/download/ManifestDownloadTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/download/ManifestDownloadTest.kt",
+    "sha256": "4a245a8013d819268c0156ea940dde7e7dbc5bc8e13ca8c0e061165bea03890e",
+    "sibling_sha256": "4a245a8013d819268c0156ea940dde7e7dbc5bc8e13ca8c0e061165bea03890e",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/AllPlatformsLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/AllPlatformsLiveTest.kt",
+    "sha256": "1d3290df8db96110ed63bcd18ff3ab70ef67d2b8417b7518165f4d85e6f17569",
+    "sibling_sha256": "1d3290df8db96110ed63bcd18ff3ab70ef67d2b8417b7518165f4d85e6f17569",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/CoreLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/CoreLiveTest.kt",
+    "sha256": "807a79d0c37863abb3ac62246f25b97d501fe145224df0d40174a395cf4fed1a",
+    "sibling_sha256": "807a79d0c37863abb3ac62246f25b97d501fe145224df0d40174a395cf4fed1a",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/CoreTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/CoreTest.kt",
+    "sha256": "189c0f5c9034a61f474b8cc2eca2c20095f4d0028c0ae979c6b7a819dcc957c8",
+    "sibling_sha256": "189c0f5c9034a61f474b8cc2eca2c20095f4d0028c0ae979c6b7a819dcc957c8",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/ExtractionEnginePostShapeTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/ExtractionEnginePostShapeTest.kt",
+    "sha256": "d44e4b69816b22b767feaaefc83f4052d3cb3ba49ca43c1f3170138a2311c026",
+    "sibling_sha256": "d44e4b69816b22b767feaaefc83f4052d3cb3ba49ca43c1f3170138a2311c026",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/ExtractionModuleTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/ExtractionModuleTest.kt",
+    "sha256": "674723a4611984fd8b38ec4fe395e2e8a1d393e2e06892087daeed96bda14334",
+    "sibling_sha256": "674723a4611984fd8b38ec4fe395e2e8a1d393e2e06892087daeed96bda14334",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/LiveTestSupportTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/LiveTestSupportTest.kt",
+    "sha256": "fd6b509e461d85b60dcfbfac1852fb84bf65a0798639268a2b639558aaabe65a",
+    "sibling_sha256": "fd6b509e461d85b60dcfbfac1852fb84bf65a0798639268a2b639558aaabe65a",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/ManifestMediaValidatorTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/ManifestMediaValidatorTest.kt",
+    "sha256": "588ca005ea16ccb8d0edbf37defc13225b11e230ed5dbb4e5c27b569ed74683b",
+    "sibling_sha256": "588ca005ea16ccb8d0edbf37defc13225b11e230ed5dbb4e5c27b569ed74683b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/MediaValidatorTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/MediaValidatorTest.kt",
+    "sha256": "3383c371fee99d00b433295b1cf29d8aec245e30105b7b1dea4abb68af63390e",
+    "sibling_sha256": "797e73ce6fb21a618e96fa2ff41a9cf3a46d4f0a874d3f13657dbd87a78b07cd",
+    "comparison": "modified",
+    "line_similarity": 0.9859,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/OkHttpJvmTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/OkHttpJvmTest.kt",
+    "sha256": "f88e410c3c7a8aaccace4206390ddaf115e022fea59a2cca4631cc2ed86eec6b",
+    "sibling_sha256": "f88e410c3c7a8aaccace4206390ddaf115e022fea59a2cca4631cc2ed86eec6b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/RedactionTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/RedactionTest.kt",
+    "sha256": "7bf1f9e138914ff501f1079ff86309474f0a608e38156b5f87c47d3796a046c3",
+    "sibling_sha256": "7bf1f9e138914ff501f1079ff86309474f0a608e38156b5f87c47d3796a046c3",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/YoutubeProbeDiagnosticLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/YoutubeProbeDiagnosticLiveTest.kt",
+    "sha256": "08d3f6c1b05cb8ceaf4ce92e31aaeb894c6ec810d1c5fe348d5ff2cbb283391a",
+    "sibling_sha256": "08d3f6c1b05cb8ceaf4ce92e31aaeb894c6ec810d1c5fe348d5ff2cbb283391a",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/FacebookLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/FacebookLiveTest.kt",
+    "sha256": "7a688b1ea7cbababef412e88e874813ba315a7df60bfe98c411e5112be15d689",
+    "sibling_sha256": "7a688b1ea7cbababef412e88e874813ba315a7df60bfe98c411e5112be15d689",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/FacebookTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/FacebookTest.kt",
+    "sha256": "4718a5cb445eda6039c4666cdc6d8e692ae255e1205feb09c1cc60637df0ae7f",
+    "sibling_sha256": "41f20bed0c7190866ac80975acdfa54fe37799a7595557ba0996540d02df64c3",
+    "comparison": "modified",
+    "line_similarity": 0.9024,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostExtractorTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostExtractorTest.kt",
+    "sha256": "b189a12111310bfc1c667c92b6a3d99c6f58d7ecaab14a9e7047a3a686697e6b",
+    "sibling_sha256": "b189a12111310bfc1c667c92b6a3d99c6f58d7ecaab14a9e7047a3a686697e6b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostParserTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostParserTest.kt",
+    "sha256": "bc60a067c16335a5c7723914c60a2f408e8388d29c1bf810651d3786bf89f4d3",
+    "sibling_sha256": "bc60a067c16335a5c7723914c60a2f408e8388d29c1bf810651d3786bf89f4d3",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostUrlsTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostUrlsTest.kt",
+    "sha256": "6d2ccf6315c025d04dcef06e581bb4ea14f464cdd5da17d91a9ce56f1068fd84",
+    "sibling_sha256": "6d2ccf6315c025d04dcef06e581bb4ea14f464cdd5da17d91a9ce56f1068fd84",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookSjsReaderTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookSjsReaderTest.kt",
+    "sha256": "3a3e289491c427282582638d77623b0f243bc2fb34581f0bdb11d883213c9a50",
+    "sibling_sha256": "3a3e289491c427282582638d77623b0f243bc2fb34581f0bdb11d883213c9a50",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookVideoRegressionTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/facebook/post/FacebookVideoRegressionTest.kt",
+    "sha256": "71293681af24685c837f93a98c01207d53bc7a09ad9f0410bd5eb0ae7e1977ea",
+    "sibling_sha256": "71293681af24685c837f93a98c01207d53bc7a09ad9f0410bd5eb0ae7e1977ea",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramExtractorTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramExtractorTest.kt",
+    "sha256": "0f2830a8ac8a652f736bde7a2323d07ce3487723c9112fe8af8d8727801377e9",
+    "sibling_sha256": "0f2830a8ac8a652f736bde7a2323d07ce3487723c9112fe8af8d8727801377e9",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramLiveTest.kt",
+    "sha256": "f259573da6049d5a154fe896986da0c5147487fb530d64d5f8403227109659c5",
+    "sibling_sha256": "f259573da6049d5a154fe896986da0c5147487fb530d64d5f8403227109659c5",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramParserTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramParserTest.kt",
+    "sha256": "c3dd85e918dc5dfdcd6e79d6bd2af6987eb41cebeb42a39abe5458c6343cc938",
+    "sibling_sha256": "c3dd85e918dc5dfdcd6e79d6bd2af6987eb41cebeb42a39abe5458c6343cc938",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramPostParserTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/instagram/InstagramPostParserTest.kt",
+    "sha256": "4b1732d7dfa5cb5a03faaf63b90ab6ca3d778ada6b996c7326bcc88bdf89582e",
+    "sibling_sha256": "4b1732d7dfa5cb5a03faaf63b90ab6ca3d778ada6b996c7326bcc88bdf89582e",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/live/LiveTestSupport.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/live/LiveTestSupport.kt",
+    "sha256": "5960387ed1dc4bf1a22684adf0a7ff49d951a6066cdf7b71096fcefb36f5e05a",
+    "sibling_sha256": "5960387ed1dc4bf1a22684adf0a7ff49d951a6066cdf7b71096fcefb36f5e05a",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/tiktok/TiktokLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/tiktok/TiktokLiveTest.kt",
+    "sha256": "b60b836b1525b608d3f12f2e93e7c1e0867eaa95ab76181dde2e24606d8b099b",
+    "sibling_sha256": "b60b836b1525b608d3f12f2e93e7c1e0867eaa95ab76181dde2e24606d8b099b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/tiktok/TiktokTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/tiktok/TiktokTest.kt",
+    "sha256": "2d716fea6f48ca3c94693c26714484b3bac01951be094eb7b203b1e3972ab8e6",
+    "sibling_sha256": "54b1059a89065a0c914865a1307843f9b52abd41132bf8f4627457e35e9beeb8",
+    "comparison": "modified",
+    "line_similarity": 0.9366,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/youtube/YoutubeLiveTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/youtube/YoutubeLiveTest.kt",
+    "sha256": "9ad162614cce363b77c5cf38f116a0ca80a70d3ea3dc6cc887a68755c5a61cf4",
+    "sibling_sha256": "9ad162614cce363b77c5cf38f116a0ca80a70d3ea3dc6cc887a68755c5a61cf4",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/java/com/boz/platformdetector/extraction/youtube/YoutubeTest.kt",
+    "sibling_path": "app/src/test/java/com/boz/platformdetector/extraction/youtube/YoutubeTest.kt",
+    "sha256": "05f506a6f4520a82fdc9cfc8d52ecf834d4cfdd537039cd8d8acd59cfdb8dfe7",
+    "sibling_sha256": "05f506a6f4520a82fdc9cfc8d52ecf834d4cfdd537039cd8d8acd59cfdb8dfe7",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/facebook/multiple-videos.html",
+    "sibling_path": "app/src/test/resources/fixtures/facebook/multiple-videos.html",
+    "sha256": "f4b7239c61b73977e7a017836dbb8c76d744fd5f477a5e9f15734229e3d18282",
+    "sibling_sha256": "f4b7239c61b73977e7a017836dbb8c76d744fd5f477a5e9f15734229e3d18282",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/facebook/photo-page.html",
+    "sibling_path": "app/src/test/resources/fixtures/facebook/photo-page.html",
+    "sha256": "c2ec610396240783511045ba61b32690683eee34fb3f872d36aea24afd73b3f5",
+    "sibling_sha256": "c2ec610396240783511045ba61b32690683eee34fb3f872d36aea24afd73b3f5",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/facebook/post-multi-photo.synthetic.html",
+    "sibling_path": "app/src/test/resources/fixtures/facebook/post-multi-photo.synthetic.html",
+    "sha256": "62ff006f6d3ece093fbaef895c560e4275d9ecff3f29407585c16b02659631d1",
+    "sibling_sha256": "62ff006f6d3ece093fbaef895c560e4275d9ecff3f29407585c16b02659631d1",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/facebook/post-single-photo.html",
+    "sibling_path": "app/src/test/resources/fixtures/facebook/post-single-photo.html",
+    "sha256": "0eeb93a6330ebeec1a96e3b46881bc79e69747667d1dc4e0c16b33dcfb59329f",
+    "sibling_sha256": "0eeb93a6330ebeec1a96e3b46881bc79e69747667d1dc4e0c16b33dcfb59329f",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/facebook/post-text-only.synthetic.html",
+    "sibling_path": "app/src/test/resources/fixtures/facebook/post-text-only.synthetic.html",
+    "sha256": "144d31f0c5c132729fe2616052fe33d8698a4b9d4438be2c3b000bf6f73c7166",
+    "sibling_sha256": "144d31f0c5c132729fe2616052fe33d8698a4b9d4438be2c3b000bf6f73c7166",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/facebook/public-reel.html",
+    "sibling_path": "app/src/test/resources/fixtures/facebook/public-reel.html",
+    "sha256": "aa8addf211c2b8cd472e73494438eb8af727289188a5584467a0bdec0fd53c72",
+    "sibling_sha256": "aa8addf211c2b8cd472e73494438eb8af727289188a5584467a0bdec0fd53c72",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/instagram/post-carousel-images.html",
+    "sibling_path": "app/src/test/resources/fixtures/instagram/post-carousel-images.html",
+    "sha256": "f4b1361960e68fece7ae06fda92d8fef37bec82a3cb7a44791eb39d66fffd704",
+    "sibling_sha256": "f4b1361960e68fece7ae06fda92d8fef37bec82a3cb7a44791eb39d66fffd704",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/instagram/post-carousel-mixed.html",
+    "sibling_path": "app/src/test/resources/fixtures/instagram/post-carousel-mixed.html",
+    "sha256": "7309c95137ff06c109157bd0293fe2df96c30c958c9b899acabc4c315f3c3f9e",
+    "sibling_sha256": "7309c95137ff06c109157bd0293fe2df96c30c958c9b899acabc4c315f3c3f9e",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/instagram/post-single-image.html",
+    "sibling_path": "app/src/test/resources/fixtures/instagram/post-single-image.html",
+    "sha256": "3bc5f306665c96de2819a63bbc83132a6b03d61051c26ee6b8d347766398c4b3",
+    "sibling_sha256": "3bc5f306665c96de2819a63bbc83132a6b03d61051c26ee6b8d347766398c4b3",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/instagram/post.html",
+    "sibling_path": "app/src/test/resources/fixtures/instagram/post.html",
+    "sha256": "ed7d03fc15b46fad7f549fc9fb7c4376abcdb619e8a03b37fb55f8e74f363856",
+    "sibling_sha256": "ed7d03fc15b46fad7f549fc9fb7c4376abcdb619e8a03b37fb55f8e74f363856",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/instagram/reel.html",
+    "sibling_path": "app/src/test/resources/fixtures/instagram/reel.html",
+    "sha256": "38f54bd1ce1fb3c5a9f3dcb9e69e90e664f955d6a4d7b963eb14b2eb7641df92",
+    "sibling_sha256": "38f54bd1ce1fb3c5a9f3dcb9e69e90e664f955d6a4d7b963eb14b2eb7641df92",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/alternate-video-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/alternate-video-evidence.json",
+    "sha256": "25b358e1922a8d451539608c82b62d5747e22d9b88ab069efe286919a01f0272",
+    "sibling_sha256": "25b358e1922a8d451539608c82b62d5747e22d9b88ab069efe286919a01f0272",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/challenge-flow-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/challenge-flow-evidence.json",
+    "sha256": "7cb834e25a2fab9e551a8a749f9a1fc393c6d9a2fce77ff5b3db338c96b940af",
+    "sibling_sha256": "7cb834e25a2fab9e551a8a749f9a1fc393c6d9a2fce77ff5b3db338c96b940af",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/challenge-minimal-flow-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/challenge-minimal-flow-evidence.json",
+    "sha256": "1f9a22739e6a27f895f5703c7f74f76374993d3e6c17dd8df706df9896b257c9",
+    "sibling_sha256": "1f9a22739e6a27f895f5703c7f74f76374993d3e6c17dd8df706df9896b257c9",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/challenge-original-flow-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/challenge-original-flow-evidence.json",
+    "sha256": "753695e6e181c2bcdefc022a7b069db9c4566e237aaade5e50a8c27c90e74275",
+    "sibling_sha256": "753695e6e181c2bcdefc022a7b069db9c4566e237aaade5e50a8c27c90e74275",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/challenge-synthetic.html",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/challenge-synthetic.html",
+    "sha256": "638b79e106d2f1faf80dae7867f680a59792f04a4e5e44784e7145dbff6285a7",
+    "sibling_sha256": "638b79e106d2f1faf80dae7867f680a59792f04a4e5e44784e7145dbff6285a7",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/live-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/live-evidence.json",
+    "sha256": "bbebe8974f29ad21991ba4b22b1519286609eda3d41c036aa2f19816f1a8f43b",
+    "sibling_sha256": "bbebe8974f29ad21991ba4b22b1519286609eda3d41c036aa2f19816f1a8f43b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/live-flow-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/live-flow-evidence.json",
+    "sha256": "c6ad0791d1ea346cd2c3a0e4af754bcb08f3c56aba77259b81be04338d5fcb35",
+    "sibling_sha256": "c6ad0791d1ea346cd2c3a0e4af754bcb08f3c56aba77259b81be04338d5fcb35",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/native-live-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/native-live-evidence.json",
+    "sha256": "1c4a10bc6bbedc08bb9269484c797390ee49ac20038098075c237c8467fd257c",
+    "sibling_sha256": "1c4a10bc6bbedc08bb9269484c797390ee49ac20038098075c237c8467fd257c",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/native-live-fix2-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/native-live-fix2-evidence.json",
+    "sha256": "b0583c78e19b98c8f70629133d2f40924e80fd062623ad60f85c3330eb1f2b73",
+    "sibling_sha256": "b0583c78e19b98c8f70629133d2f40924e80fd062623ad60f85c3330eb1f2b73",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/photo-synthetic.html",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/photo-synthetic.html",
+    "sha256": "e45ff7fbd8d897044dbc37d843eff27baac4f70aaa1ebee5d91ac3291ff68ec0",
+    "sibling_sha256": "e45ff7fbd8d897044dbc37d843eff27baac4f70aaa1ebee5d91ac3291ff68ec0",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/session-video-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/session-video-evidence.json",
+    "sha256": "4cb054e602871c9944364bb2090e42f50e7f0bdf5ff5f885957ac7c33662d464",
+    "sibling_sha256": "4cb054e602871c9944364bb2090e42f50e7f0bdf5ff5f885957ac7c33662d464",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/status-real-2026-10-18.html",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/status-real-2026-10-18.html",
+    "sha256": "c71d1c19d732c40c80579d1608cf256a7649bef40037f1b0a346f3a9f3cddbea",
+    "sibling_sha256": "c71d1c19d732c40c80579d1608cf256a7649bef40037f1b0a346f3a9f3cddbea",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/video-capture-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/video-capture-evidence.json",
+    "sha256": "45901992d8ed9568d52ea6fbe36a0d1479fd8bce7045da51340b5f07d42899ee",
+    "sibling_sha256": "45901992d8ed9568d52ea6fbe36a0d1479fd8bce7045da51340b5f07d42899ee",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/video-pow-cookie-evidence.json",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/video-pow-cookie-evidence.json",
+    "sha256": "0d94491e8ffd0bc2c5835f09aed6a734a85118d5eb6692498ce54e6b49083d4e",
+    "sibling_sha256": "0d94491e8ffd0bc2c5835f09aed6a734a85118d5eb6692498ce54e6b49083d4e",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/tiktok/video-synthetic.html",
+    "sibling_path": "app/src/test/resources/fixtures/tiktok/video-synthetic.html",
+    "sha256": "f5c802bc7ecc14659d7a19a12617c826cad2b6689d867dbbf894c61d06f31ec8",
+    "sibling_sha256": "f5c802bc7ecc14659d7a19a12617c826cad2b6689d867dbbf894c61d06f31ec8",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/android_vr-live-player.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/android_vr-live-player.json",
+    "sha256": "f01ad659ea2a8bfbf655c6fe7e3ab2b4e372daf97d46a48ca4fdaa9d9f4ab572",
+    "sibling_sha256": "f01ad659ea2a8bfbf655c6fe7e3ab2b4e372daf97d46a48ca4fdaa9d9f4ab572",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/initial-live-bot-check.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/initial-live-bot-check.json",
+    "sha256": "d5ee4d2854e65aac665ab6c6180d947bf20e04c2ee1e1daf62530c90343b5ebb",
+    "sibling_sha256": "d5ee4d2854e65aac665ab6c6180d947bf20e04c2ee1e1daf62530c90343b5ebb",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/synthetic-all-kinds.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/synthetic-all-kinds.json",
+    "sha256": "97d8afcaf259377e5e5bfd917c26ce982ded45ca37c1891cca160056033bc48b",
+    "sibling_sha256": "97d8afcaf259377e5e5bfd917c26ce982ded45ca37c1891cca160056033bc48b",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/synthetic-cipher.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/synthetic-cipher.json",
+    "sha256": "407b4725bdffe2690916b70f1cec1ee7e723b35cdcfcb88325b0648d71a7792c",
+    "sibling_sha256": "407b4725bdffe2690916b70f1cec1ee7e723b35cdcfcb88325b0648d71a7792c",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/synthetic-empty.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/synthetic-empty.json",
+    "sha256": "6fe645605782a03456745e4745c92f30bb6bf92ec828406dc315d9e3042955d6",
+    "sibling_sha256": "6fe645605782a03456745e4745c92f30bb6bf92ec828406dc315d9e3042955d6",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/synthetic-n.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/synthetic-n.json",
+    "sha256": "9357bfde2c04fbc4928b5bf60647c39042822646cb3856ecaee0f7ccc5867300",
+    "sibling_sha256": "9357bfde2c04fbc4928b5bf60647c39042822646cb3856ecaee0f7ccc5867300",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/synthetic-playability.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/synthetic-playability.json",
+    "sha256": "bc9e0628843ccec07a55dea4f98a908ddeed4cf7de1cdba04035e1abcb9b276c",
+    "sibling_sha256": "bc9e0628843ccec07a55dea4f98a908ddeed4cf7de1cdba04035e1abcb9b276c",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/synthetic-sabr.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/synthetic-sabr.json",
+    "sha256": "8828b53aaaf04d3f04925ef3402d7a3de613f5ee94380683aa46cb27fa4b5269",
+    "sibling_sha256": "8828b53aaaf04d3f04925ef3402d7a3de613f5ee94380683aa46cb27fa4b5269",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   },
+   {
+    "path": "app/src/test/resources/fixtures/youtube/visionos-live-player.json",
+    "sibling_path": "app/src/test/resources/fixtures/youtube/visionos-live-player.json",
+    "sha256": "51b273be5fd8688dd079674e34ddbc01ef26194a0c2d67c6c51644edc5bb8def",
+    "sibling_sha256": "51b273be5fd8688dd079674e34ddbc01ef26194a0c2d67c6c51644edc5bb8def",
+    "comparison": "identical",
+    "line_similarity": 1.0,
+    "redistribution": "requires rights-holder license/authorization; similarity is evidence, not a grant"
+   }
+  ],
+  "backend_similarity_candidates": [
+   {
+    "path": "backend/reelio/app.py",
+    "sha256": "738e3a5d62551725dbc434f0be8f833751c705941905af0926379fc75759e7ae",
+    "matches": [
+     {
+      "sibling_path": "backend/fastapi-redis/tests/test_supabase_restore_checker.py",
+      "line_similarity": 0.1453,
+      "sha256": "0554b0247d71c0e823997cd22f58b6b066b71ca413312c6a90f4964550951593"
+     }
+    ]
+   },
+   {
+    "path": "backend/reelio/library.py",
+    "sha256": "1f21af22d5a8b6cbc182fd22764b8230e9e4bdbe7c670dffd041581f80ce04f1",
+    "matches": [
+     {
+      "sibling_path": "backend/fastapi-redis/r2_storage.py",
+      "line_similarity": 0.1522,
+      "sha256": "516db4049f1bce98448a6750a946ff4b9c83eea7138723eda44f2fb50f47239c"
+     },
+     {
+      "sibling_path": "backend/fastapi-redis/recovery.py",
+      "line_similarity": 0.1253,
+      "sha256": "855ccc80af0c38e6694a0a227651f4fb4bfde688e92192280627eca0cd075ab2"
+     },
+     {
+      "sibling_path": "backend/fastapi-redis/tests/posts_support.py",
+      "line_similarity": 0.125,
+      "sha256": "f6d3d29682d9f41def4775e4844a67daa94c4c83502d45f64d6d76dac62495b7"
+     }
+    ]
+   },
+   {
+    "path": "backend/reelio/processing_contract.py",
+    "sha256": "e33f81ede2dc457ff43807b2ee77325a1d8519885b590a5e92fe912efa3c611a",
+    "matches": [
+     {
+      "sibling_path": "backend/fastapi-redis/durable_mutations.py",
+      "line_similarity": 0.1458,
+      "sha256": "963db91070e50791f89e682fe2f7014ab33f61961ddadf283144b9a67dcd7e37"
+     },
+     {
+      "sibling_path": "backend/fastapi-redis/tests/test_durability_gate.py",
+      "line_similarity": 0.14,
+      "sha256": "2a58058b1e379429a841d56258e0e3d2750c8b5a5245081e072ebbe3d6ee9f9a"
+     },
+     {
+      "sibling_path": "backend/fastapi-redis/r2_storage.py",
+      "line_similarity": 0.1323,
+      "sha256": "516db4049f1bce98448a6750a946ff4b9c83eea7138723eda44f2fb50f47239c"
+     }
+    ]
+   },
+   {
+    "path": "backend/reelio/r2_storage.py",
+    "sha256": "b370ff73aec79e5cb65c038a5adc8b297d6bd2cdc5d276bc190edec8082fd903",
+    "matches": [
+     {
+      "sibling_path": "backend/fastapi-redis/r2_storage.py",
+      "line_similarity": 0.7959,
+      "sha256": "516db4049f1bce98448a6750a946ff4b9c83eea7138723eda44f2fb50f47239c"
+     },
+     {
+      "sibling_path": "backend/fastapi-redis/tests/posts_support.py",
+      "line_similarity": 0.1217,
+      "sha256": "f6d3d29682d9f41def4775e4844a67daa94c4c83502d45f64d6d76dac62495b7"
+     }
+    ]
+   },
+   {
+    "path": "backend/reelio/sync_routes.py",
+    "sha256": "93d1541c38e017e7579684ab8608d4d39a5c6102730acf922464498e7667337c",
+    "matches": [
+     {
+      "sibling_path": "backend/fastapi-redis/tests/test_durability_gate.py",
+      "line_similarity": 0.1239,
+      "sha256": "2a58058b1e379429a841d56258e0e3d2750c8b5a5245081e072ebbe3d6ee9f9a"
+     }
+    ]
+   }
+  ],
+  "integration_paths": [
+   "app/src/main/java/com/boz/reeliov1/data/processing/AndroidMediaAcquisition.kt"
+  ],
+  "known_backend_adaptations": [
+   {
+    "path": "backend/reelio/r2_storage.py",
+    "source": "backend/fastapi-redis/r2_storage.py",
+    "evidence": "Existing backend/reelio/PROVENANCE.md and 0.7959 line similarity",
+    "action": "Obtain rights-holder license or owner authorship/assignment evidence; preserve attribution and note adaptation."
+   },
+   {
+    "path": "backend/reelio/store.py",
+    "source": "backend/fastapi-redis/durable_mutations.py",
+    "evidence": "PROVENANCE.md describes preflight-before-Lua technique; shared technique is not itself proof of copied expression",
+    "action": "Owner confirm implementation authorship and identify any copied source; do not assert copying based on technique alone."
+   }
+  ],
+  "owner_action": "Confirm sole ownership or collect all contributor/upstream grants, select an explicit redistribution license, preserve notices and mark modifications. Do not infer license from commit identities or root Apache text. Broader backend candidates require owner review, not an assertion of copying.",
+  "baseline_comparison_notice": "Initial path comparisons before synthetic fixture replacements; resource wiring/manifest overlap is not evidence of copying. Final Android source classification below controls.",
+  "android_main_sources": [
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/AndroidMediaMuxer.kt",
+    "sha256": "2facc298b50978f464790330b67588c7b0d8a56af21a0344c78677d93e4fbed3",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/AndroidMediaMuxer.kt",
+    "sibling_sha256": "4dbbe704f160d0f97057a3939a766455dcb4474d18d2e824d2cd4c9130d2c4c3",
+    "comparison": "modified",
+    "line_similarity": 0.7174
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/DashDownloadPlan.kt",
+    "sha256": "fa3484296fe0678219310e26411273e18f7d25cfad7e8dbf19c6d1cd81306c58",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/DashDownloadPlan.kt",
+    "sibling_sha256": "fa3484296fe0678219310e26411273e18f7d25cfad7e8dbf19c6d1cd81306c58",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/DownloadSelection.kt",
+    "sha256": "07bc17c6f2dc1eab392556169a590b988ffb9216172a4a62a2e178178a6f8828",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/DownloadSelection.kt",
+    "sibling_sha256": "07bc17c6f2dc1eab392556169a590b988ffb9216172a4a62a2e178178a6f8828",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/DownloadTransport.kt",
+    "sha256": "e0b8e85e1b0f30ca298b105bed693fe44a2c61229a64e2a013b9453b85669906",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/DownloadTransport.kt",
+    "sibling_sha256": "4fcde3c56a341584dd5dce3bf5e94222b9636d1220f2fff5ceebcdd18cea92fa",
+    "comparison": "modified",
+    "line_similarity": 0.9773
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/HlsDownloadPlan.kt",
+    "sha256": "534e0e94de5961b73a807c843207ae3cd1e45ffa0a1441d33dee180c11874783",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/HlsDownloadPlan.kt",
+    "sibling_sha256": "534e0e94de5961b73a807c843207ae3cd1e45ffa0a1441d33dee180c11874783",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/Mp4CodecProbe.kt",
+    "sha256": "77c79e98df288109171d3e88c446dad942a9b809f52946b8f76bbf408ab3b4dc",
+    "status": "owner must establish rights before publication",
+    "comparison": "no matching sibling path; namespace/integration alone is not proof of adaptation"
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/download/OptionalManifests.kt",
+    "sha256": "567e47eefe45737e78fccb52ce63e3fa112cb819063385260d0eb79e5b4d00d2",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/download/OptionalManifests.kt",
+    "sibling_sha256": "567e47eefe45737e78fccb52ce63e3fa112cb819063385260d0eb79e5b4d00d2",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/DashManifest.kt",
+    "sha256": "792f7d8ee9ece7544d24a5ca645ee5d7fefe421b8d0d9c64687fd0369077c82b",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/DashManifest.kt",
+    "sibling_sha256": "792f7d8ee9ece7544d24a5ca645ee5d7fefe421b8d0d9c64687fd0369077c82b",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Diagnostics.kt",
+    "sha256": "2eb4ba517f4acbd9934f2472985d7fe57200dc28a165fe09c5f620ad4a1eea2f",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Diagnostics.kt",
+    "sibling_sha256": "2eb4ba517f4acbd9934f2472985d7fe57200dc28a165fe09c5f620ad4a1eea2f",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Errors.kt",
+    "sha256": "d137de528f65566f85a303ff8cb938c7732dce515fcc74b0452648d900d2371a",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Errors.kt",
+    "sibling_sha256": "d137de528f65566f85a303ff8cb938c7732dce515fcc74b0452648d900d2371a",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionEngine.kt",
+    "sha256": "ed6d5f2e2777aa2fcde5a916d6522eb289047859153ce76bff8969ce31e547d9",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionEngine.kt",
+    "sibling_sha256": "ed6d5f2e2777aa2fcde5a916d6522eb289047859153ce76bff8969ce31e547d9",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionModule.kt",
+    "sha256": "bac803a94b5104feadeda42c7bb31177a8b58ba7f4d284a5feb7e1b26b69339e",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/ExtractionModule.kt",
+    "sibling_sha256": "bac803a94b5104feadeda42c7bb31177a8b58ba7f4d284a5feb7e1b26b69339e",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/HlsManifest.kt",
+    "sha256": "114dfbc21c561af95eddee4aaaf8bf783575618dcd883537974bf31f2c22dab5",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/HlsManifest.kt",
+    "sibling_sha256": "114dfbc21c561af95eddee4aaaf8bf783575618dcd883537974bf31f2c22dab5",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Http.kt",
+    "sha256": "a1d5e3f8decdf575095465f85c36bf2f48b15f85862c26943ac7957573418eb2",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Http.kt",
+    "sibling_sha256": "81f06530bbf44eca29ec9e3b16858c23ba7b6d659eef769eade26fcc2bfb82ef",
+    "comparison": "modified",
+    "line_similarity": 0.9361
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/MediaValidator.kt",
+    "sha256": "2b6a20b29fcbac85fc11c322dd25329a4081261c47b0974e5a7d0a662e23314f",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/MediaValidator.kt",
+    "sibling_sha256": "a6ca1f6c75080be6f118aae6cc00db93d29595fd4fa5a206bd96df52b6a3b0b6",
+    "comparison": "modified",
+    "line_similarity": 0.9938
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/Models.kt",
+    "sha256": "81030ea7675ca1f2c99142b33724c20ec2febcf41f4040143452a3f30c3c87d8",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/Models.kt",
+    "sibling_sha256": "efcf99f95a49ccbc022631458e863f923c14bc6e34f01e66df51d03c367a7a00",
+    "comparison": "modified",
+    "line_similarity": 0.9852
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/PlatformDetector.kt",
+    "sha256": "ef3a5edc60ba577183c3bd9ad196f954dbe76a1c4fc6c214672fb1c527c99b66",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/PlatformDetector.kt",
+    "sibling_sha256": "ef3a5edc60ba577183c3bd9ad196f954dbe76a1c4fc6c214672fb1c527c99b66",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/StreamSelector.kt",
+    "sha256": "c3d42df31c17bacc5a28f430385aee6f4b9a6287b79df3852bfdfeaf94626ee1",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/StreamSelector.kt",
+    "sibling_sha256": "c3d42df31c17bacc5a28f430385aee6f4b9a6287b79df3852bfdfeaf94626ee1",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookDash.kt",
+    "sha256": "e87ef8f2bcef5d934d32b58a1e554e6a00431048fe0fbbabf10a1658096d6709",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookDash.kt",
+    "sibling_sha256": "e87ef8f2bcef5d934d32b58a1e554e6a00431048fe0fbbabf10a1658096d6709",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookExtractor.kt",
+    "sha256": "4eafca6cb58882db7693b8d40a11dc487981f0f4ebd79c1f21ff6708344dccd8",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookExtractor.kt",
+    "sibling_sha256": "282b1820b0cd384e9f256b38b83ff2457d14c5de226bd7a6952e45f955277716",
+    "comparison": "modified",
+    "line_similarity": 0.8
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookPayload.kt",
+    "sha256": "365099925163a685e3e2bbd66e660cf92f8f7268a1794fd32f139cc8772d1575",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookPayload.kt",
+    "sibling_sha256": "ff99ed2ebb871ea0183e4d71de5c6a2e3c0a4624a25019c2a63cb2bb782f9e3c",
+    "comparison": "modified",
+    "line_similarity": 0.9954
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookReelQuery.kt",
+    "sha256": "cbc32f56e42bcedd6a837a66b1a5bab24da09105dc2d4f20083ba7984fbdf63d",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookReelQuery.kt",
+    "sibling_sha256": "cbc32f56e42bcedd6a837a66b1a5bab24da09105dc2d4f20083ba7984fbdf63d",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookUrls.kt",
+    "sha256": "de63d43df78c4a2d8d52b5920ad897e63dceea77ab2b21b9165f2304d95bc83b",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/FacebookUrls.kt",
+    "sibling_sha256": "de63d43df78c4a2d8d52b5920ad897e63dceea77ab2b21b9165f2304d95bc83b",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostCandidate.kt",
+    "sha256": "01d0530ef47d8031a4da85cdbcea5eb560b942b3f2ee448de37302eeb02b4527",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostCandidate.kt",
+    "sibling_sha256": "01d0530ef47d8031a4da85cdbcea5eb560b942b3f2ee448de37302eeb02b4527",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostExtractor.kt",
+    "sha256": "02ed94970f8050cfac60bae90ec3dcd7b3ecb207fb83552a1634ee0d46f0d49d",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostExtractor.kt",
+    "sibling_sha256": "02ed94970f8050cfac60bae90ec3dcd7b3ecb207fb83552a1634ee0d46f0d49d",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostStrategies.kt",
+    "sha256": "71c12522fdbc15c460436ccca330edd8244c28cc30b0d18651421607ac178f4b",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostStrategies.kt",
+    "sibling_sha256": "71c12522fdbc15c460436ccca330edd8244c28cc30b0d18651421607ac178f4b",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostUrls.kt",
+    "sha256": "8933f6b4ee97efe7bff0ddf91073824ae24f4081e2dd458dba0dfb1644986ac5",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookPostUrls.kt",
+    "sibling_sha256": "8933f6b4ee97efe7bff0ddf91073824ae24f4081e2dd458dba0dfb1644986ac5",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookSjsReader.kt",
+    "sha256": "9bd4e121a9c2bdf0b00e211a5430c0e8d57d90a1bb43427f4acf09cf9b56a894",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/facebook/post/FacebookSjsReader.kt",
+    "sibling_sha256": "9bd4e121a9c2bdf0b00e211a5430c0e8d57d90a1bb43427f4acf09cf9b56a894",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramDash.kt",
+    "sha256": "e444cb77bfe5b24b33aecc26173c25f813e3517e8affcfef3b1ec83b8df65735",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramDash.kt",
+    "sibling_sha256": "e444cb77bfe5b24b33aecc26173c25f813e3517e8affcfef3b1ec83b8df65735",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramExtractor.kt",
+    "sha256": "e0c41f015c23f76f6a00dd2a6f6f4cbe77096c33b1fa3d80a3dee2ed579f2bfa",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramExtractor.kt",
+    "sibling_sha256": "e0c41f015c23f76f6a00dd2a6f6f4cbe77096c33b1fa3d80a3dee2ed579f2bfa",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramPayload.kt",
+    "sha256": "3c3f10c47beb6e0459b0b9cdac8201cfbdff629d2cd1ba99cc2dfda1cdf3587e",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramPayload.kt",
+    "sibling_sha256": "3c3f10c47beb6e0459b0b9cdac8201cfbdff629d2cd1ba99cc2dfda1cdf3587e",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramUrl.kt",
+    "sha256": "aad0f4e5944c82cb84c081331ec4ff4130f64c40a88fbb88fe7f1732d0a7ebef",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/instagram/InstagramUrl.kt",
+    "sibling_sha256": "aad0f4e5944c82cb84c081331ec4ff4130f64c40a88fbb88fe7f1732d0a7ebef",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokChallenge.kt",
+    "sha256": "38c641f0cf1d2716d24428158ddb3f389e87a8d71f01110f4fbaff7242257b61",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokChallenge.kt",
+    "sibling_sha256": "27332835866f3c4ef56cccc7c06b04cbfafee67ed3f1098011c873ba63377123",
+    "comparison": "modified",
+    "line_similarity": 0.9921
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokExtractor.kt",
+    "sha256": "919331de5775a47f2019ffd13564d3093b913059277c0a9ce4098303fe8e156c",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokExtractor.kt",
+    "sibling_sha256": "38892664be9a0130dc0da62f7527923037211822f01349c3b36c1e94eef65b15",
+    "comparison": "modified",
+    "line_similarity": 0.9737
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokParser.kt",
+    "sha256": "e335b45808987a7839c78639833b980d82aaec8ab661d886c3dc4f11339ed3a8",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokParser.kt",
+    "sibling_sha256": "e335b45808987a7839c78639833b980d82aaec8ab661d886c3dc4f11339ed3a8",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokUrl.kt",
+    "sha256": "1cd21fbdf200805d35ace245d7ab9c3c5d957856dea081cc4232c8494433e735",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/tiktok/TiktokUrl.kt",
+    "sibling_sha256": "1cd21fbdf200805d35ace245d7ab9c3c5d957856dea081cc4232c8494433e735",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/JsChallengeSolver.kt",
+    "sha256": "aa15a4ab8ee179c69069757cdf60c3445f34ff4aad97521d209e70534d7f9b11",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/JsChallengeSolver.kt",
+    "sibling_sha256": "aa15a4ab8ee179c69069757cdf60c3445f34ff4aad97521d209e70534d7f9b11",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/VisitorDataCache.kt",
+    "sha256": "4b5dabca87950f3f401c79ddbad21157550c7d22e0b36c5deeedec9934eccd9c",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/VisitorDataCache.kt",
+    "sibling_sha256": "4b5dabca87950f3f401c79ddbad21157550c7d22e0b36c5deeedec9934eccd9c",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeClients.kt",
+    "sha256": "6d32ce07164829d69d561da088b5bd0e9c5b97aba17213761ac2ec6cf4856567",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeClients.kt",
+    "sibling_sha256": "6d32ce07164829d69d561da088b5bd0e9c5b97aba17213761ac2ec6cf4856567",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeExtractor.kt",
+    "sha256": "72d701c30c836efa80d541eb6a047bbc85a0e74584efe33d4b23b7b00a00a585",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeExtractor.kt",
+    "sibling_sha256": "72d701c30c836efa80d541eb6a047bbc85a0e74584efe33d4b23b7b00a00a585",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubePlayerParser.kt",
+    "sha256": "9c693176136192f895c09dd814d7b724262b5bc30dcc8fbde881f55c004d744a",
+    "status": "owner must establish rights before publication",
+    "sibling_path": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubePlayerParser.kt",
+    "sibling_sha256": "9c693176136192f895c09dd814d7b724262b5bc30dcc8fbde881f55c004d744a",
+    "comparison": "identical",
+    "line_similarity": 1.0
+   },
+   {
+    "path": "app/src/main/java/com/boz/platformdetector/transcription/TranscriptionMediaSelector.kt",
+    "sha256": "5b6b98d59ff1481035c1430e9cf5abe685e33b84da4404944c67c367ae0c4b3e",
+    "status": "owner must establish rights before publication",
+    "comparison": "no matching sibling path; namespace/integration alone is not proof of adaptation"
+   }
+  ],
+  "backend_similarity_warning": "Low ratios near 0.12 are candidate-review heuristics, not copying findings or license blockers on their own.",
+  "reachable_commits_checked": 11,
+  "historical_license_notice_paths": [],
+  "expression_level_review": {
+   "date": "2026-11-22",
+   "change": "prepare-public-release (owner decision B)",
+   "dossier": "docs/PLATFORMDETECTOR_PROVENANCE.md",
+   "method": "marker scan of all source/test files + targeted expression comparison vs yt-dlp upstream + sibling diff; not an automated full-corpus similarity scan",
+   "files_reviewed": {
+    "main_source": 42,
+    "test_source": 34,
+    "cross_package_test": 1
+   },
+   "third_party_copied_expression_detected": false,
+   "upstream_references": [
+    {
+     "file": "app/src/main/java/com/boz/platformdetector/extraction/youtube/YoutubeClients.kt",
+     "upstream": "yt-dlp INNERTUBE_CLIENTS (yt_dlp/extractor/youtube/_base.py)",
+     "upstream_revision": "master HEAD fetched 2026-11-22 (not a pinned tag)",
+     "upstream_license": "Unlicense (public domain)",
+     "nature": "factual InnerTube protocol constants (client names VISIONOS/ANDROID_VR, numeric ids 101/28, versions 1.02/1.65.10, device fields); Kotlin expression is original",
+     "notice_obligation": "none (factual API data; upstream public domain)"
+    }
+   ],
+   "signature_deciphering_code_present": false,
+   "sibling_repo": {
+    "path": "~/AndroidStudioProjects/PlatformDetector",
+    "license_notice_files": [],
+    "commits": 11,
+    "authors": [
+     "Mac <mac@MacBook-Air.local>"
+    ],
+    "external_contributors_detected": false,
+    "note": "git authorship alone is not proof of exclusive ownership (owner decision B)"
+   },
+   "open_blockers": [
+    "Owner rights grant unverified: sibling has no LICENSE, no written contributor/rights-holder grants recorded; owner declaration is not a verified grant. Owner must provide rights authorization before publication.",
+    "Fixture generator scripts/generate_release_fixtures.py referenced by youtube/facebook/instagram fixture READMEs is absent from candidate and sibling; reproducibility claim unsupported until restored or READMEs corrected."
+   ],
+   "conclusion": "Expression provenance clean (original Kotlin + one public-domain factual yt-dlp reference, no notice obligation). Functionality preserved; no source changed. Publication blocked on owner rights grant, not on third-party copied expression."
+  }
+ },
+ "artwork_visual_review": "Viewed all three logo PNGs and highest-density square/round/foreground launcher variants; all 18 PNGs inspected structurally/hash/dimensions. Appearance is a Reelio wordmark on a stylized masked character and cannot establish source, authorship, adaptation or AI generation."
+}

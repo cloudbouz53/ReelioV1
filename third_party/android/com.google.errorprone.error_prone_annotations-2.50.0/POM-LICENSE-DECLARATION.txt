@@ -1,0 +1,6 @@
+Coordinate: com.google.errorprone:error_prone_annotations:2.50.0
+Artifact SHA-256: 4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a
+POM SHA-256: 71a0680d277324bab46bec4b00f6f111c1b794a931d0d8cda79bcb9246982f92
+Declared license(s):
+  - Apache 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

@@ -1,0 +1,6 @@
+Coordinate: androidx.loader:loader:1.0.0
+Artifact SHA-256: 11f735cb3b55c458d470bed9e25254375b518b4b1bad6926783a7026db0f5025
+POM SHA-256: c978d550808b47434aa49a63164110a50b55b0bcc6160a93a2e37d5110df8c5e
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

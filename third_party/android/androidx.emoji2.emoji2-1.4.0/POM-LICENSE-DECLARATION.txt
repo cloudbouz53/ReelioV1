@@ -1,0 +1,6 @@
+Coordinate: androidx.emoji2:emoji2:1.4.0
+Artifact SHA-256: 433febd3434a45667176c76a64f3f205ca6335a6b544c5b5d57f25a38a375242
+POM SHA-256: 1f67221484f7d1260eb6e2b490cd4e7046bf5cb536276d79f972ad3f198b474d
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

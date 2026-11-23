@@ -1,0 +1,6 @@
+Coordinate: androidx.concurrent:concurrent-futures:1.1.0
+Artifact SHA-256: 0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e
+POM SHA-256: 748a34eb5d13d19d187adecaea82667fded5f1b0b98a655e13ed2e4a8b3d8ae6
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

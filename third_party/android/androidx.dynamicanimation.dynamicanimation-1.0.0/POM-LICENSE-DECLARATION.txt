@@ -1,0 +1,6 @@
+Coordinate: androidx.dynamicanimation:dynamicanimation:1.0.0
+Artifact SHA-256: ce005162c229bf308d2d5b12fb6cad0874069cbbeaccee63a8193bd08d40de04
+POM SHA-256: 44ce22ee620d28f17301bcc60ad49b69b7d0596c2a87b054ad1e3feac7b4a898
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reelio</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Placeholders -->
+    <string name="home_placeholder_title">الرئيسية</string>
+    <string name="home_placeholder_subtitle">جاهز لحفظ وتنظيم مقاطع الفيديو القصيرة</string>
+
+    <!-- Home & Add Video Flow -->
+    <string name="add_video">إضافة فيديو</string>
+    <string name="add_video_description">الصق رابط Reel أو TikTok أو Facebook أو YouTube مدعوماً.</string>
+    <string name="paste_video_link">الصق رابط الفيديو</string>
+    <string name="start_processing">معالجة الفيديو</string>
+    <string name="invalid_video_link">أدخل رابط فيديو صالحاً ومدعوماً.</string>
+    <string name="unsupported_platform">المنصات المدعومة: YouTube, Instagram, TikTok, Facebook</string>
+    <string name="processing_heading">جارٍ معالجة الفيديو</string>
+    <string name="processing_stage_preparing">جارٍ تحضير الفيديو…</string>
+    <string name="processing_stage_extracting">جارٍ استخراج الوسائط…</string>
+    <string name="processing_stage_transcribing">جارٍ تحويل الصوت إلى نص…</string>
+    <string name="processing_stage_saving">جارٍ الحفظ في المكتبة…</string>
+    <string name="cancel_processing">إلغاء المعالجة</string>
+    <string name="cancelling">جارٍ الإلغاء…</string>
+    <string name="processing_cancelled">تم إلغاء المعالجة</string>
+    <string name="processing_failed">فشلت المعالجة</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="view_in_library">عرض في المكتبة</string>
+    <string name="add_another_video">إضافة فيديو آخر</string>
+    <string name="saved_to_library">تم الحفظ في المكتبة</string>
+    <string name="share_directly_title">يمكنك أيضاً المشاركة مباشرةً إلى Reelio</string>
+    <string name="share_directly_description">استخدم قائمة المشاركة في تطبيق مدعوم واختر Reelio.</string>
+    <string name="how_it_works">كيف يعمل</string>
+    <string name="three_simple_steps">ثلاث خطوات بسيطة</string>
+    <string name="how_it_works_add_title">إضافة</string>
+    <string name="how_it_works_add_description">الصق رابطاً أو شارك فيديو إلى Reelio.</string>
+    <string name="how_it_works_understand_title">فهم</string>
+    <string name="how_it_works_understand_description">يستخرج Reelio الأفكار المفيدة والمعلومات الرئيسية.</string>
+    <string name="how_it_works_organize_title">تنظيم</string>
+    <string name="how_it_works_organize_description">تُصنّف النتيجة وتُحفظ في مكتبتك.</string>
+
+    <!-- Processing Error Mappings -->
+    <string name="error_extraction_failed">فشل استخراج الوسائط من رابط الفيديو هذا</string>
+    <string name="error_transcription_failed">فشل تحويل الصوت إلى نص</string>
+    <string name="error_saving_failed">فشل حفظ الفيديو المعالج في المكتبة</string>
+    <string name="error_timeout">استغرقت المعالجة وقتاً طويلاً وانتهت المهلة</string>
+    <string name="error_rate_limited">تم تجاوز حد الطلبات للخدمة. يرجى المحاولة بعد قليل</string>
+    <string name="error_payload_too_large">حجم أو مدة الفيديو تتجاوز الحدود المسموح بها</string>
+    <string name="error_conflict">توجد عملية معالجة جارية بالفعل لهذا الفيديو</string>
+    <string name="summary_label">الملخص</string>
+    <string name="explanation_label">الشرح</string>
+    <string name="key_points_label">النقاط الرئيسية</string>
+
+    <!-- Common Actions & Labels -->
+    <string name="back">رجوع</string>
+    <string name="paste">لصق</string>
+    <string name="clear_link">مسح الرابط</string>
+    <string name="save_securely">حفظ بأمان</string>
+    <string name="configured">تم التكوين</string>
+    <string name="not_configured">غير مكوّن</string>
+
+    <!-- Settings Root Screen -->
+    <string name="screen_settings_title">الإعدادات</string>
+    <string name="section_general">عام</string>
+    <string name="theme_row_title">المظهر</string>
+    <string name="app_language_row_title">لغة التطبيق</string>
+    <string name="section_ai_services">خدمات الذكاء الاصطناعي</string>
+    <string name="credentials_security_row_title">بيانات الاعتماد والأمان</string>
+    <string name="section_support_info">الدعم والمعلومات</string>
+    <string name="help_support_row_title">المساعدة والدعم</string>
+    <string name="privacy_policy_row_title">سياسة الخصوصية</string>
+    <string name="about_reelio_row_title">حول Reelio</string>
+
+    <!-- Theme Screen -->
+    <string name="screen_theme_title">المظهر</string>
+    <string name="theme_heading">اختر مظهر Reelio</string>
+    <string name="theme_description">يظل التخطيط متطابقاً تماماً. تتغير فقط ألوان السمة الدلالية.</string>
+    <string name="theme_system_title">النظام</string>
+    <string name="theme_system_subtitle">اتباع مظهر جهازك</string>
+    <string name="theme_light_title">فاتح</string>
+    <string name="theme_light_subtitle">استخدام لوحة Reelio الفاتحة</string>
+    <string name="theme_dark_title">داكن</string>
+    <string name="theme_dark_subtitle">استخدام لوحة Reelio الداكنة</string>
+
+    <!-- App Language Screen -->
+    <string name="screen_language_title">لغة التطبيق</string>
+    <string name="language_heading">اختر لغة الواجهة</string>
+    <string name="language_description">يغير هذا اتجاه التنقل في Reelio والتسميات والمحاذاة والرموز الاتجاهية.</string>
+    <string name="language_en_title">English</string>
+    <string name="language_en_subtitle">واجهة من اليسار إلى اليمين</string>
+    <string name="language_ar_title">العربية</string>
+    <string name="language_ar_subtitle">واجهة من اليمين إلى اليسار</string>
+    <string name="language_callout">تغيير لغة التطبيق يحدّث التنقل واتجاه التخطيط على الفور.</string>
+
+    <!-- Credentials & Security Screen -->
+    <string name="screen_credentials_title">بيانات الاعتماد والأمان</string>
+    <string name="credentials_heading">بيانات اعتماد الخدمات الآمنة</string>
+    <string name="credentials_description">تظل الأسرار المحفوظة محجوبة وتُخزَّن باستخدام تخزين مشفر مدعوم بنظام Android Keystore.</string>
+    <string name="credentials_callout">لا تعرض أبداً بيانات الاعتماد المحفوظة كاملة في الواجهة أو تدرجها في السجلات وتقارير الأخطاء.</string>
+
+    <!-- Connection Checks & Service Readiness -->
+    <string name="check">فحص</string>
+    <string name="checking">جارٍ الفحص…</string>
+    <string name="connection_not_checked">لم يتم التحقق</string>
+    <string name="connected">متصل</string>
+    <string name="status_api_key_required">مفتاح API مطلوب</string>
+    <string name="status_invalid_api_key">مفتاح API غير صالح</string>
+    <string name="status_connection_failed">فشل الاتصال</string>
+
+    <!-- Toasts -->
+    <string name="toast_theme_updated">تم تحديث المظهر</string>
+    <string name="toast_language_updated">تم تحديث لغة التطبيق</string>
+    <string name="toast_credentials_saved">تم حفظ بيانات الاعتماد بأمان</string>
+
+    <!-- About Reelio Screen -->
+    <string name="screen_about_title">حول Reelio</string>
+    <string name="about_app_title">Reelio</string>
+    <string name="about_tagline">حفظ ← فهم ← تنظيم ← عثور</string>
+    <string name="about_description">يحول Reelio مقاطع الفيديو القصيرة المفيدة إلى مكتبة معرفية شخصية منظمة. بدلاً من حفظ مقطع فيديو ونسيان سبب أهميته، يساعد Reelio في الحفاظ على المعرفة بداخله.</string>
+    <string name="version_label">الإصدار</string>
+    <string name="languages_label">اللغات</string>
+    <string name="languages_value">العربية / English</string>
+    <string name="theme_label">المظهر</string>
+    <string name="theme_value">النظام / فاتح / داكن</string>
+    <string name="section_discovery_flow">مسار الاكتشاف المدعوم</string>
+    <string name="discovery_flow_content">احفظ الروابط من منصات الفيديو القصير المدعومة لاستخراج النصوص وتوليد الملخصات واستخلاص النقاط الرئيسية وتنظيمها تلقائياً.</string>
+
+    <!-- Privacy Policy Screen -->
+    <string name="screen_privacy_title">سياسة الخصوصية</string>
+    <string name="privacy_main_title">الخصوصية في Reelio</string>
+    <string name="privacy_subtitle">ملخص موجز موجه للمنتج استناداً إلى متطلبات تنفيذ Reelio.</string>
+    <string name="privacy_section_processes_title">ما يعالجه Reelio</string>
+    <string name="privacy_section_processes_body">يعالج Reelio روابط مقاطع الفيديو والمحتوى الذي تختاره لإنشاء معرفة منظمة مثل العنوان الواضح والشرح والملخص والنقاط الرئيسية والتصنيفات والوسوم ومصطلحات الفهرسة.</string>
+    <string name="privacy_section_transcript_title">النص الداخلي</string>
+    <string name="privacy_section_transcript_body">يعد تحويل الصوت إلى نص طبقة معالجة داخلية لفهم المحتوى. لا يتم تقديمه كميزة نص مرئية للمستخدم.</string>
+    <string name="privacy_section_credentials_title">بيانات الاعتماد</string>
+    <string name="privacy_section_credentials_body">بيانات اعتماد الخدمة حساسة. يجب أن تظل القيم المحفوظة مشفرة ومحجوبة في الواجهة ومستبعدة من السجلات وتقارير الأخطاء.</string>
+    <string name="privacy_section_storage_title">التخزين</string>
+    <string name="privacy_section_storage_body">تتم إزالة ملفات المعالجة المؤقتة عند عدم الحاجة إليها. يتم الاحتفاظ ببيانات الاعتماد المحفوظة في وحدة تخزين محلية مشفرة على جهازك.</string>
+    <string name="privacy_section_errors_title">أخطاء الواجهة</string>
+    <string name="privacy_section_errors_body">يقدم Reelio رسائل خطأ مفهومة بدلاً من تفريغ المكدس أو مخرجات الأوامر أو رموز الخروج أو التفاصيل التقنية الأولية للبنية التحتية.</string>
+    <string name="privacy_legal_note">هذا النص هو نص لواجهة المنتج، وليس بديلاً عن سياسة خصوصية قانونية نهائية.</string>
+
+    <!-- Help & Support Screen -->
+    <string name="screen_help_title">المساعدة والدعم</string>
+    <string name="help_heading">كيف يمكننا المساعدة؟</string>
+    <string name="help_description">ابدأ بالأسئلة الشائعة أو تحقق من بيانات اعتماد الذكاء الاصطناعي المكوّنة لديك.</string>
+    <string name="search_help_placeholder">البحث في المساعدة</string>
+    <string name="section_faq">الأسئلة الشائعة</string>
+    <string name="faq_q1">كيف أضيف مقطع فيديو؟</string>
+    <string name="faq_a1">استخدم المشاركة إلى Reelio من تطبيق مدعوم، أو انسخ رابط الفيديو والصقه في الصفحة الرئيسية.</string>
+    <string name="faq_q2">هل يمكنني قراءة النتائج بالعربية والإنجليزية؟</string>
+    <string name="faq_a2">تتضمن المقاطع المعالجة شروحات وملخصات ونقاطاً رئيسية بالعربية والإنجليزية. غيّر لغة التطبيق للتبديل بين النسختين المحفوظتين.</string>
+    <string name="faq_q3">لماذا يتعذر على Reelio معالجة مقطع فيديو؟</string>
+    <string name="faq_a3">تحقق من مفتاح OpenRouter API في بيانات الاعتماد والأمان، وتأكد من اتصالك بالإنترنت ثم أعد المحاولة.</string>
+    <string name="faq_q4">أين هو النص المفرّغ؟</string>
+    <string name="faq_a4">لا يعرض Reelio النص المفرّغ كميزة للمستخدم. يتم استخدامه داخلياً فقط لفهم الفيديو.</string>
+    <string name="section_database_storage">قاعدة البيانات والتخزين</string>
+
+    <string name="save_changes">حفظ التغييرات</string>
+    <string name="library_subtitle">تصفح معرفتك حسب الفئة</string>
+    <string name="library_new">جديد</string>
+    <string name="search_library">ابحث في مكتبتك</string>
+    <string name="clear_search">مسح البحث</string>
+    <string name="no_matching_reels">لا توجد مقاطع مطابقة</string>
+    <string name="try_different_library_search">جرّب عنواناً أو منشئاً أو فئة أو كلمة مفتاحية مختلفة.</string>
+    <string name="categories">الفئات</string>
+    <string name="sort_recent">الأحدث</string>
+    <string name="sort_alphabetical">أ-ي</string>
+    <string name="change_sort_order">تغيير ترتيب الفرز</string>
+    <string name="library_empty_title">مكتبتك فارغة</string>
+    <string name="library_empty_description">أنشئ فئتك الأولى لبدء تنظيم المقاطع المحفوظة في معرفة مفيدة.</string>
+    <string name="create_first_category">إنشاء الفئة الأولى</string>
+    <string name="no_categories_found">لم يتم العثور على فئات</string>
+    <string name="no_categories_found_description">تحقق من الإملاء أو امسح البحث أو أنشئ فئة جديدة.</string>
+    <string name="library_classification_callout">يمكن لـ Reelio تصنيف المقاطع المحفوظة تلقائياً، ويمكنك أيضاً تنظيمها ضمن فئات تنشئها بنفسك.</string>
+    <string name="selection_exit">إنهاء التحديد</string>
+    <string name="delete">حذف</string>
+    <string name="delete_selected_categories_title">حذف الفئات المحددة؟</string>
+    <string name="delete_selected_reels_title">حذف المقاطع المحددة؟</string>
+    <string name="delete_uncategorized_title">حذف مقاطع غير مصنفة؟</string>
+    <string name="delete_uncategorized_description">سيتم حذف المقاطع الموجودة حالياً ضمن «غير مصنفة» نهائياً من مكتبتك.</string>
+    <string name="delete_mixed_library_selection_title">حذف العناصر المحددة؟</string>
+    <string name="delete_mixed_library_selection_description">سيتم حذف الفئات المحددة ومقاطعها المحفوظة، بما فيها المقاطع الموجودة ضمن «غير مصنفة»، نهائياً من مكتبتك.</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete_category_title">حذف %1$s؟</string>
+    <string name="delete_category_description">ستُحذف الفئة وستبقى الريلز المحفوظة في مكتبتك.</string>
+    <string name="keep_category">الاحتفاظ بالفئة</string>
+    <string name="create_category">إنشاء فئة</string>
+    <string name="create_category_description">أنشئ فئة لتنظيم المقاطع المحفوظة حول موضوع تهتم به.</string>
+    <string name="category_name">اسم الفئة</string>
+    <string name="category_name_example">مثال: تسويق</string>
+    <string name="close">إغلاق</string>
+    <string name="move_reels_description">حدد المقاطع التي تريد نقلها، ثم اختر فئة الوجهة.</string>
+    <string name="no_reels_in_category_short">لا توجد مقاطع في هذه الفئة</string>
+    <string name="move_to">نقل إلى</string>
+    <string name="move_selected_reels">نقل المقاطع المحددة</string>
+    <string name="move_reel_count">نقل %1$d مقطع</string>
+    <string name="category_actions">إجراءات الفئة</string>
+    <string name="rename_category">إعادة تسمية الفئة</string>
+    <string name="move_reels">نقل المقاطع</string>
+    <string name="delete_category">حذف الفئة</string>
+    <string name="search_in_category">ابحث في %1$s</string>
+    <string name="saved_reels">المقاطع المحفوظة</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="sort_oldest">الأقدم</string>
+    <string name="no_reels_in_category">لا توجد مقاطع في هذه الفئة بعد</string>
+    <string name="no_reels_in_category_description">ستظهر المقاطع المحفوظة المعيّنة لهذه الفئة هنا.</string>
+    <string name="try_different_category_search">جرّب عنواناً أو منشئاً أو كلمة مفتاحية مختلفة.</string>
+    <string name="saved_on">حُفظ %1$s</string>
+    <string name="back_to_library">العودة إلى المكتبة</string>
+    <string name="notification_category_created">تم إنشاء الفئة</string>
+    <string name="notification_category_renamed">تمت إعادة تسمية الفئة</string>
+    <string name="undo">تراجع</string>
+    <string name="date_today">اليوم</string>
+    <string name="date_yesterday">أمس</string>
+    <string name="date_new">جديد</string>
+    <plurals name="reel_count">
+        <item quantity="zero">لا توجد مقاطع</item>
+        <item quantity="one">مقطع واحد</item>
+        <item quantity="two">مقطعان</item>
+        <item quantity="few">%d مقاطع</item>
+        <item quantity="many">%d مقطعاً</item>
+        <item quantity="other">%d مقطع</item>
+    </plurals>
+    <plurals name="category_count">
+        <item quantity="zero">لا توجد فئات</item>
+        <item quantity="one">فئة واحدة</item>
+        <item quantity="two">فئتان</item>
+        <item quantity="few">%d فئات</item>
+        <item quantity="many">%d فئة</item>
+        <item quantity="other">%d فئة</item>
+    </plurals>
+    <plurals name="saved_reel_count">
+        <item quantity="zero">لا توجد مقاطع محفوظة</item>
+        <item quantity="one">مقطع محفوظ واحد</item>
+        <item quantity="two">مقطعان محفوظان</item>
+        <item quantity="few">%d مقاطع محفوظة</item>
+        <item quantity="many">%d مقطعاً محفوظاً</item>
+        <item quantity="other">%d مقطع محفوظ</item>
+    </plurals>
+    <plurals name="selected_count">
+        <item quantity="zero">لا عناصر محددة</item>
+        <item quantity="one">عنصر واحد محدد</item>
+        <item quantity="two">عنصران محددان</item>
+        <item quantity="few">%d عناصر محددة</item>
+        <item quantity="many">%d عنصراً محدداً</item>
+        <item quantity="other">%d عنصر محدد</item>
+    </plurals>
+    <plurals name="match_count">
+        <item quantity="zero">لا نتائج</item>
+        <item quantity="one">نتيجة واحدة</item>
+        <item quantity="two">نتيجتان</item>
+        <item quantity="few">%d نتائج</item>
+        <item quantity="many">%d نتيجة</item>
+        <item quantity="other">%d نتيجة</item>
+    </plurals>
+    <plurals name="notification_categories_deleted">
+        <item quantity="zero">لم يتم حذف فئات</item>
+        <item quantity="one">تم حذف فئة واحدة</item>
+        <item quantity="two">تم حذف فئتين</item>
+        <item quantity="few">تم حذف %d فئات</item>
+        <item quantity="many">تم حذف %d فئة</item>
+        <item quantity="other">تم حذف %d فئة</item>
+    </plurals>
+    <plurals name="notification_reels_deleted">
+        <item quantity="zero">لم يتم حذف مقاطع</item>
+        <item quantity="one">تم حذف مقطع واحد</item>
+        <item quantity="two">تم حذف مقطعين</item>
+        <item quantity="few">تم حذف %d مقاطع</item>
+        <item quantity="many">تم حذف %d مقطعاً</item>
+        <item quantity="other">تم حذف %d مقطع</item>
+    </plurals>
+    <plurals name="delete_selected_categories_description">
+        <item quantity="zero">ستُحذف الفئات المحددة ومقاطعها المحفوظة نهائياً من مكتبتك.</item>
+        <item quantity="one">ستُحذف الفئات المحددة ومقاطعها المحفوظة نهائياً من مكتبتك.</item>
+        <item quantity="two">ستُحذف الفئات المحددة ومقاطعها المحفوظة نهائياً من مكتبتك.</item>
+        <item quantity="few">ستُحذف الفئات المحددة ومقاطعها المحفوظة نهائياً من مكتبتك.</item>
+        <item quantity="many">ستُحذف الفئات المحددة ومقاطعها المحفوظة نهائياً من مكتبتك.</item>
+        <item quantity="other">ستُحذف الفئات المحددة ومقاطعها المحفوظة نهائياً من مكتبتك.</item>
+    </plurals>
+    <plurals name="delete_selected_reels_description">
+        <item quantity="zero">لن تتم إزالة أي مقاطع.</item>
+        <item quantity="one">سيتم حذف المقطع المحدد نهائياً من هذه الفئة.</item>
+        <item quantity="two">سيتم حذف المقطعين المحددين نهائياً من هذه الفئة.</item>
+        <item quantity="few">سيتم حذف المقاطع المحددة وعددها %d نهائياً من هذه الفئة.</item>
+        <item quantity="many">سيتم حذف المقاطع المحددة وعددها %d نهائياً من هذه الفئة.</item>
+        <item quantity="other">سيتم حذف المقاطع المحددة وعددها %d نهائياً من هذه الفئة.</item>
+    </plurals>
+    <plurals name="notification_reels_moved">
+        <item quantity="zero">لم يتم نقل أي مقاطع إلى %2$s</item>
+        <item quantity="one">تم نقل مقطع واحد إلى %2$s</item>
+        <item quantity="two">تم نقل مقطعين إلى %2$s</item>
+        <item quantity="few">تم نقل %1$d مقاطع إلى %2$s</item>
+        <item quantity="many">تم نقل %1$d مقطعاً إلى %2$s</item>
+        <item quantity="other">تم نقل %1$d مقطع إلى %2$s</item>
+    </plurals>
+    <string name="notification_library_write_failed">تعذّر حفظ التغييرات في مكتبتك. يُرجى المحاولة مرة أخرى.</string>
+    <string name="library_unfiled">غير مصنّفة</string>
+    <string name="library_unfiled_description">ريلز محفوظة بدون فئة.</string>
+    <string name="library_loading">جارٍ تحميل المكتبة</string>
+    <string name="library_error_not_found">لم يعد هذا العنصر متاحاً. أعد تحميل مكتبتك.</string>
+    <string name="library_error_conflict">تغيّر هذا العنصر. أعد التحميل وحاول مجدداً.</string>
+    <string name="library_error_validation">تحقّق من اسم الفئة وحاول مجدداً.</string>
+    <string name="library_error_response">تعذّرت قراءة مكتبتك. حاول مجدداً.</string>
+    <string name="library_error_media">الصورة المصغّرة غير متاحة. حاول مجدداً.</string>
+    <string name="library_details_unavailable">تفاصيل الريل غير متاحة حالياً.</string>
+    <string name="video_thumbnail">الصورة المصغرة للفيديو</string>
+    <string name="library_load_unavailable">تعذّر تحميل مكتبتك.</string>
+    <string name="library_load_retry">إعادة المحاولة</string>
+<plurals name="notification_reels_restored">
+        <item quantity="zero">لم تتم استعادة أي مقاطع</item>
+        <item quantity="one">تمت استعادة مقطع واحد</item>
+        <item quantity="two">تمت استعادة مقطعين</item>
+        <item quantity="few">تمت استعادة %d مقاطع</item>
+        <item quantity="many">تمت استعادة %d مقطعاً</item>
+        <item quantity="other">تمت استعادة %d مقطع</item>
+    </plurals>
+    <string name="library_error_load">تعذّر تحميل مكتبتك. يُرجى المحاولة مرة أخرى.</string>
+    <string name="openrouter_key_label">مفتاح OpenRouter API</string>
+    <string name="openrouter_key_placeholder">أدخل مفتاح OpenRouter API</string>
+    <string name="error_openrouter_key_missing">أضف مفتاح OpenRouter API في الإعدادات لمعالجة الفيديوهات</string>
+    <string name="error_openrouter_auth_failed">تم رفض مفتاح OpenRouter API. تحقق منه في الإعدادات</string>
+    <string name="error_insufficient_credits">رصيد حساب OpenRouter غير كافٍ أو بلغ حده</string>
+    <string name="error_model_unavailable">نموذج الذكاء الاصطناعي غير متاح مؤقتًا. حاول مرة أخرى بعد قليل</string>
+    <string name="error_invalid_transcription_input">تعذّر استخدام صوت هذا الفيديو لتحويله إلى نص</string>
+    <string name="error_generation_failed">فشل إنشاء ملخص هذا الفيديو</string>
+    <string name="error_network">فشل الاتصال بالشبكة. تحقق من اتصالك ثم أعد المحاولة</string>
+    <string name="error_invalid_model_response">أعاد الذكاء الاصطناعي نتيجة غير مكتملة. حاول مرة أخرى</string>
+    <string name="screen_data_management_title">إدارة البيانات</string>
+    <string name="data_export">تصدير البيانات</string>
+    <string name="data_import">استيراد البيانات</string>
+    <string name="data_export_description">صدّر بيانات Reelio في ملف نسخة احتياطية.</string>
+    <string name="data_import_description">استعد بيانات Reelio من نسخة احتياطية سابقة.</string>
+    <string name="data_backup_scope">نسخة ZIP كاملة: المقاطع المحفوظة والنصوص والنتائج العربية والإنجليزية والفئات والوسائط المخزنة. الحد الأقصى 256 ميغابايت. احتفظ بالنسخ في مكان خاص.</string>
+    <string name="data_danger_zone">منطقة الخطر</string>
+    <string name="data_clear_action">مسح البيانات</string>
+    <string name="data_clear_title">هل تريد مسح بيانات Reelio؟</string>
+    <string name="data_clear_description">احذف بيانات Reelio نهائياً.</string>
+    <string name="data_clear_confirmation">هل تريد حذف كل المقاطع والملاحظات والفئات نهائياً من جميع أجهزتك، والوسائط المخزنة على هذا الجهاز؟ تبقى الملفات المرفوعة سابقاً إلى التخزين السحابي. صدّر نسخة احتياطية أولاً. لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="data_import_confirmation">هل تريد الاستعادة من %1$s؟ تُضاف العناصر الجديدة، وتبقى العناصر الحالية كما هي دون استبدال.</string>
+    <string name="data_working">جارٍ التنفيذ… انتظر النتيجة قبل مغادرة هذه الشاشة.</string>
+    <string name="data_export_saved">تم حفظ النسخة الاحتياطية.</string>
+    <string name="data_error_invalid">هذه ليست نسخة Reelio صالحة. لم يتم استيراد أي بيانات.</string>
+    <string name="data_error_version">إصدار النسخة الاحتياطية غير مدعوم. حدّث Reelio قبل استيرادها.</string>
+    <string name="data_error_size">تتجاوز النسخة حد 256 ميغابايت أو أنها فارغة.</string>
+    <string name="data_error_media">تعذّر التحقق من الوسائط أو نقلها. تحقق من مساحة التخزين على جهازك قبل المحاولة مجدداً.</string>
+    <string name="data_error_unavailable">هذه العملية غير متاحة في هذا الإصدار من Reelio.</string>
+    <string name="data_error_busy">توجد عملية بيانات أو مهمة معالجة جارية. انتظر اكتمالها قبل المحاولة مجدداً.</string>
+    <string name="data_error_auth">لم يتم تسجيل الدخول أو لم يعد هذا الحساب مخوّلاً.</string>
+    <string name="data_error_file">تعذّرت قراءة الملف أو حفظه. تحقق من مكانه وإذن التخزين.</string>
+    <string name="data_error_connection">تعذّر تأكيد العملية. حدّث مكتبتك وتحقق من حالتها الحالية قبل المحاولة مجدداً.</string>
+    <string name="data_import_success">تم الاستيراد: %1$d</string>
+    <string name="data_import_already_present">موجودة في مكتبتك: %1$d</string>
+    <string name="data_export_media_not_included">مقاطع فيديو غير مضمّنة في النسخة الاحتياطية: %1$d</string>
+    <string name="data_import_missing_video">بلا فيديو في النسخة الاحتياطية: %1$d</string>
+    <string name="data_import_damaged">عناصر تالفة: %1$d</string>
+    <string name="data_import_conflict">توقف الاستيراد: %1$d سجلات متعارضة. السجلات المتطابقة: %2$d. لم يتم استبدال أي شيء.</string>
+    <string name="data_reset_success">تم مسح بيانات Reelio. أزيلت %1$d مقاطع ووسائطها التابعة لها.</string>
+    <string name="data_reset_partial">تم مسح المكتبة. تنظيف الوسائط غير مكتمل: %1$d عناصر بانتظار إعادة المحاولة تلقائياً؛ تم الاحتفاظ بـ %2$d عناصر لتعذّر التحقق من ملكيتها.</string>
+    <string name="credential_saving">جارٍ الحفظ…</string>
+    <string name="credential_storage_unavailable">التخزين غير متاح</string>
+    <string name="error_credential_storage">التخزين الآمن لبيانات الاعتماد غير متاح. حاول مرة أخرى. تعذر التحقق من التغييرات.</string>
+    <string name="remove_openrouter_key">إزالة المفتاح المحفوظ</string>
+    <string name="data_preparing_export">جارٍ إعداد النسخة الاحتياطية، بما فيها الفيديوهات والصور المصغرة…</string>
+    <string name="data_importing">جارٍ استعادة النسخة الاحتياطية والوسائط المحفوظة…</string>
+    <string name="data_clearing">جارٍ مسح المكتبة وتنظيف الوسائط المحفوظة…</string>
+    <string name="data_elapsed">الوقت المنقضي: %1$d ثانية</string>
+    <string name="data_private_export_title">هل تريد اختيار وجهة التصدير؟</string>
+    <string name="data_private_export_confirmation">الحساب الموثّق: %1$s\nالأرشيف: %2$s\nبعد ذلك، اختر المكان الذي سيُحفظ فيه هذا الأرشيف الخاص. لا تنسخ مرحلة التأكيد هذه أي بايتات من الأرشيف. قد ينشئ منتقي النظام أو موفّر التخزين مستنداً فارغاً أو اسماً للملف، ولا يُضمن التراجع عن الوجهة.</string>
+    <string name="data_private_export_choose">اختيار الوجهة</string>
+    <string name="data_private_destination_received">تم تسجيل اختيار الوجهة. لم تُكتب أي بايتات من الأرشيف؛ وقد يبقى مستند أنشأه الموفّر.</string>
+    <string name="data_private_stage_preparing">جارٍ إعداد لقطة الأرشيف…</string>
+    <string name="data_private_stage_verifying">جارٍ التحقق من سلامة الأرشيف وبيانات اعتماد المالك…</string>
+    <string name="data_private_stage_publishing">جارٍ نشر الأرشيف إلى الوجهة المختارة…</string>
+    <string name="data_private_stage_cancelled">تم إلغاء التصدير. قد يحتفظ موفّر التخزين بملف فارغ أو جزئي في الوجهة.</string>
+    <string name="data_private_stage_auth_revoked">تم إلغاء تفويض التصدير. تم تغيير جلسة المستخدم أو إبطالها أثناء التصدير. قد يبقى مستند جزئي في الوجهة.</string>
+    <string name="data_private_stage_provider_failed">فشل موفّر التخزين أثناء التصدير. قد تحتوي الوجهة على بيانات غير مكتملة أو تالفة أو غير قابلة للقراءة.</string>
+    <string name="data_private_stage_uncertain">اكتمل التصدير مع حالة عدم يقين. تعذّر التحقق من بايتات الإخراج عبر فحص ملخص إعادة القراءة. قد تبقى بايتات جزئية أو تالفة في الوجهة.</string>
+    <string name="data_private_stage_verified">تم التحقق من التصدير. كُتبت جميع بايتات الأرشيف وتم التحقق منها مقابل الالتزامات المشفرة.</string>
+
+
+    <!-- Guarded Room Reset (Stage 7G) -->
+    <string name="data_room_reset_dialog_title">إعادة ضبط مكتبة Room المحلية؟</string>
+    <string name="data_room_reset_confirm_instruction">لتأكيد هذا الإجراء المدمر، اكتب كلمة %1$s أدناه:</string>
+    <string name="data_room_reset_confirm_keyword">RESET</string>
+    <string name="data_room_reset_confirm_action">إعادة ضبط البيانات المحلية</string>
+    <string name="data_room_reset_cancel_action">إلغاء</string>
+
+    <!-- Account (Phase A authentication) -->
+    <string name="account_section_label">الحساب</string>
+    <string name="account_row_title">الحساب والمزامنة</string>
+    <string name="account_row_signed_out">لم تسجل الدخول</string>
+    <string name="account_title">الحساب</string>
+    <string name="account_mode_sign_in">تسجيل الدخول</string>
+    <string name="account_mode_register">إنشاء حساب</string>
+    <string name="account_mode_reset">إعادة تعيين كلمة المرور</string>
+    <string name="account_email_label">البريد الإلكتروني</string>
+    <string name="account_password_label">كلمة المرور</string>
+    <string name="account_action_sign_in">تسجيل الدخول</string>
+    <string name="account_action_register">إنشاء حساب</string>
+    <string name="account_action_reset">إرسال رابط إعادة التعيين</string>
+    <string name="account_action_sign_out">تسجيل الخروج</string>
+    <string name="account_google_continue">المتابعة باستخدام Google</string>
+    <string name="account_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="account_switch_to_register">ليس لديك حساب؟ أنشئ حساباً</string>
+    <string name="account_switch_to_sign_in">لديك حساب؟ سجل الدخول</string>
+    <string name="account_signed_in_as">مسجل الدخول باسم %1$s</string>
+    <string name="account_consent_recorded">تم اعتماد هذا الحساب لامتلاك المكتبة على هذا الجهاز.</string>
+    <string name="account_unavailable_title">الحسابات غير مهيأة في هذا الإصدار</string>
+    <string name="account_unavailable_body">لا يحتوي هذا الإصدار على مشروع Firebase، لذا تسجيل الدخول غير متاح. كل ما حفظته يبقى على هذا الجهاز ويعمل دون اتصال.</string>
+    <string name="account_disclosure_title">مكتبتك تبقى ملكاً لك</string>
+    <string name="account_disclosure_body">يحتوي هذا الجهاز بالفعل على مقاطع وملاحظات ونتائج ذكاء اصطناعي محفوظة. تسجيل الدخول يربطها بهذا الحساب لتستعيدها على أجهزتك الأخرى. لن يُحذف شيء، ولن يُرفع شيء قبل موافقتك.</string>
+    <string name="account_disclosure_accept">أفهم ذلك: اربط مكتبة هذا الجهاز بهذا الحساب</string>
+
+    <!-- بوابة بدء التشغيل لإصدار ROOM التجريبي المعزول -->
+    <string name="startup_sign_in_title">سجّل الدخول للمتابعة</string>
+    <string name="startup_sign_in_body">يحفظ هذا الإصدار مكتبتك في حسابك الخاص، لتتبعك إلى كل جهاز تسجّل الدخول منه.</string>
+    <string name="startup_local_data_title">هذا الجهاز يحتوي بالفعل على مكتبة</string>
+    <string name="startup_local_data_body">سجّل الدخول أو أنشئ حساباً لتحديد ما إذا كانت هذه العناصر المحفوظة تخصه. لن يُحذف شيء ولن يُرفع شيء قبل أن تختار.</string>
+    <string name="startup_consent_title">هل نربط مكتبة هذا الجهاز؟</string>
+    <string name="startup_consent_body">يحتوي هذا الجهاز على %1$d عنصر محفوظ. التأكيد يربطها بالحساب الذي استخدمته للتو. لن يُحذف شيء في كلتا الحالتين.</string>
+    <string name="startup_consent_body_plural">يحتوي هذا الجهاز على %1$d عناصر محفوظة. التأكيد يربطها بالحساب الذي استخدمته للتو. لن يُحذف شيء في كلتا الحالتين.</string>
+    <string name="startup_consent_action">اربطها بحسابي</string>
+    <string name="startup_blocked_title">لم تبدأ المزامنة</string>
+    <string name="startup_blocked_body">لم يتغيّر شيء على هذا الجهاز ولم يُنقل أي بيانات. أبلغ محرك المزامنة بالرمز %1$s.</string>
+    <string name="startup_retry">حاول مرة أخرى</string>
+    <string name="startup_not_configured_title">لا يوجد مشروع سحابي مرتبط بهذا الإصدار</string>
+    <string name="startup_not_configured_body">تم بناء هذا الإصدار دون مشروع Firebase، لذا تدفق الحسابات غير متاح. كل ما تحفظه يبقى على هذا الجهاز.</string>
+    <string name="account_notice_reset_sent">إذا كان لهذا البريد حساب، فرابط إعادة التعيين في طريقه إليك.</string>
+    <string name="account_error_email_required">أدخل بريدك الإلكتروني.</string>
+    <string name="account_error_email_invalid">أدخل بريداً إلكترونياً صالحاً.</string>
+    <string name="account_error_password_required">أدخل كلمة المرور.</string>
+    <string name="account_error_password_too_short">استخدم 8 أحرف على الأقل.</string>
+    <string name="account_error_password_too_long">استخدم 128 حرفاً كحد أقصى.</string>
+    <string name="account_error_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة.</string>
+    <string name="account_error_email_in_use">يوجد حساب بهذا البريد الإلكتروني بالفعل.</string>
+    <string name="account_error_user_not_found">لم يتم العثور على حساب لهذا البريد الإلكتروني.</string>
+    <string name="account_error_user_disabled">تم تعطيل هذا الحساب.</string>
+    <string name="account_error_too_many_requests">محاولات كثيرة جداً. حاول مرة أخرى بعد بضع دقائق.</string>
+    <string name="account_error_network_unavailable">لا يوجد اتصال. مكتبتك المحلية تعمل كما هي؛ حاول مرة أخرى عند الاتصال.</string>
+    <string name="account_error_sign_in_failed">تعذر إكمال العملية. حاول مرة أخرى.</string>
+    <string name="account_error_google_not_configured">لم يتم إعداد تسجيل الدخول عبر Google في هذا الإصدار.</string>
+    <string name="account_error_google_no_account">لم يتم العثور على حساب Google على هذا الجهاز.</string>
+    <string name="account_error_google_unavailable">تسجيل الدخول عبر Google غير متاح الآن. حاول مرة أخرى.</string>
+    <string name="account_error_google_conflict">حساب Google هذا مرتبط بحساب آخر. سجّل الدخول بالطريقة التي استخدمتها سابقًا.</string>
+
+    <!-- Phase I recovery (T12) -->
+    <string name="settings_recovery_row_title">الاسترداد</string>
+    <string name="settings_recovery_row_title_count">الاسترداد (%1$d)</string>
+    <string name="screen_recovery_title">الاسترداد</string>
+    <string name="recovery_unavailable">الاسترداد غير متاح في هذا الإصدار.</string>
+    <string name="recovery_empty">لا يوجد ما يحتاج إلى مراجعة.</string>
+    <string name="recovery_list_label">بحاجة إلى مراجعة (%1$d)</string>
+    <string name="recovery_review_section">راجع قبل حفظ نسخة جديدة</string>
+    <string name="recovery_reason_label">السبب: %1$s</string>
+    <string name="recovery_note_counts">ملاحظات حالية: %1$d · سجل محذوف: %2$d · على الجهاز فقط: %3$d</string>
+    <string name="recovery_deleted_note_history">ملاحظة محذوفة (محفوظة): %1$s</string>
+    <string name="recovery_aliases_default_explanation">حفظ نسخة جديدة يبقي الروابط الحالية مع محتواها الحالي. إذا كان الرابط مستخدماً، اختر خيار النسخة المنفصلة أدناه.</string>
+    <string name="recovery_save_as_new">حفظ كنسخة جديدة</string>
+    <string name="recovery_separate_copy">إنشاء نسخة منفصلة دون تغيير الروابط الحالية</string>
+    <string name="recovery_close_review">إغلاق المراجعة</string>
+    <string name="recovery_refresh">تحديث</string>
+    <string name="recovery_saved_pending">تم الحفظ على هذا الجهاز — بانتظار المزامنة</string>
+    <string name="recovery_synced">تمت المزامنة</string>
+    <string name="recovery_action_identity">إجراء النسخ: %1$s</string>
+    <string name="recovery_status_code">يحتاج إلى انتباه: %1$s</string>
+    <string name="recovery_reason_remote_content">المحتوى البعيد غير متاح على هذا الجهاز</string>
+    <string name="recovery_reason_unrepresentable">المحتوى البعيد يحتوي حقولاً لا يعرضها هذا الإصدار</string>
+    <string name="recovery_reason_overlay">ملاحظة على الجهاز تتعارض مع ملاحظة محذوفة</string>
+    <string name="recovery_reason_tombstone">تم حذف الأصل من السحابة</string>
+    <string name="recovery_reason_pending">التغييرات المحلية لم تُحفظ في السحابة بعد</string>
+    <string name="recovery_reason_in_flight">طلب سحابي قيد التنفيذ</string>
+    <string name="recovery_reason_terminal">رُفض آخر محاولة سحابية ويحتاج إلى مراجعة</string>
+    <string name="recovery_reason_draft">مسودة محتجزة تحتاج إلى مراجعة</string>
+    <string name="recovery_reason_orphan">السجل الأصلي لم يعد على هذا الجهاز</string>
+    <string name="details_content_language">لغة المحتوى</string>
+    <string name="details_content_language_ar">العربية</string>
+    <string name="details_content_language_en">English</string>
+    <string name="data_clear_confirm_word">مسح</string>
+    <string name="data_clear_type_prompt">اكتب %1$s للتأكيد</string>
+    <string name="data_clear_export_first">صدّر أولاً</string>
+    <string name="data_clear_remaining">لا يزال %1$d عنصر متبقياً. امسح مرة أخرى للإنهاء.</string>
+    <string name="data_clear_again">امسح مرة أخرى</string>
+</resources>

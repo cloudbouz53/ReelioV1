@@ -1,0 +1,6 @@
+Coordinate: androidx.customview:customview:1.0.0
+Artifact SHA-256: 20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2
+POM SHA-256: ce9e47b87184f5bd5e139e9becd5b26476d42d78c31bf2fdedc37acb41b9ad49
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

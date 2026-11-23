@@ -1,0 +1,7 @@
+Coordinate: androidx.activity:activity-compose:1.8.2
+Artifact SHA-256: 5a67e984f14ed2afc585aa3a23edff1c1791c80caa2bf68a0f799c1b11a39038
+POM SHA-256: 26b69d9149961c0e6eb4f7c649d617b35d75ba41e13eaad02e375d030613bb79
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+POM organization: The Android Open Source Project
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

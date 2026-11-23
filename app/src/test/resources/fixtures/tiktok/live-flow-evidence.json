@@ -1,0 +1,13 @@
+{
+  "captureDate": "2026-10-18",
+  "transport": "curl",
+  "first": {
+    "status": 200,
+    "httpMs": 1050,
+    "characters": 397050,
+    "challengePresent": false,
+    "rehydrationPresent": true
+  },
+  "outcome": "direct-rehydration-unparsed",
+  "releaseReview": "Historical measurements only; source identities, response-header dumps and response excerpts omitted in 2026-11-04 redistribution pass. Not synthetic or fresh validation."
+}

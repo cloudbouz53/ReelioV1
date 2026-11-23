@@ -1,0 +1,9 @@
+Coordinate: com.google.protobuf:protobuf-javalite:3.25.5
+Artifact SHA-256: 79a3ff51ac2a8b1be7fffa228483d64974f17f3effffd966b054d87179e45634
+POM SHA-256: 63409d85877b2d63c81634f1b2274250fe56ee3d3ef3e8a3f65c1cb4707266f2
+Declared license: BSD-3-Clause (inherited from parent com.google.protobuf:protobuf-parent:3.25.5;
+  parent POM <license><name>BSD-3-Clause</name><url>https://opensource.org/licenses/BSD-3-Clause</url>).
+Upstream license text: LICENSE.BSD-3-Clause.txt, copied verbatim from
+  https://raw.githubusercontent.com/protocolbuffers/protobuf/v3.25.5/LICENSE
+  SHA-256 6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d
+  Copyright 2008 Google Inc.  All rights reserved.

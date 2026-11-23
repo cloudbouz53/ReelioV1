@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Processing Screen -->
+    <string name="processing_parity_screen_processing">المعالجة</string>
+    <string name="processing_parity_cancelling">جارٍ الإلغاء…</string>
+    <string name="processing_parity_heading">تحويل هذا الفيديو إلى معرفة</string>
+    <string name="processing_parity_description">أبقِ Reelio مفتوحاً أثناء تنظيم المحتوى.</string>
+    <string name="processing_parity_preparing_title">تجهيز الفيديو</string>
+    <string name="processing_parity_preparing_subtitle">إعداد المحتوى</string>
+    <string name="processing_parity_understanding_title">فهم المحتوى</string>
+    <string name="processing_parity_understanding_subtitle">اكتشاف الأفكار المفيدة والمعنى</string>
+    <string name="processing_parity_organizing_title">تنظيم المعلومات</string>
+    <string name="processing_parity_organizing_subtitle">إنشاء بنية لمكتبتك</string>
+    <string name="processing_parity_progress_callout">يعرض Reelio مراحل التقدم المهمة فقط. تبقى تفاصيل المعالجة التقنية خارج الواجهة.</string>
+
+    <!-- Choose Category Screen -->
+    <string name="processing_parity_screen_choose_category">اختيار فئة</string>
+    <string name="processing_parity_choose_category_heading">أين يجب حفظ هذا المقطع؟</string>
+    <string name="processing_parity_choose_category_description">اختر إحدى فئات مكتبتك أو أنشئ فئة جديدة لهذا المقطع.</string>
+    <string name="processing_parity_ready_to_save">جاهز للحفظ</string>
+    <string name="processing_parity_your_categories">فئاتك</string>
+    <string name="processing_parity_move_category_later">يمكنك نقل المقطع إلى فئة مختلفة لاحقاً من المكتبة.</string>
+    <string name="processing_parity_save_to_category">حفظ في الفئة</string>
+    <string name="processing_parity_skip_save_unfiled">تخطي (حفظ في غير المصنف)</string>
+    <string name="processing_parity_create_category_for_reel_description">أضف فئة جديدة إلى مكتبتك.</string>
+    <string name="processing_parity_enter_category_name">أدخل اسم الفئة.</string>
+    <string name="processing_parity_create">إنشاء</string>
+    <string name="processing_parity_categories_load_failed">فشل تحميل الفئات.</string>
+    <string name="processing_parity_category_create_failed">فشل إنشاء الفئة.</string>
+    <string name="processing_parity_retry_categories">إعادة المحاولة</string>
+    <string name="processing_parity_reel_load_failed">تعذر تحميل تفاصيل الفيديو.</string>
+
+    <!-- Processing Success Screen -->
+    <string name="processing_parity_done">تم</string>
+    <string name="processing_parity_success_description">فهم Reelio الفيديو ونظّم معلوماته المفيدة.</string>
+    <string name="processing_parity_saved_label">محفوظ</string>
+    <string name="processing_parity_extracted_count">تم استخراج %1$d</string>
+    <string name="processing_parity_indexing_language_title">لغة الفهرسة</string>
+    <string name="processing_parity_ready_for_search">جاهز للبحث</string>
+
+    <!-- Processing Failure Screen -->
+    <string name="processing_parity_back_to_home">العودة إلى الرئيسية</string>
+    <string name="processing_parity_screen_processing_failure">تعذرت معالجة الفيديو</string>
+    <string name="processing_parity_failure_heading">لم نتمكن من إكمال هذا الفيديو</string>
+    <string name="processing_parity_failure_description">قد يكون الرابط غير متاح أو خاصاً أو غير مدعوم مؤقتاً. لم تتغير مكتبتك.</string>
+    <string name="processing_parity_what_you_can_try">ما يمكنك تجربته</string>
+    <string name="processing_parity_failure_help">تحقق من أن الفيديو متاح للجميع، ثم حاول مجدداً. يمكنك أيضاً استخدام رابط مختلف.</string>
+    <string name="processing_parity_failure_help_credential">افتح الإعدادات ثم الأمان والاعتمادات، واحفظ مفتاح OpenRouter. هذا الفيديو يحتاجه للنسخ والتفريغ والتلخيص.</string>
+    <string name="processing_parity_failure_help_credential_rejected">تحقق من مفتاح OpenRouter في الإعدادات ثم الأمان والاعتمادات. قد يكون ملغى أو نفدت رصيده.</string>
+    <string name="processing_parity_failure_help_network">تحقق من اتصالك ثم حاول مجدداً. لم يتم حفظ أي شيء.</string>
+    <string name="processing_parity_failure_help_database">تعذر وصول Reelio إلى التخزين. حاول مجدداً بعد قليل.</string>
+    <string name="processing_parity_failure_help_media">تعذر تنزيل هذا الرابط. جرّب رابطاً آخر أو نسخة عامة من الفيديو.</string>
+    <string name="processing_parity_try_again">حاول مجدداً</string>
+    <string name="processing_parity_use_another_link">استخدم رابطاً آخر</string>
+    <string name="processing_parity_failure_server_unavailable">تعذر الوصول إلى الخادم. تحقق من اتصالك وحاول مجدداً.</string>
+    <string name="processing_parity_failure_database_unavailable">قاعدة البيانات غير متاحة حالياً. يرجى المحاولة لاحقاً.</string>
+    <string name="processing_parity_failure_media_unavailable">فشل استخراج الوسائط من رابط الفيديو هذا.</string>
+    <string name="processing_parity_failure_persistence">فشل حفظ الفيديو المعالج في المكتبة.</string>
+    <string name="processing_parity_failure_validation">تعذر التحقق من رابط الفيديو أو أنه غير مدعوم.</string>
+
+    <!-- Video Details Screen -->
+    <string name="processing_parity_video_details">تفاصيل الفيديو</string>
+    <string name="processing_parity_details_loading">جارٍ تحميل التفاصيل…</string>
+    <string name="processing_parity_reload_details">إعادة تحميل التفاصيل</string>
+    <string name="processing_parity_share">مشاركة</string>
+    <string name="processing_parity_copy_link">نسخ الرابط</string>
+    <string name="processing_parity_share_reel">مشاركة المقطع</string>
+    <string name="processing_parity_video">فيديو</string>
+    <string name="processing_parity_play_video">تشغيل الفيديو</string>
+    <string name="processing_parity_explanation">الشرح</string>
+    <string name="processing_parity_summary">الملخص</string>
+    <string name="processing_parity_key_points">النقاط الرئيسية</string>
+    <string name="processing_parity_classification">التصنيف</string>
+    <string name="processing_parity_category">الفئة</string>
+    <string name="processing_parity_subcategory">الفئة الفرعية</string>
+    <string name="processing_parity_tags">الوسوم</string>
+    <string name="processing_parity_transcript">النص المنطوق</string>
+    <string name="processing_parity_notification_link_copied">تم نسخ الرابط</string>
+    <string name="processing_parity_notification_link_unavailable">الرابط الأصلي غير متاح</string>
+    <string name="processing_parity_clipboard_reelio_link">رابط Reelio</string>
+    <string name="processing_step_extracting">استخراج الفيديو</string>
+    <string name="processing_step_downloading">تنزيل الوسائط وتجهيزها</string>
+    <string name="processing_step_transcribing">تفريغ الكلام نصيًا</string>
+    <string name="processing_step_generating">إنشاء النتائج بالعربية والإنجليزية</string>
+    <string name="processing_step_saving">الحفظ في مكتبتك</string>
+</resources>

@@ -1,0 +1,338 @@
+rules_version = '2';
+
+// Reelio production data path: the Android client writes directly to Firestore, so these rules ARE
+// the server-side authority. They enforce the same protocol the client enforces in
+// MutationProtocol.kt: exact document shape, monotonic revisions, tombstones instead of deletes,
+// replay-safe receipts, and per-owner isolation.
+//
+// Deliberate limitation: Firestore Rules cannot run queries, so "a category must have no live
+// membership before it is tombstoned" cannot be enforced here. The client enforces it before the
+// write and readers never treat a membership whose category is tombstoned as live.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function owns(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function keysAre(map, keys) {
+      return map.keys().hasOnly(keys) && map.keys().hasAll(keys);
+    }
+
+    function validId(value) {
+      return value is string && value.matches('^[A-Za-z0-9_-]{1,128}$');
+    }
+
+    function boundedText(value, max) {
+      return value is string && value.size() > 0 && value.size() <= max;
+    }
+
+    // Path literals must be written inline: the rules '/' operator cannot concatenate a path value
+    // returned from a function (it is parsed as numeric division).
+    function liveReel(uid, reelId) {
+      return exists(/databases/$(database)/documents/users/$(uid)/reels/$(reelId))
+        && get(/databases/$(database)/documents/users/$(uid)/reels/$(reelId)).data.deleted == false;
+    }
+
+    // A canonical production reel is published whole under `knowledge/{reelId}` and may have no
+    // `reels` metadata document at all, so a membership must accept either owner record. When a
+    // metadata document exists it is authoritative: a tombstoned reel is never resurrected by a
+    // knowledge document that has not been tombstoned yet. No cross-owner read is possible: both
+    // paths are rooted at the request's own uid and the collections already require owns(uid).
+    function liveMembershipReel(uid, reelId) {
+      let metadata = /databases/$(database)/documents/users/$(uid)/reels/$(reelId);
+      let canonical = /databases/$(database)/documents/users/$(uid)/knowledge/$(reelId);
+      return (exists(metadata) && get(metadata).data.deleted == false)
+        || (!exists(metadata) && exists(canonical) && get(canonical).data.deleted == false);
+    }
+
+    function liveCategory(uid, categoryId) {
+      return categoryId == null
+        || (exists(/databases/$(database)/documents/users/$(uid)/categories/$(categoryId))
+            && get(/databases/$(database)/documents/users/$(uid)/categories/$(categoryId)).data.deleted == false);
+    }
+
+    function validPayload(kind, payload, entityId) {
+      return kind == 'knowledge'
+        ? validKnowledgePayload(payload)
+        : kind == 'categories'
+        ? keysAre(payload, ['name']) && boundedText(payload.name, 256)
+        : kind == 'reels'
+          ? keysAre(payload, ['title', 'originalUrl', 'platform'])
+            && boundedText(payload.title, 1024)
+            && payload.platform in ['instagram', 'facebook', 'tiktok', 'youtube', 'other']
+            && payload.originalUrl.size() <= 2048
+            // Fail closed on credential-bearing/signed query URLs.
+            && payload.originalUrl.matches('^https://[^/?#\\s]+(/[^?#\\s]*)?$')
+          : kind == 'notes'
+            ? keysAre(payload, ['reelId']) && validId(payload.reelId)
+            : kind == 'memberships'
+              ? keysAre(payload, ['reelId', 'categoryId'])
+                && validId(payload.reelId)
+                // A membership document is keyed by its reel: one category per reel.
+                && payload.reelId == entityId
+              : false;
+    }
+
+    function validReferences(uid, kind, payload) {
+      // 'knowledge' is deliberately NOT gated on a live parent reel. Its document is keyed by the
+      // reel id, and the outbox can legitimately deliver it before the metadata document on a retry
+      // or a fresh-device pull. Gating it would turn an ordering artefact into a permanent rejection
+      // and lose the user's AI content. Readers ignore a knowledge document whose reel is tombstoned,
+      // and reconciliation never resurrects the parent, so an orphan is inert rather than visible.
+      return kind == 'notes'
+        ? liveReel(uid, payload.reelId)
+        : kind == 'memberships'
+          ? liveMembershipReel(uid, payload.reelId) && liveCategory(uid, payload.categoryId)
+          : true;
+    }
+
+    // ---- Knowledge tier ------------------------------------------------------------------------
+    // One document per reel carrying the complete record. Content is either an inline string within
+    // the client's 8 KiB budget or an R2 overflow reference; both are checked exactly.
+
+    // u/<owner scope>/<kind>/<id>[.ext] — no scheme, no query, no traversal, no foreign bucket.
+    function validObjectKey(value) {
+      return value is string
+        && value.matches('^u/[0-9a-f]{32}/(video|audio|image|pdf|transcript|content)/[A-Za-z0-9_-]{1,64}(\\.[a-z0-9]{1,5})?$');
+    }
+
+    function validOverflow(v) {
+      return v is map
+        && keysAre(v, ['objectKey', 'mime', 'sizeBytes', 'sha256'])
+        && validObjectKey(v.objectKey)
+        && v.mime is string && v.mime.matches('^[a-z0-9]+/[a-z0-9.+\\-]{1,64}$')
+        && v.sizeBytes is int && v.sizeBytes >= 0 && v.sizeBytes <= 268435456
+        && v.sha256 is string && v.sha256.matches('^[0-9a-f]{64}$');
+    }
+
+    function validContent(v) {
+      return (v is string && v.size() > 0 && v.size() <= 8192) || validOverflow(v);
+    }
+
+    function validLocalized(v) {
+      return v is map && v.size() > 0 && v.keys().hasOnly(['ar', 'en'])
+        && (!('ar' in v) || validContent(v.ar))
+        && (!('en' in v) || validContent(v.en));
+    }
+
+    // PLATFORM LIMIT, stated plainly: Firestore Rules cannot iterate a list (there is no filter/map
+    // over list elements), so element internals of keyPoints/actionItems/media/notes are NOT checked
+    // here. They are validated by the client (KnowledgeSyncPolicy) and, for anything security
+    // relevant, by the Cloudflare Worker. That is safe because no list element grants authority:
+    // an object key that should not be readable is refused by the Worker regardless of what this
+    // document says. What rules DO enforce is the skeleton: bounded counts, exact key sets and every
+    // scalar field, which is what bounds document size and cost.
+
+    function validListBound(v, max) {
+      return v is list && v.size() <= max;
+    }
+
+    function validTags(v) {
+      // Uniqueness is enforceable (set semantics) and matters: duplicates would differ on every
+      // round-trip and manufacture false conflicts. Per-tag length is not enforceable here.
+      return v is list && v.size() <= 100 && v.toSet().size() == v.size();
+    }
+
+    function validProcessing(v) {
+      return v is map
+        && v.keys().hasOnly(['status', 'version', 'stage', 'failureCode', 'startedAt', 'completedAt', 'models'])
+        && v.keys().hasAll(['status', 'version'])
+        && v.status in ['PENDING', 'PROCESSING', 'COMPLETED', 'FAILED']
+        && v.version is int && v.version >= 1
+        && (!('stage' in v) || (v.stage is string && v.stage.size() <= 64))
+        && (!('failureCode' in v) || (v.failureCode is string && v.failureCode.size() <= 64))
+        && (!('startedAt' in v) || (v.startedAt is string && v.startedAt.size() <= 40))
+        && (!('completedAt' in v) || (v.completedAt is string && v.completedAt.size() <= 40))
+        && (!('models' in v) || (v.models is map && v.models.keys().hasOnly(['ar', 'en']) && validModelNames(v.models)));
+    }
+
+    function validModelNames(v) {
+      return (!('ar' in v) || (v.ar is string && v.ar.size() > 0 && v.ar.size() <= 64))
+        && (!('en' in v) || (v.en is string && v.en.size() > 0 && v.en.size() <= 64));
+    }
+
+    // Source metadata travels with the record so a second device restores more than a bare title.
+    // Every value is bounded; the object is optional and, when present, must not be empty.
+    function validSource(s) {
+      return s.keys().hasOnly(['description', 'creator', 'creatorId', 'durationMs', 'publishedAt'])
+        && s.keys().size() > 0
+        && (!('description' in s) || boundedText(s.description, 4096))
+        && (!('creator' in s) || boundedText(s.creator, 256))
+        && (!('creatorId' in s) || boundedText(s.creatorId, 128))
+        && (!('publishedAt' in s) || boundedText(s.publishedAt, 40))
+        && (!('durationMs' in s) || (s.durationMs is int && s.durationMs >= 0 && s.durationMs <= 604800000));
+    }
+
+    // Related links: structure and bounds only. Element contents are validated by the reader, which drops bad
+    // elements, so rules cannot reject a whole reel for one bad link. Present only at schema 4.
+    function validLinks(l) {
+      return l is map && l.keys().hasOnly(['detection', 'items']) && l.keys().hasAll(['detection', 'items'])
+        && l.detection in ['DONE', 'NOT_RUN']
+        && l.items is list && l.items.size() <= 20;
+    }
+
+    // A knowledge document is the same envelope as every other collection, with the knowledge policy.
+    function validKnowledgePayload(p) {
+      return p.keys().hasOnly(['schemaVersion', 'title', 'originalUrl', 'platform', 'createdAtMs',
+                               'processing', 'summary', 'explanation', 'keyPoints', 'actionItems',
+                               'tags', 'media', 'transcript', 'notes', 'source', 'links'])
+        && p.keys().hasAll(['schemaVersion', 'title', 'originalUrl', 'platform', 'createdAtMs'])
+        // Phase I minimum-client rollout control: the whole-document knowledge writer must be
+        // schema 3. A schema-2 writer predates the completeness and note-absence contract and can
+        // silently omit fields a richer document holds; rules cannot inspect the installed binary,
+        // but they can refuse the version such a writer stamps. Existing schema-2 documents remain
+        // readable and tombstonable; only live writes are gated. A future schema must be added here
+        // deliberately (fail closed), never accepted by an open-ended range.
+        // Schema 4 adds `links` (and requires it); a schema-3 build holds on 4 instead of rewriting it away.
+        && p.schemaVersion is int
+        && ((p.schemaVersion == 3 && !('links' in p)) || (p.schemaVersion == 4 && validLinks(p.links)))
+        && (!('source' in p) || validSource(p.source))
+        && p.title is string && p.title.size() > 0 && p.title.size() <= 1024
+        && p.platform in ['instagram', 'facebook', 'tiktok', 'youtube', 'other']
+        // Credential-bearing URLs fail closed: no signed query, no userinfo fragment.
+        && p.originalUrl is string && p.originalUrl.size() <= 2048
+        && p.originalUrl.matches('^https://[^?#@]+$')
+        && p.createdAtMs is int && p.createdAtMs >= 0
+        && (!('processing' in p) || validProcessing(p.processing))
+        && (!('summary' in p) || validLocalized(p.summary))
+        && (!('explanation' in p) || validLocalized(p.explanation))
+        && (!('keyPoints' in p) || validListBound(p.keyPoints, 50))
+        && (!('actionItems' in p) || validListBound(p.actionItems, 50))
+        && (!('tags' in p) || validTags(p.tags))
+        && (!('media' in p) || validListBound(p.media, 16))
+        && (!('transcript' in p) || validContent(p.transcript))
+        && (!('notes' in p) || validListBound(p.notes, 200));
+    }
+
+    function validEnvelope(request) {
+      return keysAre(request, ['operationId', 'schemaVersion', 'entityType', 'entityId', 'kind', 'baseRevision', 'payload'])
+        && validId(request.operationId)
+        && validId(request.entityId)
+        && request.schemaVersion == 1
+        && request.entityType in ['reels', 'categories', 'notes', 'memberships', 'knowledge']
+        && request.kind in ['CREATE', 'UPDATE', 'DELETE']
+        && request.baseRevision is int
+        && request.baseRevision >= 0;
+    }
+
+    // Phase I T2 historical-writer exclusion. A knowledge document is a whole-document replacement,
+    // so a writer that does not understand every field can silently omit it. The payload schema-3
+    // gate cannot tell such a binary apart from the reviewed candidate. The reviewed transport
+    // therefore stamps a separate top-level `writeProtocol` marker on every knowledge live write and
+    // tombstone; this is a *binary exclusion*, not attestation against an owner forging the field.
+    // Metadata entities keep their exact six-field shape, and documents written before the marker
+    // remain readable (reads are owner-gated only); a legacy document can still be tombstoned, and
+    // that tombstone must carry the marker like any other knowledge live write.
+    function entityKeys(kind) {
+      return kind == 'knowledge'
+        ? ['id', 'uid', 'schemaVersion', 'revision', 'deleted', 'payload', 'writeProtocol']
+        : ['id', 'uid', 'schemaVersion', 'revision', 'deleted', 'payload'];
+    }
+
+    function validEntity(uid, kind, entityId) {
+      let next = request.resource.data;
+      return keysAre(next, entityKeys(kind))
+        && next.id == entityId
+        && next.uid == uid
+        && next.schemaVersion == 1
+        && next.revision is int
+        && next.revision >= 1
+        && next.deleted is bool
+        && (kind != 'knowledge' || (next.writeProtocol is int && next.writeProtocol == 2));
+    }
+
+    // A document is born at revision 1, live, with a valid payload and resolvable references.
+    function validCreate(uid, kind, entityId) {
+      let next = request.resource.data;
+      return next.revision == 1
+        && next.deleted == false
+        && validPayload(kind, next.payload, entityId)
+        && validReferences(uid, kind, next.payload);
+    }
+
+    // Updates are forward-only by exactly one revision. A tombstone clears the payload and is final;
+    // a live edit keeps references resolvable.
+    function validUpdate(uid, kind, entityId) {
+      let next = request.resource.data;
+      let before = resource.data;
+      let advanced = next.revision == before.revision + 1;
+      let tombstoning = next.deleted == true
+        && before.deleted == false
+        && next.payload.keys().size() == 0;
+      let editing = next.deleted == false
+        && before.deleted == false
+        && validPayload(kind, next.payload, entityId)
+        && validReferences(uid, kind, next.payload);
+      return advanced && (tombstoning || editing);
+    }
+
+    match /users/{uid}/reels/{entityId} {
+      allow read: if owns(uid);
+      allow create: if owns(uid) && validEntity(uid, 'reels', entityId) && validCreate(uid, 'reels', entityId);
+      allow update: if owns(uid) && validEntity(uid, 'reels', entityId) && validUpdate(uid, 'reels', entityId);
+      allow delete: if false;
+    }
+    match /users/{uid}/categories/{entityId} {
+      allow read: if owns(uid);
+      allow create: if owns(uid) && validEntity(uid, 'categories', entityId) && validCreate(uid, 'categories', entityId);
+      allow update: if owns(uid) && validEntity(uid, 'categories', entityId) && validUpdate(uid, 'categories', entityId);
+      allow delete: if false;
+    }
+    match /users/{uid}/notes/{entityId} {
+      allow read: if owns(uid);
+      allow create: if owns(uid) && validEntity(uid, 'notes', entityId) && validCreate(uid, 'notes', entityId);
+      allow update: if owns(uid) && validEntity(uid, 'notes', entityId) && validUpdate(uid, 'notes', entityId);
+      allow delete: if false;
+    }
+    match /users/{uid}/memberships/{entityId} {
+      allow read: if owns(uid);
+      allow create: if owns(uid) && validEntity(uid, 'memberships', entityId) && validCreate(uid, 'memberships', entityId);
+      allow update: if owns(uid) && validEntity(uid, 'memberships', entityId) && validUpdate(uid, 'memberships', entityId);
+      allow delete: if false;
+    }
+    match /users/{uid}/knowledge/{entityId} {
+      allow read: if owns(uid);
+      allow create: if owns(uid) && validEntity(uid, 'knowledge', entityId) && validCreate(uid, 'knowledge', entityId);
+      allow update: if owns(uid) && validEntity(uid, 'knowledge', entityId) && validUpdate(uid, 'knowledge', entityId);
+      allow delete: if false;
+    }
+
+    // Receipts are the idempotency key and the durable evidence of a decision: create-only and
+    // immutable. An ACCEPTED receipt must correspond to a document at exactly baseRevision + 1, so a
+    // client cannot claim acceptance without having committed the write.
+    match /users/{uid}/receipts/{operationId} {
+      allow read: if owns(uid);
+      allow create: if owns(uid)
+        && validId(operationId)
+        && keysAre(request.resource.data, ['schemaVersion', 'request', 'status', 'result'])
+        && request.resource.data.schemaVersion == 1
+        && request.resource.data.status in ['ACCEPTED', 'CONFLICT']
+        && validEnvelope(request.resource.data.request)
+        && request.resource.data.request.operationId == operationId
+        && (
+          request.resource.data.status == 'CONFLICT'
+          || (
+            // The document this receipt attests is written by the *same atomic commit* as the receipt
+            // (FirestoreSyncTransport sets both inside one transaction), and plain `get()` only sees
+            // the state before that commit. Dereferencing a document that the same commit creates
+            // threw a null-value evaluation error and denied the whole commit, so every first write
+            // was impossible. `getAfter` is the primitive built for this: it reads the document as it
+            // stands after the pending commit, so the two halves are compared in one state. The
+            // invariant is unchanged: acceptance still requires the document to end at baseRevision+1.
+            getAfter(
+              /databases/$(database)/documents/users/$(uid)
+                /$(request.resource.data.request.entityType)
+                /$(request.resource.data.request.entityId)
+            ).data.revision == request.resource.data.request.baseRevision + 1
+          )
+        );
+      allow update, delete: if false;
+    }
+
+    // Everything else — including the legacy Redis/FastAPI surface — is closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

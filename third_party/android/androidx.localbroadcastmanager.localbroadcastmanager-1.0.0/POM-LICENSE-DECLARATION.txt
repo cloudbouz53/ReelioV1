@@ -1,0 +1,6 @@
+Coordinate: androidx.localbroadcastmanager:localbroadcastmanager:1.0.0
+Artifact SHA-256: e71c328ceef5c4a7d76f2d86df1b65d65fe2acf868b1a4efd84a3f34336186d8
+POM SHA-256: a000041f5a1f79283c5175e1bb60cf3683780f401c6a9d34fbe9751253fa6ff9
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

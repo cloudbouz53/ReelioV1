@@ -1,0 +1,251 @@
+{
+  "captureDate": "2026-10-18",
+  "successfulInvocations": 3,
+  "preflightInitializationFailures": 1,
+  "preflightNetworkRequests": 0,
+  "offlineTestsPassed": 18,
+  "reportedProbesFrom": "credential-free TiktokLiveTest stdout; metrics from LiveTestSupport",
+  "runs": [
+    {
+      "invocation": 1,
+      "phase": "cold",
+      "metrics": {
+        "platform": "TIKTOK",
+        "run": "cold",
+        "timestamp": 1792338269164,
+        "success": true,
+        "requestCount": 4,
+        "redirectCount": 0,
+        "extractionMs": 4609,
+        "parseMs": 38,
+        "challengeMs": 0,
+        "jsMs": 0,
+        "streamCount": 3,
+        "validationMs": 1056,
+        "validationOk": true,
+        "kind": "PROGRESSIVE",
+        "contentType": "video/mp4",
+        "validationStatus": 206,
+        "extras": {
+          "client": "web",
+          "challengePresent": "false",
+          "powIterations": "0",
+          "httpMs": "4491",
+          "payloadSource": "universal-rehydration",
+          "targetMatched": "true",
+          "cookieBoundValidation": "passed",
+          "noCookieStatus": "403"
+        }
+      },
+      "reportedProbe": {
+        "kind": "PROGRESSIVE",
+        "status": 206,
+        "bytesRead": 1024,
+        "contentType": "video/mp4",
+        "durationMs": 1126,
+        "redirectCount": 0
+      }
+    },
+    {
+      "invocation": 1,
+      "phase": "warm",
+      "metrics": {
+        "platform": "TIKTOK",
+        "run": "warm",
+        "timestamp": 1792338275494,
+        "success": true,
+        "requestCount": 4,
+        "redirectCount": 0,
+        "extractionMs": 5261,
+        "parseMs": 16,
+        "challengeMs": 0,
+        "jsMs": 0,
+        "streamCount": 3,
+        "validationMs": 1059,
+        "validationOk": true,
+        "kind": "PROGRESSIVE",
+        "contentType": "video/mp4",
+        "validationStatus": 206,
+        "extras": {
+          "client": "web",
+          "challengePresent": "false",
+          "powIterations": "0",
+          "httpMs": "4163",
+          "payloadSource": "universal-rehydration",
+          "targetMatched": "true",
+          "cookieBoundValidation": "passed",
+          "noCookieStatus": "403"
+        }
+      },
+      "reportedProbe": {
+        "kind": "PROGRESSIVE",
+        "status": 206,
+        "bytesRead": 1024,
+        "contentType": "video/mp4",
+        "durationMs": 994,
+        "redirectCount": 0
+      }
+    },
+    {
+      "invocation": 2,
+      "phase": "cold",
+      "metrics": {
+        "platform": "TIKTOK",
+        "run": "cold",
+        "timestamp": 1792338302227,
+        "success": true,
+        "requestCount": 4,
+        "redirectCount": 0,
+        "extractionMs": 4450,
+        "parseMs": 38,
+        "challengeMs": 0,
+        "jsMs": 0,
+        "streamCount": 3,
+        "validationMs": 1136,
+        "validationOk": true,
+        "kind": "PROGRESSIVE",
+        "contentType": "video/mp4",
+        "validationStatus": 206,
+        "extras": {
+          "client": "web",
+          "challengePresent": "false",
+          "powIterations": "0",
+          "httpMs": "3301",
+          "payloadSource": "universal-rehydration",
+          "targetMatched": "true",
+          "cookieBoundValidation": "passed",
+          "noCookieStatus": "403"
+        }
+      },
+      "reportedProbe": {
+        "kind": "PROGRESSIVE",
+        "status": 206,
+        "bytesRead": 1024,
+        "contentType": "video/mp4",
+        "durationMs": 996,
+        "redirectCount": 0
+      }
+    },
+    {
+      "invocation": 2,
+      "phase": "warm",
+      "metrics": {
+        "platform": "TIKTOK",
+        "run": "warm",
+        "timestamp": 1792338308524,
+        "success": true,
+        "requestCount": 4,
+        "redirectCount": 0,
+        "extractionMs": 5167,
+        "parseMs": 13,
+        "challengeMs": 0,
+        "jsMs": 0,
+        "streamCount": 3,
+        "validationMs": 1117,
+        "validationOk": true,
+        "kind": "PROGRESSIVE",
+        "contentType": "video/mp4",
+        "validationStatus": 206,
+        "extras": {
+          "client": "web",
+          "challengePresent": "false",
+          "powIterations": "0",
+          "httpMs": "4069",
+          "payloadSource": "universal-rehydration",
+          "targetMatched": "true",
+          "cookieBoundValidation": "passed",
+          "noCookieStatus": "403"
+        }
+      },
+      "reportedProbe": {
+        "kind": "PROGRESSIVE",
+        "status": 206,
+        "bytesRead": 1024,
+        "contentType": "video/mp4",
+        "durationMs": 1041,
+        "redirectCount": 0
+      }
+    },
+    {
+      "invocation": 3,
+      "phase": "cold",
+      "metrics": {
+        "platform": "TIKTOK",
+        "run": "cold",
+        "timestamp": 1792338342243,
+        "success": true,
+        "requestCount": 4,
+        "redirectCount": 0,
+        "extractionMs": 4496,
+        "parseMs": 38,
+        "challengeMs": 0,
+        "jsMs": 0,
+        "streamCount": 3,
+        "validationMs": 1049,
+        "validationOk": true,
+        "kind": "PROGRESSIVE",
+        "contentType": "video/mp4",
+        "validationStatus": 206,
+        "extras": {
+          "client": "web",
+          "challengePresent": "false",
+          "powIterations": "0",
+          "httpMs": "3357",
+          "payloadSource": "universal-rehydration",
+          "targetMatched": "true",
+          "cookieBoundValidation": "passed",
+          "noCookieStatus": "403"
+        }
+      },
+      "reportedProbe": {
+        "kind": "PROGRESSIVE",
+        "status": 206,
+        "bytesRead": 1024,
+        "contentType": "video/mp4",
+        "durationMs": 1060,
+        "redirectCount": 0
+      }
+    },
+    {
+      "invocation": 3,
+      "phase": "warm",
+      "metrics": {
+        "platform": "TIKTOK",
+        "run": "warm",
+        "timestamp": 1792338348568,
+        "success": true,
+        "requestCount": 4,
+        "redirectCount": 0,
+        "extractionMs": 5248,
+        "parseMs": 19,
+        "challengeMs": 0,
+        "jsMs": 0,
+        "streamCount": 3,
+        "validationMs": 1064,
+        "validationOk": true,
+        "kind": "PROGRESSIVE",
+        "contentType": "video/mp4",
+        "validationStatus": 206,
+        "extras": {
+          "client": "web",
+          "challengePresent": "false",
+          "powIterations": "0",
+          "httpMs": "4140",
+          "payloadSource": "universal-rehydration",
+          "targetMatched": "true",
+          "cookieBoundValidation": "passed",
+          "noCookieStatus": "403"
+        }
+      },
+      "reportedProbe": {
+        "kind": "PROGRESSIVE",
+        "status": 206,
+        "bytesRead": 1024,
+        "contentType": "video/mp4",
+        "durationMs": 1030,
+        "redirectCount": 0
+      }
+    }
+  ],
+  "releaseReview": "Historical measurements only; source identities, response-header dumps and response excerpts omitted in 2026-11-04 redistribution pass. Not synthetic or fresh validation."
+}

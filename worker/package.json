@@ -1,0 +1,25 @@
+{
+  "name": "reelio-r2-worker",
+  "private": true,
+  "type": "module",
+  "description": "Authenticated Cloudflare R2 object service for ReelioV1. Verifies Firebase ID tokens; never mints presigned URLs.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "test:acceptance": "node --test --test-concurrency=1 test/acceptance/worker-e2e.spec.mjs",
+    "serve:acceptance": "node test/acceptance/serve.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.114.0"
+  },
+  "overrides": {
+    "miniflare": {
+      "sharp": "0.35.5",
+      "undici": "7.30.1"
+    }
+  }
+}

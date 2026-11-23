@@ -1,0 +1,6 @@
+Coordinate: io.grpc:grpc-context:1.62.2
+Artifact SHA-256: 9959747df6a753119e1c1a3dff01aa766d2455f5e4860acaa305359e1d533a05
+POM SHA-256: ff8013aca18b798fa8699b6a57f69e14f4db00a69098b1e61de5a0cb54238c97
+Declared license(s):
+  - Apache 2.0 (https://opensource.org/licenses/Apache-2.0)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

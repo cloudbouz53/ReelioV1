@@ -1,0 +1,7 @@
+Coordinate: androidx.credentials:credentials-play-services-auth:1.2.0-rc01
+Artifact SHA-256: 5830a641384e9796415b30f34dc250782d7808101cf692363460d93939a020c9
+POM SHA-256: edc6c18c891ed604bd4bc93783d3e547d4bf97c1625b9adb083ac7f085238219
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+POM organization: The Android Open Source Project
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

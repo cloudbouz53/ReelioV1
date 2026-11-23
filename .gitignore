@@ -1,0 +1,115 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Local environment files
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+
+# Private release inputs and generated artifacts
+# Local production target (Firebase client identifiers + Worker/bucket coordinates). Presence is
+# required for an activated build; the file itself must never be committed or shared.
+/firebase/production-target.json
+# Trusted-identity trust anchor for the production/staging gates (owner decision A). Mandatory for
+# trusted builds, fail-closed when absent; never committed, exported or published.
+/identity/
+**/build/
+node_modules/
+*.apk
+*.aab
+*.jks
+*.keystore
+key.properties
+credentials*.json
+*.log
+*.tmp
+*.sqlite
+*.sqlite3
+*.db
+*.rdb
+*.aof
+appendonlydir/
+backups/
+exports/
+
+# Operator identities, local tooling and private validation evidence
+**/.fastapicloud/
+**/.pytest_cache/
+.idea/
+.kotlin/
+*.pem
+*.p12
+*.pfx
+*.key
+*.hprof
+*.dump
+*.sql
+*.sql.gz
+*.rdb.*
+*.aof.*
+*.bak
+*.backup
+cookies.txt
+cookies.json
+*cookie*.txt
+service-account*.json
+# Historical screenshots and reports may contain personal library data.
+/acceptance_*.png
+/docs/*validation*/
+/docs/thumbnail-persistence/
+/docs/data-management/
+/docs/persistence-offline-audit.md
+# Private archives and workstation-only configuration
+*.zip
+*.tar
+*.tar.gz
+.envrc
+*.local
+*.secrets.*
+private/
+secrets/
+# Machine-local skill provenance contains workstation paths.
+/skills-lock.json
+
+# Local agent/IDE tooling state (never part of the public tree)
+.claude/
+.agents/
+.superpowers/
+.ck/
+.agentty/
+.context-engine*
+
+# Local retrieval/index tooling state
+.context-engine-*
+.ck/
+.memories/
+
+# Local Firebase/Google config and emulator state (never commit credentials)
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.firebase/
+emulator-data/
+*.hprof
+
+# Device screenshots may contain personal library data
+/acceptance_*.png

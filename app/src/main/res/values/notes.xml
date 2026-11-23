@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notes_title">NOTES</string>
+    <string name="notes_add">Add Note</string>
+    <string name="notes_edit">Edit Note</string>
+    <string name="notes_delete">Delete Note</string>
+    <string name="notes_copy">Copy Note</string>
+    <string name="notes_save">Save</string>
+    <string name="notes_saving">Saving…</string>
+    <string name="notes_placeholder">Write your note…</string>
+    <string name="notes_empty">No notes yet. Add one to remember what matters in this Reel.</string>
+    <string name="notes_delete_title">Delete this note?</string>
+    <string name="notes_delete_confirmation">This note will be permanently removed from your library. This cannot be undone.</string>
+    <string name="notes_error">Your note was not saved. %1$s</string>
+    <string name="notes_copied">Copied to clipboard</string>
+</resources>

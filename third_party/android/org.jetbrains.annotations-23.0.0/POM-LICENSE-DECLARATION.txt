@@ -1,0 +1,6 @@
+Coordinate: org.jetbrains:annotations:23.0.0
+Artifact SHA-256: 7b0f19724082cbfcbc66e5abea2b9bc92cf08a1ea11e191933ed43801eb3cd05
+POM SHA-256: c9490f655132328df2cfbcfdf743f53fc3916d6c1d10437175a6ca6e3a67771c
+Declared license(s):
+  - The Apache Software License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

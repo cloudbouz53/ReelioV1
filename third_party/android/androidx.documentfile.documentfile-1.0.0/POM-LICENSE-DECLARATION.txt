@@ -1,0 +1,6 @@
+Coordinate: androidx.documentfile:documentfile:1.0.0
+Artifact SHA-256: 865a061ef2fad16522f8433536b8d47208c46ff7c7745197dfa1eeb481869487
+POM SHA-256: 013288a9317a552706ce625fb24493e8223288529223ec578cf855a5ae9c16e5
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

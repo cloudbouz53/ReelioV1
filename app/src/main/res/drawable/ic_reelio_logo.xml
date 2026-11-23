@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme-aware Reelio logo selector -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark mode (night theme): use white logo -->
+    <item android:drawable="@drawable/ic_reelio_logo_dark"
+        android:state_checked="false"
+        tools:ignore="UseCheckableStateListDrawable" />
+    <!-- We'll use Compose to select dynamically instead -->
+</selector>

@@ -1,0 +1,72 @@
+name: CI
+
+# Secret-free contributor CI. No Firebase project, Cloudflare account, signing key or trusted-identity
+# file is used or required. Trusted production releases are built privately, never here.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: Android (unit + lint + debug)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # CI JDK is Temurin 21 (LTS); local verification used Android Studio JBR 25. Bytecode target is 11.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - name: Install Android platform 37
+        run: yes | sdkmanager --licenses >/dev/null && sdkmanager "platforms;android-37"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Unit tests, lint, debug assembly
+        run: ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug --no-configuration-cache
+
+  worker:
+    name: Cloudflare Worker (unit + acceptance)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - name: Install (pinned Wrangler 4.114.0; do not upgrade casually)
+        run: npm ci
+      - name: Unit tests
+        run: npm test
+      - name: Miniflare/workerd acceptance (disposable local R2, no deployment)
+        run: npm run test:acceptance
+
+  firebase-rules:
+    name: Firestore rules (disposable emulators)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      # The rules runner enforces Node 24.12+ in the 24.x line and Firebase CLI exactly 15.35.0.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install Firebase CLI 15.35.0
+        run: npm install -g firebase-tools@15.35.0
+      - name: Install rules test dependencies
+        run: npm --prefix firebase ci
+      - name: Run rules emulator suite
+        run: |
+          export SCRATCH="$(mktemp -d)"
+          export FIREBASE_CLI="$(command -v firebase)"
+          firebase/run-emulator-tests.sh

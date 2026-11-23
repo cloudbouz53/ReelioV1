@@ -1,0 +1,14 @@
+{
+  "playabilityStatus": {
+    "status": "OK"
+  },
+  "videoDetails": {
+    "videoId": "jNQXAC9IVRw",
+    "title": "SYNTHETIC parser example",
+    "author": "Fixture Author",
+    "lengthSeconds": "19"
+  },
+  "streamingData": {
+    "serverAbrStreamingUrl": "https://rr1---sn-placeholder.googlevideo.com/videoplayback?expire=2000000000"
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notes_title">الملاحظات</string>
+    <string name="notes_add">إضافة ملاحظة</string>
+    <string name="notes_edit">تعديل الملاحظة</string>
+    <string name="notes_delete">حذف الملاحظة</string>
+    <string name="notes_copy">نسخ الملاحظة</string>
+    <string name="notes_save">حفظ</string>
+    <string name="notes_saving">جارٍ الحفظ…</string>
+    <string name="notes_placeholder">اكتب ملاحظتك…</string>
+    <string name="notes_empty">لا توجد ملاحظات بعد. أضف ملاحظة لتتذكر ما يهمك في هذا الريل.</string>
+    <string name="notes_delete_title">حذف هذه الملاحظة؟</string>
+    <string name="notes_delete_confirmation">ستُحذف هذه الملاحظة نهائياً من مكتبتك. لا يمكن التراجع عن ذلك.</string>
+    <string name="notes_error">لم تُحفظ ملاحظتك. %1$s</string>
+    <string name="notes_copied">تم النسخ إلى الحافظة</string>
+</resources>

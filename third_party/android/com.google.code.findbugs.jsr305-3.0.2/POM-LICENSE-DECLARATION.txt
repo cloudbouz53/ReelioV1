@@ -1,0 +1,6 @@
+Coordinate: com.google.code.findbugs:jsr305:3.0.2
+Artifact SHA-256: 766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7
+POM SHA-256: 19889dbdf1b254b2601a5ee645b8147a974644882297684c798afe5d63d78dfe
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

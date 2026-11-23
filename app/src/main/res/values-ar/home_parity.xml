@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home Parity Strings -->
+    <string name="home_subtitle">حوّل الفيديوهات المحفوظة إلى معرفة مفيدة</string>
+    <string name="continue_action">متابعة</string>
+    <string name="screen_add_content">إضافة محتوى</string>
+    <string name="video_link_detected">تم اكتشاف رابط فيديو</string>
+    <string name="ready">جاهز</string>
+    <string name="detecting">جارٍ الاكتشاف…</string>
+    <string name="detecting_video_description">جارٍ استرداد معلومات الفيديو والصورة المصغرة…</string>
+    <string name="detection_failed">فشل اكتشاف الفيديو</string>
+    <string name="saved_label">محفوظ</string>
+    <string name="link_detected_description">أكّد الفيديو أدناه، ثم تابع.</string>
+    <string name="section_detected_video">الفيديو المكتشف</string>
+    <string name="content_continue">متابعة</string>
+
+    <!-- Duplicate Reel Parity Strings -->
+    <string name="screen_already_saved">محفوظ مسبقاً</string>
+    <string name="reel_already_in_library">المقطع موجود في المكتبة</string>
+    <string name="duplicate_description">عثر Reelio على مقطع مطابق وأبقى العنصر المحفوظ الحالي دون تغيير.</string>
+    <string name="section_existing_reel">المقطع الموجود</string>
+    <string name="no_duplicate_created">لم يتم إنشاء نسخة مكررة</string>
+    <string name="duplicate_help">افتح المقطع المحفوظ لمراجعته، أو ارجع والصق رابطاً مختلفاً.</string>
+    <string name="open_saved_reel">فتح المقطع المحفوظ</string>
+    <string name="paste_different_link">الصق رابطاً مختلفاً</string>
+    <string name="category">الفئة</string>
+    <string name="classification_summary">%1$s · %2$s</string>
+
+    <!-- Native Detection Errors & Posts -->
+    <string name="native_detect_invalid_link">هذا الرابط غير صالح.</string>
+    <string name="native_detect_unsupported">لا يدعم الاكتشاف الأصلي هذا الرابط بعد.</string>
+    <string name="native_detect_unavailable">هذا المحتوى غير متاح.</string>
+    <string name="native_detect_no_playable_media">لم يتم العثور على وسائط قابلة للتشغيل.</string>
+    <string name="native_detect_network">تعذر الاتصال بالمصدر. يرجى المحاولة مجددًا.</string>
+    <string name="native_detect_failed">تعذر اكتشاف هذا المحتوى.</string>
+    <string name="native_post_preview_unavailable">معالجة المنشورات ستتوفر قريبًا.</string>
+    <string name="native_post_text">منشور نصي</string>
+    <string name="native_post_image">منشور بصورة</string>
+    <string name="native_post_images">مجموعة صور</string>
+    <string name="native_post_mixed">منشور بوسائط مختلطة</string>
+
+    <plurals name="native_post_item_count">
+        <item quantity="zero">%1$d عنصر</item>
+        <item quantity="one">%1$d عنصر</item>
+        <item quantity="two">%1$d عنصران</item>
+        <item quantity="few">%1$d عناصر</item>
+        <item quantity="many">%1$d عنصرًا</item>
+        <item quantity="other">%1$d عنصر</item>
+    </plurals>
+
+    <!-- Specific Home Parity Unique Strings -->
+    <string name="home_parity_metadata_pending">سيتم استخراج العنوان والمدة أثناء المعالجة</string>
+    <string name="home_parity_post_unsupported">يدعم Reelio محتوى الفيديو فقط حالياً. لا يمكن معالجة منشورات الصور والنصوص.</string>
+    <string name="home_parity_ambiguous_instagram">رابط منشور Instagram: ستتم معالجة محتوى الفيديو، ولا يتم دعم منشورات الصور أو المجموعات.</string>
+    <string name="home_parity_video_source">مصدر الفيديو</string>
+    <string name="home_parity_source_pending">تم التحقق من المصدر • البيانات الوصفية قيد المعالجة</string>
+</resources>

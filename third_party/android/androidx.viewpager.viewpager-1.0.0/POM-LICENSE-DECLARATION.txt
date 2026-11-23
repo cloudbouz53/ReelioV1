@@ -1,0 +1,6 @@
+Coordinate: androidx.viewpager:viewpager:1.0.0
+Artifact SHA-256: 147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682
+POM SHA-256: 1f72f836339d03c6eb013f65075e76ca87075a577578eb4f95f74a3a5d253128
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

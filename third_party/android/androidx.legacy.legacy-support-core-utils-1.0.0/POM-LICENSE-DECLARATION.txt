@@ -1,0 +1,6 @@
+Coordinate: androidx.legacy:legacy-support-core-utils:1.0.0
+Artifact SHA-256: a7edcf01d5b52b3034073027bc4775b78a4764bb6202bb91d61c829add8dd1c7
+POM SHA-256: 8fd093008b3ee7c06e52c78da2af980a7b47b69b967fa91dad7af466f7a00a38
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

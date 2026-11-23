@@ -1,0 +1,7 @@
+Coordinate: com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava
+Artifact SHA-256: b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99
+POM SHA-256: 18d4b1db26153d4e55079ce1f76bb1fe05cdb862ef9954a88cbcc4ff38b8679b
+Declared license: The Apache Software License, Version 2.0 (inherited from parent com.google.guava:guava-parent;
+  parent POM <license><name>The Apache Software License, Version 2.0</name><url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>).
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).
+Note: this is Guava's empty placeholder artifact published to avoid a version conflict; it carries no code.

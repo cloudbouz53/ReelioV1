@@ -1,0 +1,6 @@
+Coordinate: com.google.crypto.tink:tink-android:1.8.0
+Artifact SHA-256: 5efe8f1cb6e75814ae06793d5ff8d9b01e6f88ef97ecc062d14ebc27027dbf78
+POM SHA-256: 83e3b5cdd1fee04f3fad72c4ce584a54d0a637b93d2bb2bd85da4ae67a673e3e
+Declared license(s):
+  - Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

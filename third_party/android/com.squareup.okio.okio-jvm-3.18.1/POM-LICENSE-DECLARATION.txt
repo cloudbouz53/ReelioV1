@@ -1,0 +1,6 @@
+Coordinate: com.squareup.okio:okio-jvm:3.18.1
+Artifact SHA-256: b97b640557a650d15411f2be29aef558c4e422a83653cb18ba494311dbed18be
+POM SHA-256: 6457712bf7dfdfa0d1b25a303600288c34a1ff8613d55c24c8c99bcc63301dd0
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

@@ -1,0 +1,17 @@
+Core library desugaring corresponding source
+
+Distributed component: com.android.tools:desugar_jdk_libs:2.1.5
+Binary SHA-256: d8044befae095781b9a80bf1faa92edc30382d75d437476784c1bf991598a976
+License: GNU General Public License version 2 with the Classpath Exception
+
+Complete upstream source and build files for the 2.1.5 release:
+https://github.com/google/desugar_jdk_libs/archive/73170c345e6a762fc6a1f0301bb15218850023ef.tar.gz
+Source archive SHA-256: 4cd2faa88ecb2450522fd4f0dcd11d6df878d7197b2276fb35532c50267f7a64
+Upstream release commit: https://github.com/google/desugar_jdk_libs/commit/73170c345e6a762fc6a1f0301bb15218850023ef
+
+The archive contains LICENSE, ADDITIONAL_LICENSE_INFO, ASSEMBLY_EXCEPTION,
+BUILD, WORKSPACE, version files and the JDK 11 source/build inputs. The Classpath
+Exception permits independent linking but does not remove source obligations for
+the desugar library itself. Keep this source offer and the existing license text
+with any APK distribution, and make the complete corresponding source archive
+available from the same distribution location without additional restrictions.

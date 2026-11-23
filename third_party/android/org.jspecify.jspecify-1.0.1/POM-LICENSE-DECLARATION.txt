@@ -1,0 +1,6 @@
+Coordinate: org.jspecify:jspecify:1.0.1
+Artifact SHA-256: 070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66
+POM SHA-256: 55b38bf1a7b1d8ea518cf2f4f3ae9aaa236e61bbf0b6bd31ffb49753a059dd5e
+Declared license(s):
+  - The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

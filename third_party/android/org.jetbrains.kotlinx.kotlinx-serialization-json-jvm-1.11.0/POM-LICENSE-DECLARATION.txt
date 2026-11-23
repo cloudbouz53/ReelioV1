@@ -1,0 +1,6 @@
+Coordinate: org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.11.0
+Artifact SHA-256: 563a25b4eb5c9128ae9c2479f3d1a5c44dcd176112b91cf03682e906eba5c935
+POM SHA-256: dc6ffce390f328d9bca740a63b91092afd09f4473a1f2a80d77d64b3c5b505d3
+Declared license(s):
+  - Apache-2.0 (https://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

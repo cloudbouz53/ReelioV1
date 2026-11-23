@@ -1,0 +1,6 @@
+Coordinate: org.jetbrains.kotlin:kotlin-stdlib:2.4.20-Beta1
+Artifact SHA-256: 1974250bd4d97b8e283bec142a8f0dd631c3afcfe44ca4109eaf50a9869922c3
+POM SHA-256: 485cc73e4ddda4c53c732ac759b297911ef5f6f494f0c776f8830a7c24ba0d49
+Declared license(s):
+  - Apache-2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="related_links_title">روابط ذات صلة</string>
+    <string name="related_links_paste">لصق</string>
+    <string name="related_links_open">فتح الرابط</string>
+    <string name="related_links_copy">نسخ الرابط</string>
+    <string name="related_links_delete">حذف الرابط</string>
+    <string name="related_links_more">المزيد من الإجراءات</string>
+    <string name="related_links_delete_title">حذف هذا الرابط؟</string>
+    <string name="related_links_delete_confirmation">ستتم إزالة هذا الرابط من هذا الفيديو.</string>
+    <string name="related_links_found_in_video">وُجد في الفيديو</string>
+    <string name="related_links_empty_analyzed">لم يُعثر على روابط ذات صلة في هذا الفيديو</string>
+    <string name="related_links_empty_not_analyzed">لا توجد روابط بعد. الصق رابطًا لإضافته.</string>
+    <string name="related_links_invalid">الحافظة لا تحتوي على رابط صالح</string>
+    <string name="related_links_duplicate">هذا الرابط محفوظ بالفعل</string>
+    <string name="related_links_limit">تم بلوغ الحد الأقصى للروابط (20)</string>
+    <string name="related_links_copied">تم نسخ الرابط</string>
+    <string name="related_links_cannot_open">تعذّر فتح هذا الرابط</string>
+    <string name="related_links_save_failed">لم يتم حفظ التغيير</string>
+    <string name="related_links_row_description">رابط، %1$s</string>
+</resources>

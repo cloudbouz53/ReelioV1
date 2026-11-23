@@ -1,0 +1,5 @@
+Coordinate: org.codehaus.mojo:animal-sniffer-annotations:1.23
+Artifact SHA-256: 9ffe526bf43a6348e9d8b33b9cd6f580a7f5eed0cf055913007eda263de974d0
+POM SHA-256: 5610db06b733641acbc7a0c48a80c40069db627bad043f8c7c8d7afb4f6a3d27
+Declared license: The MIT License (verbatim license header in the upstream POM; parent org.codehaus.mojo:animal-sniffer-parent).
+Upstream license text: LICENSE.MIT.txt, copied verbatim from the POM comment. Copyright (c) 2009 codehaus.org.

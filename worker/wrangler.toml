@@ -1,0 +1,65 @@
+# ReelioV1 R2 worker.
+#
+# The R2 bucket is bound as a Worker binding, so no R2 credential ever reaches a device, a build, a
+# repository file or a log line. `FIREBASE_PROJECT_ID` is not a secret: it is the audience the ID token
+# must declare, and it is checked on every request.
+#
+# Deploying is deliberately NOT part of the build. `npx wrangler deploy` requires an authenticated
+# Cloudflare account and explicit authorisation; nothing in this repository performs it.
+
+name = "reelio-r2"
+main = "src/index.mjs"
+compatibility_date = "2025-01-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "REPLACE_WITH_FIREBASE_PROJECT_ID"
+# Fail closed: object deletion is refused unless a reviewed deployment enables it together with the
+# B7 reference/retention fence. Never flip this alone.
+ALLOW_REMOTE_DELETE = "false"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "placeholder-do-not-deploy"
+
+[observability]
+enabled = true
+
+# Staging is a separate Worker, a separate bucket and a separate Firebase audience. Deploy it with:
+#
+#   npx wrangler deploy --env staging
+#
+# The top-level config above is what a bare `wrangler deploy` would publish. It holds no real
+# identifiers, so an accidental bare deploy fails closed on the placeholders instead of pointing the
+# staging code at a real bucket. Keeping the two environments in one file with distinct names is what
+# makes `--env staging` the only way to reach staging, and the only way to reach production a
+# deliberate edit of the top-level values.
+[env.staging]
+name = "reelio-r2-staging"
+
+[env.staging.vars]
+FIREBASE_PROJECT_ID = "reelio-staging"
+ALLOW_REMOTE_DELETE = "false"
+
+[[env.staging.r2_buckets]]
+binding = "BUCKET"
+bucket_name = "reelio-staging-media"
+
+# Production is its own Worker, bucket and Firebase audience. Deploy it with:
+#
+#   npx wrangler deploy --env production
+#
+# Observability is declared explicitly here rather than inherited from the top-level block above, so
+# this environment's logging cannot silently follow a change to the placeholder configuration.
+[env.production]
+name = "reelio-r2-production"
+
+[env.production.vars]
+FIREBASE_PROJECT_ID = "reelio-production"
+ALLOW_REMOTE_DELETE = "false"
+
+[[env.production.r2_buckets]]
+binding = "BUCKET"
+bucket_name = "reelio-production-media"
+
+[env.production.observability]
+enabled = true

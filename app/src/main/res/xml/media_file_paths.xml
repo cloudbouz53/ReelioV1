@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the resolver's private cache is exposed. Durable media and the database stay unshareable. -->
+<paths>
+    <cache-path
+        name="resolved_media"
+        path="resolved-media/" />
+</paths>

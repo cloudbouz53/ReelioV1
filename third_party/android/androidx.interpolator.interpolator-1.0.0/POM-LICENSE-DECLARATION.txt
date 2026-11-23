@@ -1,0 +1,6 @@
+Coordinate: androidx.interpolator:interpolator:1.0.0
+Artifact SHA-256: 33193135a64fe21fa2c35eec6688f1a76e512606c0fc83dc1b689e37add7732a
+POM SHA-256: 0ddc07cc39699f48ecd9ec894b5830c0f09e22e82959294edf37217224c88b7b
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

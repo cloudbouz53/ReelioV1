@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Processing Screen -->
+    <string name="processing_parity_screen_processing">Processing</string>
+    <string name="processing_parity_cancelling">Cancelling…</string>
+    <string name="processing_parity_heading">Turning this video into knowledge</string>
+    <string name="processing_parity_description">Keep Reelio open while the content is being organized.</string>
+    <string name="processing_parity_preparing_title">Preparing your video</string>
+    <string name="processing_parity_preparing_subtitle">Getting the content ready</string>
+    <string name="processing_parity_understanding_title">Understanding the content</string>
+    <string name="processing_parity_understanding_subtitle">Finding the useful ideas and meaning</string>
+    <string name="processing_parity_organizing_title">Organizing the information</string>
+    <string name="processing_parity_organizing_subtitle">Creating structure for your Library</string>
+    <string name="processing_parity_progress_callout">Reelio shows only the meaningful progress stages. Technical processing details stay out of the interface.</string>
+
+    <!-- Choose Category Screen -->
+    <string name="processing_parity_screen_choose_category">Choose Category</string>
+    <string name="processing_parity_choose_category_heading">Where should this Reel be saved?</string>
+    <string name="processing_parity_choose_category_description">Choose one of your Library categories, or create a new category for this Reel.</string>
+    <string name="processing_parity_ready_to_save">Ready to save</string>
+    <string name="processing_parity_your_categories">Your categories</string>
+    <string name="processing_parity_move_category_later">You can move the Reel to a different category later from Library.</string>
+    <string name="processing_parity_save_to_category">Save to category</string>
+    <string name="processing_parity_skip_save_unfiled">Skip (Save to Uncategorized)</string>
+    <string name="processing_parity_create_category_for_reel_description">Add a new category to your Library.</string>
+    <string name="processing_parity_enter_category_name">Enter a category name.</string>
+    <string name="processing_parity_create">Create</string>
+    <string name="processing_parity_categories_load_failed">Failed to load categories.</string>
+    <string name="processing_parity_category_create_failed">Failed to create category.</string>
+    <string name="processing_parity_retry_categories">Retry</string>
+    <string name="processing_parity_reel_load_failed">Couldn\'t load video details.</string>
+
+    <!-- Processing Success Screen -->
+    <string name="processing_parity_done">Done</string>
+    <string name="processing_parity_success_description">Reelio understood the video and organized its useful information.</string>
+    <string name="processing_parity_saved_label">Saved</string>
+    <string name="processing_parity_extracted_count">%1$d extracted</string>
+    <string name="processing_parity_indexing_language_title">Indexing language</string>
+    <string name="processing_parity_ready_for_search">Ready for search</string>
+
+    <!-- Processing Failure Screen -->
+    <string name="processing_parity_back_to_home">Back to Home</string>
+    <string name="processing_parity_screen_processing_failure">Couldn\'t process video</string>
+    <string name="processing_parity_failure_heading">We couldn\'t finish this video</string>
+    <string name="processing_parity_failure_description">The link may be unavailable, private, or temporarily unsupported. Your Library was not changed.</string>
+    <string name="processing_parity_what_you_can_try">What you can try</string>
+    <string name="processing_parity_failure_help">Check that the video is publicly accessible, then try again. You can also use a different link.</string>
+    <string name="processing_parity_failure_help_credential">Open Settings, then Credentials &amp; Security, and save your OpenRouter API key. This video needs it for transcription and summary.</string>
+    <string name="processing_parity_failure_help_credential_rejected">Check the OpenRouter key in Settings, then Credentials &amp; Security. It may be revoked or out of credits.</string>
+    <string name="processing_parity_failure_help_network">Check your connection, then try again. Nothing was saved.</string>
+    <string name="processing_parity_failure_help_database">Reelio could not reach its storage. Try again in a moment.</string>
+    <string name="processing_parity_failure_help_media">This link could not be downloaded. Try a different link or a public copy of the video.</string>
+    <string name="processing_parity_try_again">Try again</string>
+    <string name="processing_parity_use_another_link">Use another link</string>
+    <string name="processing_parity_failure_server_unavailable">Unable to reach the server. Check your connection and try again.</string>
+    <string name="processing_parity_failure_database_unavailable">The database is unavailable or cannot persist changes. Try again.</string>
+    <string name="processing_parity_failure_media_unavailable">Failed to extract media from this video link.</string>
+    <string name="processing_parity_failure_persistence">Failed to save processed video to library.</string>
+    <string name="processing_parity_failure_validation">Video link could not be validated or is unsupported.</string>
+
+    <!-- Video Details Screen -->
+    <string name="processing_parity_video_details">Video Details</string>
+    <string name="processing_parity_details_loading">Loading details…</string>
+    <string name="processing_parity_reload_details">Reload Details</string>
+    <string name="processing_parity_share">Share</string>
+    <string name="processing_parity_copy_link">Copy link</string>
+    <string name="processing_parity_share_reel">Share Reel</string>
+    <string name="processing_parity_video">Video</string>
+    <string name="processing_parity_play_video">Play video</string>
+    <string name="processing_parity_explanation">EXPLANATION</string>
+    <string name="processing_parity_summary">SUMMARY</string>
+    <string name="processing_parity_key_points">KEY POINTS</string>
+    <string name="processing_parity_classification">CLASSIFICATION</string>
+    <string name="processing_parity_category">Category</string>
+    <string name="processing_parity_subcategory">Subcategory</string>
+    <string name="processing_parity_tags">TAGS</string>
+    <string name="processing_parity_transcript">TRANSCRIPT</string>
+    <string name="processing_parity_notification_link_copied">Link copied</string>
+    <string name="processing_parity_notification_link_unavailable">Original link is unavailable</string>
+    <string name="processing_parity_clipboard_reelio_link">Reelio link</string>
+    <string name="processing_step_extracting">Extracting the video</string>
+    <string name="processing_step_downloading">Downloading and preparing media</string>
+    <string name="processing_step_transcribing">Transcribing speech</string>
+    <string name="processing_step_generating">Generating Arabic and English results</string>
+    <string name="processing_step_saving">Saving to your Library</string>
+</resources>

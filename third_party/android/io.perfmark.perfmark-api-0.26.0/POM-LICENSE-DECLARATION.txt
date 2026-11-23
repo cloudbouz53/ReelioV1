@@ -1,0 +1,6 @@
+Coordinate: io.perfmark:perfmark-api:0.26.0
+Artifact SHA-256: b7d23e93a34537ce332708269a0d1404788a5b5e1949e82f5535fce51b3ea95b
+POM SHA-256: 7edee48616e17b61297eae3a82eb483a85e56d2567929378aa46f30a950322da
+Declared license(s):
+  - Apache 2.0 (https://opensource.org/licenses/Apache-2.0)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

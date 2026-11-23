@@ -1,0 +1,47 @@
+[
+  {
+    "status": "OK"
+  },
+  {
+    "status": "LOGIN_REQUIRED",
+    "reason": "Sign in to watch this video"
+  },
+  {
+    "status": "LOGIN_REQUIRED",
+    "reason": "Sign in to confirm you’re not a bot"
+  },
+  {
+    "status": "LOGIN_REQUIRED",
+    "errorScreen": {
+      "playerErrorMessageRenderer": {
+        "subreason": {
+          "runs": [
+            {
+              "text": "Confirm your age to watch this video"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "status": "UNPLAYABLE",
+    "reason": "Video unavailable in your country"
+  },
+  {
+    "status": "LOGIN_REQUIRED",
+    "reason": "This video is private"
+  },
+  {
+    "status": "ERROR",
+    "reason": "Video has been removed"
+  },
+  {
+    "status": "UNPLAYABLE",
+    "reason": "Made for kids content unsupported by this client"
+  },
+  {
+    "status": "UNPLAYABLE",
+    "reason": "A proof of origin PO token is required"
+  }
+]

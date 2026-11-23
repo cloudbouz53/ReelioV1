@@ -1,0 +1,42 @@
+{
+  "captureDate": "2026-10-18",
+  "transport": "urllib-minimal-profile",
+  "first": {
+    "status": 200,
+    "httpMs": 847,
+    "challengePresent": false
+  },
+  "videoDetailPresent": true,
+  "statusCode": 0,
+  "itemIdMatches": true,
+  "cookieNames": [
+    "msToken",
+    "tt_chain_token",
+    "tt_csrf_token",
+    "ttwid"
+  ],
+  "rangeCookieAblation": {
+    "ttChainTokenOnly": {
+      "status": 206,
+      "bytesRead": 1024,
+      "curlExit": 0,
+      "mediaMagic": true,
+      "cookieNames": [
+        "tt_chain_token"
+      ]
+    },
+    "allExceptTtChainToken": {
+      "status": 403,
+      "bytesRead": 502,
+      "curlExit": 0,
+      "mediaMagic": false,
+      "cookieNames": [
+        "msToken",
+        "tt_csrf_token",
+        "ttwid"
+      ]
+    }
+  },
+  "outcome": "matching-item",
+  "releaseReview": "Historical measurements only; source identities, response-header dumps and response excerpts omitted in 2026-11-04 redistribution pass. Not synthetic or fresh validation."
+}

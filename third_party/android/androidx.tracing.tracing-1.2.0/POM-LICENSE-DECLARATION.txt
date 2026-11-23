@@ -1,0 +1,6 @@
+Coordinate: androidx.tracing:tracing:1.2.0
+Artifact SHA-256: 6faa90390d1fdbf0adb9a99bf99de67b94c6c6f35aea9510593a9d17973736a2
+POM SHA-256: f34bec4eb58871d31002901377108aaa1ebfe77fa6d882b8b86200b158e26ea1
+Declared license(s):
+  - The Apache Software License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+Upstream license text: ../../licenses/Apache-2.0.txt (verbatim Apache License 2.0).

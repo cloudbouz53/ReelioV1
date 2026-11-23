@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home Parity Strings -->
+    <string name="home_subtitle">Turn saved videos into useful knowledge</string>
+    <string name="continue_action">Continue</string>
+    <string name="screen_add_content">Add Content</string>
+    <string name="video_link_detected">Video link detected</string>
+    <string name="ready">Ready</string>
+    <string name="detecting">Detecting…</string>
+    <string name="detecting_video_description">Retrieving video information and thumbnail…</string>
+    <string name="detection_failed">Failed to detect video</string>
+    <string name="saved_label">Saved</string>
+    <string name="link_detected_description">Confirm the video below, then continue.</string>
+    <string name="section_detected_video">DETECTED VIDEO</string>
+    <string name="content_continue">Continue</string>
+
+    <!-- Duplicate Reel Parity Strings -->
+    <string name="screen_already_saved">Already Saved</string>
+    <string name="reel_already_in_library">Reel already in Library</string>
+    <string name="duplicate_description">Reelio found a matching Reel and kept the existing saved item unchanged.</string>
+    <string name="section_existing_reel">EXISTING REEL</string>
+    <string name="no_duplicate_created">No duplicate was created</string>
+    <string name="duplicate_help">Open the saved Reel to review it, or return and paste a different link.</string>
+    <string name="open_saved_reel">Open saved Reel</string>
+    <string name="paste_different_link">Paste a different link</string>
+    <string name="category">Category</string>
+    <string name="classification_summary">%1$s · %2$s</string>
+
+    <!-- Native Detection Errors & Posts -->
+    <string name="native_detect_invalid_link">This link is invalid.</string>
+    <string name="native_detect_unsupported">Native detection does not support this link yet.</string>
+    <string name="native_detect_unavailable">This content is unavailable.</string>
+    <string name="native_detect_no_playable_media">No playable media was found.</string>
+    <string name="native_detect_network">Could not reach the source. Please try again.</string>
+    <string name="native_detect_failed">Could not detect this content.</string>
+    <string name="native_post_preview_unavailable">Post processing is coming soon.</string>
+    <string name="native_post_text">Text post</string>
+    <string name="native_post_image">Image post</string>
+    <string name="native_post_images">Image collection</string>
+    <string name="native_post_mixed">Mixed media post</string>
+
+    <plurals name="native_post_item_count">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+
+    <!-- Specific Home Parity Unique Strings -->
+    <string name="home_parity_metadata_pending">Title and duration extracted during processing</string>
+    <string name="home_parity_post_unsupported">Reelio currently supports video content only. Photo and text posts cannot be processed.</string>
+    <string name="home_parity_ambiguous_instagram">Instagram post link: video content will be processed, photo/carousel posts are unsupported.</string>
+    <string name="home_parity_video_source">Video source</string>
+    <string name="home_parity_source_pending">Source verified • Metadata pending</string>
+</resources>

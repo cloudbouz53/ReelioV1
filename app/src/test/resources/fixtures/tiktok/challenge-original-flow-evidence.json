@@ -1,0 +1,30 @@
+{
+  "captureDate": "2026-10-18",
+  "transport": "urllib-original-minimal-profile",
+  "first": {
+    "status": 200,
+    "httpMs": 290,
+    "characters": 1462,
+    "challengePresent": true,
+    "rehydrationPresent": false
+  },
+  "pow": {
+    "answer": 94,
+    "iterations": 95,
+    "solveMs": 0,
+    "prefixBytes": 32,
+    "digestBytes": 32
+  },
+  "cookieNamesSent": [
+    "_wafchallengeid"
+  ],
+  "second": {
+    "status": 200,
+    "httpMs": 982,
+    "characters": 414863,
+    "challengePresent": false,
+    "rehydrationPresent": true
+  },
+  "outcome": "rehydration",
+  "releaseReview": "Historical measurements only; source identities, response-header dumps and response excerpts omitted in 2026-11-04 redistribution pass. Not synthetic or fresh validation."
+}
