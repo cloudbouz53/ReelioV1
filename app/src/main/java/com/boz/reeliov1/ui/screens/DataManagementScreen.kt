@@ -8,20 +8,40 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import kotlinx.coroutines.delay
-import androidx.compose.runtime.*
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.unit.dp
 import com.boz.reeliov1.R
-import com.boz.reeliov1.data.management.*
-import com.boz.reeliov1.ui.components.*
+import com.boz.reeliov1.data.management.DataIssue
+import com.boz.reeliov1.data.management.DataManagementException
+import com.boz.reeliov1.data.management.DataManagementState
+import com.boz.reeliov1.data.management.DataManagementViewModel
+import com.boz.reeliov1.data.management.DataSummary
+import com.boz.reeliov1.data.management.MAX_BACKUP_BYTES
+import com.boz.reeliov1.data.management.PrivateExportUiStage
+import com.boz.reeliov1.ui.components.ReelioSectionLabel
+import com.boz.reeliov1.ui.components.ReelioSettingsGroup
+import com.boz.reeliov1.ui.components.ReelioSettingsRow
+import com.boz.reeliov1.ui.components.ReelioSettingsScaffold
 import com.boz.reeliov1.ui.dialogs.ClearDataDialog
-import com.boz.reeliov1.ui.dialogs.ReelioDestructiveDialog
+import com.boz.reeliov1.ui.dialogs.DATA_OPERATION_CLOSE_TAG
+import com.boz.reeliov1.ui.dialogs.DataManagementModalShell
+import com.boz.reeliov1.ui.icons.ReelioIcons
 import com.boz.reeliov1.ui.theme.ReelioTheme
+import kotlinx.coroutines.delay
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 @Composable
 fun DataManagementRoute(viewModel: DataManagementViewModel, onBack: () -> Unit, onDataChanged: (Boolean) -> Unit) {
@@ -59,25 +79,47 @@ fun DataManagementRoute(viewModel: DataManagementViewModel, onBack: () -> Unit, 
     }
     LaunchedEffect(viewModel) { viewModel.dataChanges.collect(onDataChanged) }
     BackHandler(state.busy) { /* The backend mutation continues; wait for its result. */ }
-    DataManagementScreen(state, onBack = { if (!state.busy) onBack() },
+    DataManagementScreen(
+        state = state,
+        onBack = { if (!state.busy) onBack() },
         onExport = viewModel::exportPrivate,
         onSelect = { select.launch(arrayOf("application/zip", "application/octet-stream", "application/x-zip-compressed")) },
-        onImport = viewModel::confirmImport, onCancelImport = viewModel::cancelImport, onReset = viewModel::reset,
+        onImport = viewModel::confirmImport,
+        onCancelImport = viewModel::cancelImport,
+        onReset = viewModel::reset,
         onCancelExport = viewModel::cancelExport,
         onPrivateConfirm = { viewModel.confirmPrivateExport(save::launch) },
-        onPrivateCancel = viewModel::cancelPrivateConfirmation)
+        onPrivateCancel = viewModel::cancelPrivateConfirmation,
+        onDismissResult = viewModel::dismissFeedback
+    )
 }
 
 @Composable
-fun DataManagementScreen(state: DataManagementState, onBack: () -> Unit, onExport: () -> Unit,
-    onSelect: () -> Unit, onImport: () -> Unit, onCancelImport: () -> Unit, onReset: () -> Unit,
-    onCancelExport: () -> Unit = {}, onPrivateConfirm: () -> Unit = {}, onPrivateCancel: () -> Unit = {}) {
+fun DataManagementScreen(
+    state: DataManagementState,
+    onBack: () -> Unit,
+    onExport: () -> Unit,
+    onSelect: () -> Unit,
+    onImport: () -> Unit,
+    onCancelImport: () -> Unit,
+    onReset: () -> Unit,
+    onCancelExport: () -> Unit = {},
+    onPrivateConfirm: () -> Unit = {},
+    onPrivateCancel: () -> Unit = {},
+    onDismissResult: () -> Unit = {}
+) {
     var confirmReset by rememberSaveable { mutableStateOf(false) }
     var reopenClearAfterExport by rememberSaveable { mutableStateOf(false) }
     var elapsedSeconds by remember { mutableIntStateOf(0) }
-    LaunchedEffect(state.busy, state.operation) {
+    var dismissedTerminalKey by remember { mutableStateOf<TerminalFeedbackKey?>(null) }
+
+    val isInProgress = state.busy ||
+        state.privatePickerAttempt != null ||
+        state.privateUiStage in PRIVATE_IN_PROGRESS_STAGES
+
+    LaunchedEffect(isInProgress, state.operation) {
         elapsedSeconds = 0
-        if (state.busy) {
+        if (isInProgress) {
             val started = android.os.SystemClock.elapsedRealtime()
             while (true) {
                 delay(1000)
@@ -85,123 +127,442 @@ fun DataManagementScreen(state: DataManagementState, onBack: () -> Unit, onExpor
             }
         }
     }
-    state.privateConfirmation?.let { confirmation ->
-        if (!state.busy) ReelioDestructiveDialog(
-            title = stringResource(R.string.data_private_export_title),
-            description = stringResource(R.string.data_private_export_confirmation,
-                confirmation.accountUid, confirmation.archiveType) +
-                if (confirmation.mediaNotIncluded > 0)
-                    "\n\n" + stringResource(R.string.data_export_media_not_included, confirmation.mediaNotIncluded)
-                else "",
-            confirmLabel = stringResource(R.string.data_private_export_choose),
-            dismissLabel = stringResource(R.string.cancel),
-            onDismiss = onPrivateCancel, onConfirm = onPrivateConfirm)
-    }
-    if (confirmReset) ClearDataDialog(
-        busy = state.busy,
-        onExportFirst = { confirmReset = false; reopenClearAfterExport = true; onExport() },
-        onDismiss = { if (!state.busy) confirmReset = false },
-        onConfirm = { confirmReset = false; onReset() },
-        confirmLabel = stringResource(if (state.summary?.failed.orZero() > 0) R.string.data_clear_again else R.string.data_clear_action))
+
     LaunchedEffect(state.busy, state.privateUiStage, state.issue) {
         if (reopenClearAfterExport && !state.busy && state.privateUiStage in EXPORT_FINISHED_STAGES) {
             reopenClearAfterExport = false
             confirmReset = true
         }
     }
-    if (state.selectedName != null && !state.busy) ReelioDestructiveDialog(
-        title = stringResource(R.string.data_import),
-        description = stringResource(R.string.data_import_confirmation, state.selectedName),
-        confirmLabel = stringResource(R.string.data_import), dismissLabel = stringResource(R.string.cancel),
-        onDismiss = onCancelImport, onConfirm = onImport)
-    val enabled = !state.busy && state.privateConfirmation == null && state.privatePickerAttempt == null
-    ReelioSettingsScaffold(stringResource(R.string.screen_data_management_title), onBackClick = onBack) {
-        Column(Modifier.padding(top = 13.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(stringResource(R.string.screen_data_management_title), style = ReelioTheme.typography.standardPageHeading,
-                color = ReelioTheme.colors.foreground)
-            Text(stringResource(R.string.data_backup_scope), style = ReelioTheme.typography.supportingText,
-                color = ReelioTheme.colors.mutedForeground)
+
+    val terminalKey = state.toTerminalFeedbackKey()
+    LaunchedEffect(terminalKey) {
+        if (terminalKey == null) dismissedTerminalKey = null
+    }
+
+    val dismissTerminalModal = {
+        dismissedTerminalKey = terminalKey
+        onDismissResult()
+    }
+
+    // Unified Modal Router: guarantees only one modal is active at any time.
+    when {
+        isInProgress -> {
+            DataOperationInProgressModal(
+                state = state,
+                elapsedSeconds = elapsedSeconds,
+                onCancelExport = onCancelExport
+            )
         }
-        ReelioSettingsGroup {
-            Item { ReelioSettingsRow(stringResource(R.string.data_export), subtitle = stringResource(R.string.data_export_description),
-                showDisclosureArrow = false, onClick = if (enabled) onExport else null) }
-            Item { ReelioSettingsRow(stringResource(R.string.data_import), subtitle = stringResource(R.string.data_import_description),
-                showDisclosureArrow = false, onClick = if (enabled) onSelect else null) }
-        }
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            ReelioSectionLabel(stringResource(R.string.data_danger_zone))
-            ReelioSettingsGroup {
-                Item { ReelioSettingsRow(stringResource(R.string.data_clear_action),
-                    subtitle = stringResource(R.string.data_clear_description), showDisclosureArrow = false,
-                    onClick = if (enabled) ({ confirmReset = true }) else null) }
+
+        state.privateConfirmation != null -> {
+            val confirmation = state.privateConfirmation
+            val description = stringResource(
+                R.string.data_private_export_confirmation,
+                confirmation.accountUid,
+                confirmation.archiveType
+            ) + if (confirmation.mediaNotIncluded > 0) {
+                "\n\n" + stringResource(R.string.data_export_media_not_included, confirmation.mediaNotIncluded)
+            } else {
+                ""
             }
+            DataManagementModalShell(
+                title = stringResource(R.string.data_private_export_title),
+                description = description,
+                icon = ReelioIcons.Download,
+                iconTint = ReelioTheme.colors.primary,
+                dismissible = true,
+                onDismiss = onPrivateCancel,
+                primaryLabel = stringResource(R.string.data_private_export_choose),
+                onPrimary = onPrivateConfirm,
+                secondaryLabel = stringResource(R.string.cancel),
+                onSecondary = onPrivateCancel
+            )
         }
-        LibraryOperationProgress(state.busy)
-        if (state.busy) {
-            val message = when (state.operation) {
-                "export" -> R.string.data_preparing_export
-                "import" -> R.string.data_importing
-                "reset" -> R.string.data_clearing
-                else -> R.string.data_working
-            }
-            Text(stringResource(message), style = ReelioTheme.typography.supportingText,
-                color = ReelioTheme.colors.mutedForeground)
-            Text(stringResource(R.string.data_elapsed, elapsedSeconds), style = ReelioTheme.typography.supportingText,
-                color = ReelioTheme.colors.mutedForeground)
-            if (state.operation == "export") TextButton(onClick = onCancelExport) { Text(stringResource(R.string.cancel)) }
+
+        state.selectedName != null -> {
+            DataManagementModalShell(
+                title = stringResource(R.string.data_import),
+                description = stringResource(R.string.data_import_confirmation, state.selectedName),
+                icon = ReelioIcons.Database,
+                iconTint = ReelioTheme.colors.primary,
+                dismissible = true,
+                onDismiss = onCancelImport,
+                primaryLabel = stringResource(R.string.data_import),
+                onPrimary = onImport,
+                secondaryLabel = stringResource(R.string.cancel),
+                onSecondary = onCancelImport
+            )
         }
-        if (state.privateDestinationReceived && state.privateUiStage == PrivateExportUiStage.DESTINATION_RECEIVED) {
-            Text(stringResource(R.string.data_private_destination_received),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.foreground)
+
+        confirmReset -> {
+            ClearDataDialog(
+                busy = state.busy,
+                onExportFirst = {
+                    confirmReset = false
+                    reopenClearAfterExport = true
+                    onExport()
+                },
+                onDismiss = { if (!state.busy) confirmReset = false },
+                onConfirm = {
+                    confirmReset = false
+                    onReset()
+                },
+                confirmLabel = stringResource(
+                    if (state.summary?.failed.orZero() > 0) R.string.data_clear_again else R.string.data_clear_action
+                )
+            )
         }
-        when (state.privateUiStage) {
-            PrivateExportUiStage.PREPARING -> Text(stringResource(R.string.data_private_stage_preparing),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.mutedForeground)
-            PrivateExportUiStage.VERIFYING -> Text(stringResource(R.string.data_private_stage_verifying),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.mutedForeground)
-            PrivateExportUiStage.PUBLISHING -> Text(stringResource(R.string.data_private_stage_publishing),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.mutedForeground)
-            PrivateExportUiStage.CANCELLED -> Text(stringResource(R.string.data_private_stage_cancelled),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.mutedForeground)
-            PrivateExportUiStage.AUTHORIZATION_REVOKED -> Text(stringResource(R.string.data_private_stage_auth_revoked),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.destructive)
-            PrivateExportUiStage.PROVIDER_FAILED -> Text(stringResource(R.string.data_private_stage_provider_failed),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.destructive)
-            PrivateExportUiStage.OUTPUT_UNCERTAIN -> Text(stringResource(R.string.data_private_stage_uncertain),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.destructive)
-            PrivateExportUiStage.VERIFIED_COMPLETION -> Text(stringResource(R.string.data_private_stage_verified),
-                style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.foreground)
-            else -> Unit
-        }
-        if (state.exported) Text(stringResource(R.string.data_export_saved), style = ReelioTheme.typography.supportingText,
-            color = ReelioTheme.colors.foreground)
-        state.issue?.let { issue ->
-            val resource = when (issue) {
-                DataIssue.INVALID_BACKUP -> R.string.data_error_invalid
-                DataIssue.UNSUPPORTED_VERSION -> R.string.data_error_version
-                DataIssue.TOO_LARGE -> R.string.data_error_size
-                DataIssue.MEDIA -> R.string.data_error_media
-                DataIssue.BUSY -> R.string.data_error_busy
-                DataIssue.UNAVAILABLE -> R.string.data_error_unavailable
-                DataIssue.AUTH -> R.string.data_error_auth
-                DataIssue.FILE -> R.string.data_error_file
-                else -> R.string.data_error_connection
-            }
-            Text(stringResource(resource), style = ReelioTheme.typography.supportingText, color = ReelioTheme.colors.destructive)
-        }
-        state.summary?.let { result ->
-            val text = when {
-                state.operation == "reset" && result.status == "partial" && result.failed > 0 ->
-                    stringResource(R.string.data_clear_remaining, result.failed)
-                state.operation == "reset" && result.status == "partial" -> stringResource(R.string.data_reset_partial,
-                    result.pendingMedia, result.retainedMedia)
-                state.operation == "reset" -> stringResource(R.string.data_reset_success, result.deletedReels)
-                result.status == "conflict" -> stringResource(R.string.data_import_conflict, result.failed, result.skipped)
-                else -> importSummaryText(result)
-            }
-            Text(text, style = ReelioTheme.typography.supportingText, color = if (result.status == "complete") ReelioTheme.colors.foreground else ReelioTheme.colors.destructive)
+
+        terminalKey != null && terminalKey != dismissedTerminalKey -> {
+            DataOperationResultModal(
+                state = state,
+                onDismiss = dismissTerminalModal,
+                onClearAgain = {
+                    dismissTerminalModal()
+                    confirmReset = true
+                }
+            )
         }
     }
+
+    val enabled = !isInProgress && state.privateConfirmation == null && state.selectedName == null && !confirmReset
+
+    ReelioSettingsScaffold(stringResource(R.string.screen_data_management_title), onBackClick = onBack) {
+        Column(
+            modifier = Modifier.padding(top = ReelioTheme.spacing.md),
+            verticalArrangement = Arrangement.spacedBy(ReelioTheme.spacing.sm)
+        ) {
+            Text(
+                text = stringResource(R.string.screen_data_management_title),
+                style = ReelioTheme.typography.standardPageHeading,
+                color = ReelioTheme.colors.foreground
+            )
+            Text(
+                text = stringResource(R.string.data_backup_scope),
+                style = ReelioTheme.typography.supportingText,
+                color = ReelioTheme.colors.mutedForeground
+            )
+        }
+
+        ReelioSettingsGroup {
+            Item {
+                ReelioSettingsRow(
+                    title = stringResource(R.string.data_export),
+                    subtitle = stringResource(R.string.data_export_description),
+                    showDisclosureArrow = false,
+                    onClick = if (enabled) onExport else null
+                )
+            }
+            Item {
+                ReelioSettingsRow(
+                    title = stringResource(R.string.data_import),
+                    subtitle = stringResource(R.string.data_import_description),
+                    showDisclosureArrow = false,
+                    onClick = if (enabled) onSelect else null
+                )
+            }
+        }
+
+        Column(verticalArrangement = Arrangement.spacedBy(ReelioTheme.spacing.sm)) {
+            ReelioSectionLabel(stringResource(R.string.data_danger_zone))
+            ReelioSettingsGroup {
+                Item {
+                    ReelioSettingsRow(
+                        title = stringResource(R.string.data_clear_action),
+                        subtitle = stringResource(R.string.data_clear_description),
+                        showDisclosureArrow = false,
+                        onClick = if (enabled) ({ confirmReset = true }) else null
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DataOperationInProgressModal(
+    state: DataManagementState,
+    elapsedSeconds: Int,
+    onCancelExport: () -> Unit
+) {
+    val isClear = state.operation == "reset"
+    val isImport = state.operation == "import" || state.operation == "select"
+    val isExport = !isClear && !isImport && (
+        state.operation in EXPORT_OPERATIONS ||
+            state.privatePickerAttempt != null ||
+            state.privateUiStage in PRIVATE_IN_PROGRESS_STAGES
+        )
+
+    val title = when {
+        isExport -> stringResource(R.string.data_modal_export_in_progress_title)
+        isImport -> stringResource(R.string.data_modal_import_in_progress_title)
+        isClear -> stringResource(R.string.data_modal_clear_in_progress_title)
+        else -> stringResource(R.string.screen_data_management_title)
+    }
+
+    val icon = when {
+        isClear -> ReelioIcons.Delete
+        isImport -> ReelioIcons.Database
+        else -> ReelioIcons.Download
+    }
+
+    val accentColor = if (isClear) ReelioTheme.colors.destructive else ReelioTheme.colors.primary
+
+    val description = when {
+        state.privateUiStage == PrivateExportUiStage.PREPARING ->
+            stringResource(R.string.data_private_stage_preparing)
+        state.privateUiStage == PrivateExportUiStage.VERIFYING ->
+            stringResource(R.string.data_private_stage_verifying)
+        state.privateUiStage == PrivateExportUiStage.PUBLISHING ->
+            stringResource(R.string.data_private_stage_publishing)
+        state.privateUiStage == PrivateExportUiStage.DESTINATION_CHOOSING ||
+            state.privatePickerAttempt != null ->
+            stringResource(R.string.data_modal_export_waiting_destination)
+        state.operation == "export" ->
+            stringResource(R.string.data_preparing_export)
+        state.operation == "select" -> stringResource(R.string.data_modal_import_preparing)
+        state.operation == "import" -> stringResource(R.string.data_importing)
+        state.operation == "reset" -> stringResource(R.string.data_clearing)
+        else -> stringResource(R.string.data_working)
+    }
+
+    val progressFraction: Float? = null
+
+    val canCancel = state.busy && state.operation == "export"
+
+    DataManagementModalShell(
+        title = title,
+        description = description,
+        icon = icon,
+        iconTint = accentColor,
+        dismissible = false,
+        onDismiss = {},
+        showProgress = true,
+        progressFraction = progressFraction,
+        progressColor = accentColor,
+        elapsedSeconds = elapsedSeconds,
+        footerNote = if (canCancel) null else stringResource(R.string.data_modal_keep_open),
+        secondaryLabel = if (canCancel) stringResource(R.string.cancel) else null,
+        onSecondary = if (canCancel) onCancelExport else null
+    )
+}
+
+@Composable
+private fun DataOperationResultModal(
+    state: DataManagementState,
+    onDismiss: () -> Unit,
+    onClearAgain: () -> Unit
+) {
+    val closeModifier = Modifier.testTag(DATA_OPERATION_CLOSE_TAG)
+
+    state.issue?.let { issue ->
+        val titleRes = when (state.operation) {
+            in EXPORT_OPERATIONS -> R.string.data_modal_export_failed_title
+            "import", "select" -> R.string.data_modal_import_failed_title
+            "reset" -> R.string.data_modal_clear_failed_title
+            else -> R.string.data_modal_operation_failed_title
+        }
+        DataManagementModalShell(
+            title = stringResource(titleRes),
+            description = stringResource(issueMessageRes(issue)),
+            icon = ReelioIcons.AlertCircle,
+            iconTint = ReelioTheme.colors.destructive,
+            descriptionColor = ReelioTheme.colors.destructive,
+            dismissible = true,
+            onDismiss = onDismiss,
+            primaryLabel = stringResource(R.string.close),
+            onPrimary = onDismiss,
+            primaryModifier = closeModifier
+        )
+        return
+    }
+
+    state.summary?.let { result ->
+        when {
+            state.operation == "reset" && result.status == "partial" && result.failed > 0 -> {
+                DataManagementModalShell(
+                    title = stringResource(R.string.data_modal_clear_partial_title),
+                    description = stringResource(R.string.data_clear_remaining, result.failed),
+                    icon = ReelioIcons.AlertCircle,
+                    iconTint = ReelioTheme.colors.destructive,
+                    descriptionColor = ReelioTheme.colors.destructive,
+                    dismissible = true,
+                    onDismiss = onDismiss,
+                    primaryLabel = stringResource(R.string.data_clear_again),
+                    onPrimary = onClearAgain,
+                    primaryBackgroundColor = ReelioTheme.colors.destructive,
+                    primaryContentColor = ReelioTheme.colors.destructiveForeground,
+                    secondaryLabel = stringResource(R.string.close),
+                    onSecondary = onDismiss,
+                    secondaryModifier = closeModifier
+                )
+            }
+
+            state.operation == "reset" && result.status == "partial" -> {
+                DataManagementModalShell(
+                    title = stringResource(R.string.data_modal_clear_partial_title),
+                    description = stringResource(R.string.data_reset_partial, result.pendingMedia, result.retainedMedia),
+                    icon = ReelioIcons.AlertCircle,
+                    iconTint = ReelioTheme.colors.destructive,
+                    descriptionColor = ReelioTheme.colors.destructive,
+                    dismissible = true,
+                    onDismiss = onDismiss,
+                    primaryLabel = stringResource(R.string.close),
+                    onPrimary = onDismiss,
+                    primaryModifier = closeModifier
+                )
+            }
+
+            state.operation == "reset" -> {
+                DataManagementModalShell(
+                    title = stringResource(R.string.data_modal_clear_success_title),
+                    description = stringResource(R.string.data_reset_success, result.deletedReels),
+                    icon = ReelioIcons.CheckCircle,
+                    iconTint = ReelioTheme.colors.primary,
+                    descriptionColor = ReelioTheme.colors.popoverForeground,
+                    dismissible = true,
+                    onDismiss = onDismiss,
+                    primaryLabel = stringResource(R.string.data_modal_done),
+                    onPrimary = onDismiss,
+                    primaryModifier = closeModifier
+                )
+            }
+
+            result.status == "conflict" -> {
+                DataManagementModalShell(
+                    title = stringResource(R.string.data_modal_import_failed_title),
+                    description = stringResource(R.string.data_import_conflict, result.failed, result.skipped),
+                    icon = ReelioIcons.AlertCircle,
+                    iconTint = ReelioTheme.colors.destructive,
+                    descriptionColor = ReelioTheme.colors.destructive,
+                    dismissible = true,
+                    onDismiss = onDismiss,
+                    primaryLabel = stringResource(R.string.close),
+                    onPrimary = onDismiss,
+                    primaryModifier = closeModifier
+                )
+            }
+
+            else -> {
+                DataManagementModalShell(
+                    title = stringResource(R.string.data_modal_import_success_title),
+                    description = importSummaryText(result),
+                    icon = ReelioIcons.CheckCircle,
+                    iconTint = ReelioTheme.colors.primary,
+                    descriptionColor = ReelioTheme.colors.popoverForeground,
+                    dismissible = true,
+                    onDismiss = onDismiss,
+                    primaryLabel = stringResource(R.string.data_modal_done),
+                    onPrimary = onDismiss,
+                    primaryModifier = closeModifier
+                )
+            }
+        }
+        return
+    }
+
+    when (state.privateUiStage) {
+        PrivateExportUiStage.VERIFIED_COMPLETION -> {
+            DataManagementModalShell(
+                title = stringResource(R.string.data_modal_export_success_title),
+                description = stringResource(R.string.data_private_stage_verified),
+                icon = ReelioIcons.CheckCircle,
+                iconTint = ReelioTheme.colors.primary,
+                descriptionColor = ReelioTheme.colors.popoverForeground,
+                dismissible = true,
+                onDismiss = onDismiss,
+                primaryLabel = stringResource(R.string.data_modal_done),
+                onPrimary = onDismiss,
+                primaryModifier = closeModifier
+            )
+            return
+        }
+
+        PrivateExportUiStage.DESTINATION_RECEIVED -> if (state.privateDestinationReceived) {
+            DataManagementModalShell(
+                title = stringResource(R.string.data_export),
+                description = stringResource(R.string.data_private_destination_received),
+                icon = ReelioIcons.InformationCircle,
+                iconTint = ReelioTheme.colors.primary,
+                descriptionColor = ReelioTheme.colors.popoverForeground,
+                dismissible = true,
+                onDismiss = onDismiss,
+                primaryLabel = stringResource(R.string.close),
+                onPrimary = onDismiss,
+                primaryModifier = closeModifier
+            )
+            return
+        }
+
+        PrivateExportUiStage.CANCELLED -> {
+            DataManagementModalShell(
+                title = stringResource(R.string.data_modal_export_cancelled_title),
+                description = stringResource(R.string.data_private_stage_cancelled),
+                icon = ReelioIcons.CancelCircle,
+                iconTint = ReelioTheme.colors.mutedForeground,
+                descriptionColor = ReelioTheme.colors.mutedForeground,
+                dismissible = true,
+                onDismiss = onDismiss,
+                primaryLabel = stringResource(R.string.close),
+                onPrimary = onDismiss,
+                primaryModifier = closeModifier
+            )
+            return
+        }
+
+        PrivateExportUiStage.AUTHORIZATION_REVOKED,
+        PrivateExportUiStage.PROVIDER_FAILED,
+        PrivateExportUiStage.OUTPUT_UNCERTAIN -> {
+            val messageRes = when (state.privateUiStage) {
+                PrivateExportUiStage.AUTHORIZATION_REVOKED -> R.string.data_private_stage_auth_revoked
+                PrivateExportUiStage.PROVIDER_FAILED -> R.string.data_private_stage_provider_failed
+                else -> R.string.data_private_stage_uncertain
+            }
+            DataManagementModalShell(
+                title = stringResource(R.string.data_modal_export_failed_title),
+                description = stringResource(messageRes),
+                icon = ReelioIcons.AlertCircle,
+                iconTint = ReelioTheme.colors.destructive,
+                descriptionColor = ReelioTheme.colors.destructive,
+                dismissible = true,
+                onDismiss = onDismiss,
+                primaryLabel = stringResource(R.string.close),
+                onPrimary = onDismiss,
+                primaryModifier = closeModifier
+            )
+            return
+        }
+
+        else -> Unit
+    }
+
+    if (state.exported) {
+        DataManagementModalShell(
+            title = stringResource(R.string.data_modal_export_success_title),
+            description = stringResource(R.string.data_export_saved),
+            icon = ReelioIcons.CheckCircle,
+            iconTint = ReelioTheme.colors.primary,
+            descriptionColor = ReelioTheme.colors.popoverForeground,
+            dismissible = true,
+            onDismiss = onDismiss,
+            primaryLabel = stringResource(R.string.data_modal_done),
+            onPrimary = onDismiss,
+            primaryModifier = closeModifier
+        )
+    }
+}
+
+private fun issueMessageRes(issue: DataIssue): Int = when (issue) {
+    DataIssue.INVALID_BACKUP -> R.string.data_error_invalid
+    DataIssue.UNSUPPORTED_VERSION -> R.string.data_error_version
+    DataIssue.TOO_LARGE -> R.string.data_error_size
+    DataIssue.MEDIA -> R.string.data_error_media
+    DataIssue.BUSY -> R.string.data_error_busy
+    DataIssue.UNAVAILABLE -> R.string.data_error_unavailable
+    DataIssue.AUTH -> R.string.data_error_auth
+    DataIssue.FILE -> R.string.data_error_file
+    else -> R.string.data_error_connection
 }
 
 /** Imported count plus one line per non-zero reason. Summaries without the breakdown fall back to the legacy counts. */
@@ -218,8 +579,44 @@ private fun importSummaryText(result: DataSummary): String {
     ).joinToString("\n")
 }
 
+private data class TerminalFeedbackKey(
+    val operation: String?,
+    val issue: DataIssue?,
+    val summary: DataSummary?,
+    val exported: Boolean,
+    val privateDestinationReceived: Boolean,
+    val privateUiStage: PrivateExportUiStage
+)
+
+private fun DataManagementState.toTerminalFeedbackKey(): TerminalFeedbackKey? {
+    val hasTerminalStage = privateUiStage in EXPORT_FINISHED_STAGES ||
+        (privateDestinationReceived && privateUiStage == PrivateExportUiStage.DESTINATION_RECEIVED)
+    if (issue == null && summary == null && !exported && !hasTerminalStage) return null
+    return TerminalFeedbackKey(
+        operation = operation,
+        issue = issue,
+        summary = summary,
+        exported = exported,
+        privateDestinationReceived = privateDestinationReceived,
+        privateUiStage = privateUiStage
+    )
+}
+
 private fun Int?.orZero() = this ?: 0
 
+private val EXPORT_OPERATIONS = setOf("export", "private-confirm", "private-result", "private-cancel")
+
+private val PRIVATE_IN_PROGRESS_STAGES = setOf(
+    PrivateExportUiStage.PREPARING,
+    PrivateExportUiStage.VERIFYING,
+    PrivateExportUiStage.DESTINATION_CHOOSING,
+    PrivateExportUiStage.PUBLISHING
+)
+
 private val EXPORT_FINISHED_STAGES = setOf(
-    PrivateExportUiStage.VERIFIED_COMPLETION, PrivateExportUiStage.CANCELLED, PrivateExportUiStage.PROVIDER_FAILED,
-    PrivateExportUiStage.AUTHORIZATION_REVOKED, PrivateExportUiStage.OUTPUT_UNCERTAIN)
+    PrivateExportUiStage.VERIFIED_COMPLETION,
+    PrivateExportUiStage.CANCELLED,
+    PrivateExportUiStage.PROVIDER_FAILED,
+    PrivateExportUiStage.AUTHORIZATION_REVOKED,
+    PrivateExportUiStage.OUTPUT_UNCERTAIN
+)

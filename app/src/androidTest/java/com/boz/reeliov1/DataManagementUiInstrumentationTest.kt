@@ -156,4 +156,68 @@ class DataManagementUiInstrumentationTest {
         compose.onNodeWithText("No video", substring = true).assertDoesNotExist()
         compose.onNodeWithText("Damaged", substring = true).assertDoesNotExist()
     }
+
+    @Test fun unifiedModalShowsProgressTransitionsToSuccessAndDismisses() {
+        var state by androidx.compose.runtime.mutableStateOf(
+            DataManagementState(busy = true, operation = "import")
+        )
+        var dismissed = 0
+        compose.setContent {
+            ReelioTheme(themeMode = ThemeMode.LIGHT, language = AppLanguage.ENGLISH) {
+                DataManagementScreen(
+                    state = state,
+                    onBack = {},
+                    onExport = {},
+                    onSelect = {},
+                    onImport = {},
+                    onCancelImport = {},
+                    onReset = {},
+                    onDismissResult = { dismissed++ }
+                )
+            }
+        }
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_MODAL_TAG).assertIsDisplayed()
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_PROGRESS_TAG).assertIsDisplayed()
+        compose.onNodeWithText("Importing data").assertIsDisplayed()
+        compose.onNodeWithText("Restoring backup and saved media…").assertIsDisplayed()
+
+        compose.runOnIdle {
+            state = DataManagementState(
+                busy = false,
+                operation = "import",
+                summary = DataSummary("complete", imported = 3)
+            )
+        }
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_PROGRESS_TAG).assertDoesNotExist()
+        compose.onNodeWithText("Import complete").assertIsDisplayed()
+        compose.onNodeWithText("Imported: 3").assertIsDisplayed()
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_CLOSE_TAG).performClick()
+        compose.runOnIdle { assertEquals(1, dismissed) }
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_MODAL_TAG).assertDoesNotExist()
+    }
+
+    @Test fun unifiedModalSupportsClearProgressAndArabicRtlDarkMode() {
+        var state by androidx.compose.runtime.mutableStateOf(
+            DataManagementState(busy = true, operation = "reset")
+        )
+        compose.setContent {
+            ReelioTheme(themeMode = ThemeMode.DARK, language = AppLanguage.ARABIC) {
+                DataManagementScreen(state, {}, {}, {}, {}, {}, {})
+            }
+        }
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_MODAL_TAG).assertIsDisplayed()
+        compose.onNodeWithTag(com.boz.reeliov1.ui.dialogs.DATA_OPERATION_PROGRESS_TAG).assertIsDisplayed()
+        compose.onNodeWithText("جارٍ مسح البيانات").assertIsDisplayed()
+        compose.onNodeWithText("جارٍ مسح المكتبة وتنظيف الوسائط المحفوظة…").assertIsDisplayed()
+
+        compose.runOnIdle {
+            state = DataManagementState(
+                busy = false,
+                operation = "reset",
+                summary = DataSummary("complete", deletedReels = 5)
+            )
+        }
+        compose.onNodeWithText("تم مسح البيانات").assertIsDisplayed()
+        compose.onNodeWithText("تم").assertIsDisplayed()
+    }
 }

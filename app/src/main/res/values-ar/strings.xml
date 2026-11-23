@@ -485,4 +485,20 @@
     <string name="data_clear_export_first">صدّر أولاً</string>
     <string name="data_clear_remaining">لا يزال %1$d عنصر متبقياً. امسح مرة أخرى للإنهاء.</string>
     <string name="data_clear_again">امسح مرة أخرى</string>
+    <string name="data_modal_export_in_progress_title">جارٍ تصدير البيانات</string>
+    <string name="data_modal_export_success_title">اكتمل التصدير</string>
+    <string name="data_modal_export_failed_title">فشل التصدير</string>
+    <string name="data_modal_export_cancelled_title">تم إلغاء التصدير</string>
+    <string name="data_modal_export_waiting_destination">بانتظار اختيار وجهة الحفظ…</string>
+    <string name="data_modal_import_in_progress_title">جارٍ استيراد البيانات</string>
+    <string name="data_modal_import_preparing">جارٍ قراءة ملف النسخة الاحتياطية المحدد…</string>
+    <string name="data_modal_import_success_title">اكتمل الاستيراد</string>
+    <string name="data_modal_import_failed_title">فشل الاستيراد</string>
+    <string name="data_modal_clear_in_progress_title">جارٍ مسح البيانات</string>
+    <string name="data_modal_clear_success_title">تم مسح البيانات</string>
+    <string name="data_modal_clear_partial_title">لم يكتمل المسح</string>
+    <string name="data_modal_clear_failed_title">فشل مسح البيانات</string>
+    <string name="data_modal_operation_failed_title">فشلت العملية</string>
+    <string name="data_modal_keep_open">يرجى الانتظار حتى تكتمل هذه العملية.</string>
+    <string name="data_modal_done">تم</string>
 </resources>

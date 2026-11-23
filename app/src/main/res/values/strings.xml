@@ -440,4 +440,20 @@
     <string name="data_clear_export_first">Export first</string>
     <string name="data_clear_remaining">%1$d items are still left. Clear again to finish.</string>
     <string name="data_clear_again">Clear again</string>
+    <string name="data_modal_export_in_progress_title">Exporting data</string>
+    <string name="data_modal_export_success_title">Export complete</string>
+    <string name="data_modal_export_failed_title">Export failed</string>
+    <string name="data_modal_export_cancelled_title">Export cancelled</string>
+    <string name="data_modal_export_waiting_destination">Waiting for destination selection…</string>
+    <string name="data_modal_import_in_progress_title">Importing data</string>
+    <string name="data_modal_import_preparing">Reading selected backup file…</string>
+    <string name="data_modal_import_success_title">Import complete</string>
+    <string name="data_modal_import_failed_title">Import failed</string>
+    <string name="data_modal_clear_in_progress_title">Clearing data</string>
+    <string name="data_modal_clear_success_title">Data cleared</string>
+    <string name="data_modal_clear_partial_title">Clear incomplete</string>
+    <string name="data_modal_clear_failed_title">Clear data failed</string>
+    <string name="data_modal_operation_failed_title">Operation failed</string>
+    <string name="data_modal_keep_open">Please wait until this operation finishes.</string>
+    <string name="data_modal_done">Done</string>
 </resources>

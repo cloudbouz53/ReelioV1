@@ -10,10 +10,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.unit.dp
 import com.boz.reeliov1.R
 import com.boz.reeliov1.ui.components.ReelioSecondaryButton
 import com.boz.reeliov1.ui.components.ReelioTextField
+import com.boz.reeliov1.ui.icons.ReelioIcons
+import com.boz.reeliov1.ui.theme.ReelioTheme
 
 const val CLEAR_CONFIRM_FIELD_TAG = "clear-confirm-field"
 const val CLEAR_CONFIRM_BUTTON_TAG = "clear-confirm-button"
@@ -23,7 +24,7 @@ const val CLEAR_EXPORT_FIRST_TAG = "clear-export-first"
 fun clearConfirmationMatches(typed: String, word: String) = typed.trim().equals(word.trim(), ignoreCase = true) && word.isNotBlank()
 
 /**
- * Clear-data confirmation on the app's standard destructive dialog: offers an export first and keeps Clear
+ * Clear-data confirmation on the unified Data Management modal: offers an export first and keeps Clear
  * disabled until the localized word is typed. While [busy] nothing can be pressed and the dialog cannot be dismissed.
  */
 @Composable
@@ -36,24 +37,38 @@ fun ClearDataDialog(
 ) {
     val word = stringResource(R.string.data_clear_confirm_word)
     var typed by rememberSaveable { mutableStateOf("") }
-    ReelioDestructiveDialog(
+    DataManagementModalShell(
         title = stringResource(R.string.data_clear_title),
         description = stringResource(R.string.data_clear_confirmation),
-        confirmLabel = confirmLabel,
-        dismissLabel = stringResource(R.string.cancel),
+        icon = ReelioIcons.Delete,
+        iconTint = ReelioTheme.colors.destructive,
+        dismissible = !busy,
         onDismiss = { if (!busy) onDismiss() },
-        onConfirm = onConfirm,
-        busy = busy,
-        confirmEnabled = clearConfirmationMatches(typed, word),
-        confirmModifier = Modifier.testTag(CLEAR_CONFIRM_BUTTON_TAG),
+        showProgress = busy,
+        progressColor = ReelioTheme.colors.destructive,
+        primaryLabel = confirmLabel,
+        onPrimary = onConfirm,
+        primaryEnabled = !busy && clearConfirmationMatches(typed, word),
+        primaryBackgroundColor = ReelioTheme.colors.destructive,
+        primaryContentColor = ReelioTheme.colors.destructiveForeground,
+        primaryModifier = Modifier.testTag(CLEAR_CONFIRM_BUTTON_TAG),
+        secondaryLabel = stringResource(R.string.cancel),
+        onSecondary = { if (!busy) onDismiss() },
+        secondaryEnabled = !busy,
     ) {
         ReelioSecondaryButton(
-            text = stringResource(R.string.data_clear_export_first), onClick = onExportFirst, enabled = !busy,
-            modifier = Modifier.testTag(CLEAR_EXPORT_FIRST_TAG))
-        Spacer(modifier = Modifier.height(8.dp))
+            text = stringResource(R.string.data_clear_export_first),
+            onClick = onExportFirst,
+            enabled = !busy,
+            modifier = Modifier.testTag(CLEAR_EXPORT_FIRST_TAG)
+        )
+        Spacer(modifier = Modifier.height(ReelioTheme.spacing.sm))
         ReelioTextField(
-            value = typed, onValueChange = { typed = it }, enabled = !busy,
+            value = typed,
+            onValueChange = { typed = it },
+            enabled = !busy,
             label = stringResource(R.string.data_clear_type_prompt, word),
-            fieldModifier = Modifier.testTag(CLEAR_CONFIRM_FIELD_TAG))
+            fieldModifier = Modifier.testTag(CLEAR_CONFIRM_FIELD_TAG)
+        )
     }
 }

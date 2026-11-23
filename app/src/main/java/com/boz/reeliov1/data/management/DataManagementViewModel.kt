@@ -146,6 +146,18 @@ class DataManagementViewModel(
         }
     }
 
+    fun dismissFeedback() {
+        val current = _state.value
+        if (current.busy || current.privatePickerAttempt != null) return
+        _state.value = current.copy(
+            issue = null,
+            summary = null,
+            exported = false,
+            privateDestinationReceived = false,
+            privateUiStage = PrivateExportUiStage.IDLE
+        )
+    }
+
     private fun action(operation: String, authorizeRepository: Boolean = true, block: suspend () -> Unit) {
         if (_state.value.busy) return
         _state.value = _state.value.copy(busy = true, operation = operation, issue = null, summary = null,
